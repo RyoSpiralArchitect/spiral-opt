@@ -1,0 +1,229 @@
+{
+  "series": "allocation",
+  "verification_source_sha256": "2be7b615193e0f36e21d0a032aff486f131a4adf97fae2e265b44931cc5ab784",
+  "python": "3.13.5",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "prior_centers": 10432,
+  "stages": [
+    {
+      "stage": "screen",
+      "summary_sha256": "737ea57769e997bee3220654aa72140bf457f1d370becec1efac3de50006f2f2",
+      "raw_sha256": "4a2d0a37356cea642d6d55e632578ab2306a27340d06e0c986373c15f8425f17",
+      "blocks_sha256": "f071182b9cdd0116827928505febfafe370942746d4abc1d2ee537bedcc95799",
+      "examples_sha256": "3e6275c13aed9f173d92e1e696c73f5304edc7e130a1279c2e4be53e8667aba7",
+      "sources": {
+        "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+        "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+        "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+        "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+        "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+        "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b"
+      },
+      "rows": 151552,
+      "errors": 0,
+      "paid": 58195968,
+      "winner": "e12-s8-wide-best",
+      "control": {
+        "rows": 4096,
+        "scout_primary_hits": 275,
+        "mean_explore_calls": 26.4990234375,
+        "mean_polish_calls": 21.5009765625,
+        "primary_hits": 2890,
+        "strict_hits": 2890,
+        "mean_capped_gap": 0.26368158223442495,
+        "mean_physical": 384.0
+      },
+      "selected": {
+        "rows": 4096,
+        "scout_primary_hits": 275,
+        "mean_explore_calls": 30.635009765625,
+        "mean_polish_calls": 17.364990234375,
+        "primary_hits": 2888,
+        "strict_hits": 2883,
+        "mean_capped_gap": 0.2621435081494856,
+        "mean_physical": 384.0
+      },
+      "binary64_replays": 64,
+      "replay_only_calls": 24832,
+      "legacy_example_decision_sha256": "4d62e4e632fffe01706354b9061b07276f263537069f410b39beec7e184446f5",
+      "equal_physical_all_arms": true,
+      "distinct_candidate_evaluation_transcripts": 36
+    },
+    {
+      "stage": "confirm",
+      "summary_sha256": "f40aab0bcd00a8823fec0ce6cdada56f45130a86a9dcdba0a8e36d00e852bc9e",
+      "raw_sha256": "76a9bf8aa4a8a275b5b1e823e66e91bb0b80d47e33540149379a3d8ea65d524b",
+      "blocks_sha256": "e2b4f9ef37c8a8239789ca61846233f4d8c9a297cad67e8cfb51b6621ab67de1",
+      "examples_sha256": "47f7ac344734bea18ed074931b25af539745239102b409fd848a59c2d3426383",
+      "sources": {
+        "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+        "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+        "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+        "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+        "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+        "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b"
+      },
+      "rows": 65536,
+      "errors": 0,
+      "paid": 25165824,
+      "winner": "e12-s8-wide-best",
+      "control": {
+        "rows": 32768,
+        "scout_primary_hits": 2153,
+        "mean_explore_calls": 26.5162353515625,
+        "mean_polish_calls": 21.4837646484375,
+        "primary_hits": 23099,
+        "strict_hits": 23099,
+        "mean_capped_gap": 0.2652233646822245,
+        "mean_physical": 384.0
+      },
+      "selected": {
+        "rows": 32768,
+        "scout_primary_hits": 2153,
+        "mean_explore_calls": 30.607421875,
+        "mean_polish_calls": 17.392578125,
+        "primary_hits": 23288,
+        "strict_hits": 23241,
+        "mean_capped_gap": 0.2588012514266551,
+        "mean_physical": 384.0
+      },
+      "binary64_replays": 64,
+      "replay_only_calls": 24832,
+      "legacy_example_decision_sha256": "300e9f5c737474e9358a1c86330a94d812042a328d2e948a0584bab6d1e869f6",
+      "equal_physical_all_arms": true,
+      "paired": {
+        "primary": {
+          "gain": 0.005767822265625,
+          "wins": 655,
+          "losses": 466,
+          "ci95": [
+            0.0021965026855468753,
+            0.009429931640625
+          ]
+        },
+        "strict": {
+          "gain": 0.00433349609375,
+          "wins": 635,
+          "losses": 493,
+          "ci95": [
+            0.0006706237792968753,
+            0.0079345703125
+          ]
+        }
+      },
+      "family_hit_differences": {
+        "hidden": 34,
+        "ripple_decoy": 42,
+        "asymmetric": 25,
+        "flat_needle": 88
+      },
+      "gate_checks": {
+        "equal_cost_each_pair": true,
+        "primary_gain_at_least_one_point": false,
+        "primary_lower_above_zero": true,
+        "family_guard": true
+      },
+      "gate_passed": false,
+      "flat_needle_given_common_scout": {
+        "well_observed": {
+          "paired_cases": 4947,
+          "primary_hits": {
+            "p12-interleave": 4947,
+            "e12-s8-wide-best": 4947
+          },
+          "mean_exploration_calls": {
+            "p12-interleave": 36.0,
+            "e12-s8-wide-best": 36.322821912270065
+          }
+        },
+        "well_unobserved": {
+          "paired_cases": 3245,
+          "primary_hits": {
+            "p12-interleave": 208,
+            "e12-s8-wide-best": 296
+          },
+          "mean_exploration_calls": {
+            "p12-interleave": 36.0,
+            "e12-s8-wide-best": 46.99969183359014
+          }
+        }
+      }
+    },
+    {
+      "stage": "transfer",
+      "summary_sha256": "46408a56ec3f4c893043b708a377a18178fbcad3a102a27f8efd42ea031770c6",
+      "raw_sha256": "634e917f4c6c548404b48d6a286c56e15130825a521654add2c9ee05439795e5",
+      "blocks_sha256": "0c420d22fe8b587c7c9401786bde410de03725b009a284587d7bbe2210e39bfd",
+      "examples_sha256": "aa786ade631047f2a208516c1f8317404daf2aff99ffd813fb50b9c0aa91fb64",
+      "sources": {
+        "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+        "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+        "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+        "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+        "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+        "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b"
+      },
+      "rows": 32768,
+      "errors": 0,
+      "paid": 12582912,
+      "winner": "e12-s8-wide-best",
+      "control": {
+        "rows": 16384,
+        "scout_primary_hits": 3122,
+        "mean_explore_calls": 3.0,
+        "mean_polish_calls": 45.0,
+        "primary_hits": 15200,
+        "strict_hits": 14982,
+        "mean_capped_gap": 0.07232208503892011,
+        "mean_physical": 384.0
+      },
+      "selected": {
+        "rows": 16384,
+        "scout_primary_hits": 3122,
+        "mean_explore_calls": 13.00787353515625,
+        "mean_polish_calls": 34.99212646484375,
+        "primary_hits": 15110,
+        "strict_hits": 14894,
+        "mean_capped_gap": 0.07225208410104554,
+        "mean_physical": 384.0
+      },
+      "binary64_replays": 64,
+      "replay_only_calls": 24832,
+      "legacy_example_decision_sha256": "9fa814e571234b2a584a99252ed5566e8c87097b5259e68a448358abb828bf53",
+      "equal_physical_all_arms": true,
+      "paired": {
+        "primary": {
+          "gain": -0.0054931640625,
+          "wins": 25,
+          "losses": 115,
+          "ci95": [
+            -0.00689697265625,
+            -0.00421142578125
+          ]
+        },
+        "strict": {
+          "gain": -0.00537109375,
+          "wins": 21,
+          "losses": 109,
+          "ci95": [
+            -0.00677490234375,
+            -0.00408935546875
+          ]
+        }
+      },
+      "family_hit_differences": {
+        "cusp": -90,
+        "chirp": 0,
+        "double_basin": 0,
+        "edge_well": 0
+      },
+      "gate_checks": {
+        "equal_cost_each_pair": true,
+        "primary_within_one_point": true,
+        "family_guard": true
+      },
+      "gate_passed": true
+    }
+  ],
+  "new_centers": 3328
+}
