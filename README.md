@@ -4,10 +4,29 @@ Single-file bounded 1D research optimizer and explicit experimental local APIs.
 Read REPORT.md and DECISIONS.md for the measured adoption decision. This adds a
 new opt-in API; every v0.17 public API and its old code remains unchanged.
 
+## Grid and bracket search
+
+The standalone `spiral_bracket.py` accepts a deterministic finite scalar objective, a bounded interval and at least 256 requests. It lays down a uniform grid, then refines up to four sampled minima for twelve calls each. Enable midpoint infill to use spare evaluation slots when fewer than four candidate minima appear. The returned point is the best one actually evaluated.
+
+```python
+from math import cos, sin
+from spiral_bracket import minimize_bracket_1d
+
+def objective(x):
+    return sin(2*x) + 0.5*cos(5*x) + 0.05*(x-2)**2
+
+r = minimize_bracket_1d(objective, (-16, 16), max_requests=512, recycle=True)
+print(r["x"], r["fun"], r["physical"])
+```
+
+The default `recycle=False, anchored=False` reproduces the four-bracket winner of the budget sweep. Set `anchored=True` to keep the best sampled point inside the refinement interval. The implementation uses Python's standard library. [Single-file optimizer](https://github.com/RyoSpiralArchitect/spiral-opt/blob/main/spiral_bracket.py)
+
 ## Experiments since the v0.18 archive
 
 | Study | Result |
 | --- | --- |
+| [Nine strategies across budgets and landscapes](https://github.com/RyoSpiralArchitect/spiral-opt/blob/main/experiments/strategy_sweep/REPORT.ja.md) | On 256 confirmation blocks, four brackets achieved the target in 88.53% of cases. Compact Spiral Opt achieved 59.09%, and a 50% grid scout followed by Spiral Opt achieved 62.28%. |
+| [Midpoint infill and incumbent retention](https://github.com/RyoSpiralArchitect/spiral-opt/blob/main/experiments/strategy_sweep/INFILL_REPORT.ja.md) | On fresh blocks, midpoint infill passed its prospective criterion. On flat needles it raised target attainment from 78.99% to 80.56% and used 36 more calls on average. |
 | [Frozen panel reproduction](https://github.com/RyoSpiralArchitect/spiral-opt/blob/main/experiments/frozen_reproduction/README.md) | Across 3,456 fresh Linux runs, all three modes agreed within each of the 1,152 paired groups. Against the original host, 1,151 groups matched both transcript hashes. All final points and values matched. |
 | [Replay cost across request budgets](https://github.com/RyoSpiralArchitect/spiral-opt/blob/main/experiments/budget_replay/REPORT.ja.md) | On four additional functions at 2,048 requests with L-BFGS-B, compact replay missed the prespecified 2% speedup over raw-value sharing in all three macOS timing batches. |
 | [Discovering a distant narrow well](https://github.com/RyoSpiralArchitect/spiral-opt/blob/main/experiments/hidden_well/REPORT.md) | At width 0.03 and 512 requests, a uniform grid discovered the well at all 16 centers. Spiral Opt discovered it in 16 of 48 runs across the same centers and three seeds. |
