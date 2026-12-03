@@ -1,0 +1,1733 @@
+{
+  "split": "holdout",
+  "descriptive": true,
+  "main_holdout_gate": {
+    "passed": true,
+    "checks": {
+      "compact_gain_at_least_0.05": true,
+      "scout50_gain_at_least_0.05": true,
+      "compact_lower_ci_above_zero": true,
+      "scout50_lower_ci_above_zero": true,
+      "grid_gain_nonnegative": true,
+      "every_family_gain_vs_scout50_at_least_minus_0.05": true
+    }
+  },
+  "winner": "bracket4_12",
+  "target_gap": 0.01,
+  "solver_seeds": [
+    17,
+    41
+  ],
+  "holdout_generator_seed": 202612041702,
+  "bootstrap": {
+    "unit": "paired block",
+    "draws": 5000,
+    "seed": 2026120411,
+    "interval": "percentile",
+    "quantile_method": "linear"
+  },
+  "holdout_sha256": "dcd8607cf7405c52c9beb47666af44dcb8e9388f8e096abb333478fc450e8815",
+  "selection_sha256": "70bb9c53f4d229461af4bf047175163d7df14f7c315cf89f8e31f97501fa1c40",
+  "driver_sha256": "bf0c6486dde6160f18a402dd7a3307c23e1ea7d0e66847c6700a09562c48cb43",
+  "raw_sha256": "f9d8c318885517a72b3720ee44883b19be53d4d530bffab770c5a81ac1e186aa",
+  "workers": 6,
+  "overall": {
+    "rows": 12288,
+    "blocks": 256,
+    "cap_range": [
+      480,
+      1021
+    ],
+    "mean_cap": 756.5834147135416,
+    "outcomes": {
+      "winner": {
+        "target_hits": 11575,
+        "target_rate": 0.9419759114583334,
+        "mean_gap": 0.045699111881810556,
+        "mean_capped_gap": 0.04569911152496461,
+        "mean_logical": 741.2953287760416,
+        "mean_physical": 741.2953287760416,
+        "physical_range": [
+          444,
+          1020
+        ]
+      },
+      "compact": {
+        "target_hits": 8417,
+        "target_rate": 0.6849772135416666,
+        "mean_gap": 0.24590489008301922,
+        "mean_capped_gap": 0.24073724249009107,
+        "mean_logical": 768.0,
+        "mean_physical": 757.9618326822916,
+        "physical_range": [
+          480,
+          1022
+        ]
+      },
+      "scout50": {
+        "target_hits": 9951,
+        "target_rate": 0.809814453125,
+        "mean_gap": 0.13255480341576323,
+        "mean_capped_gap": 0.13255480341576323,
+        "mean_logical": 768.0,
+        "mean_physical": 758.3785807291666,
+        "physical_range": [
+          496,
+          1022
+        ]
+      }
+    },
+    "winner_minus_control": {
+      "compact": {
+        "gain": 0.2569986979166667,
+        "percentile_ci95": [
+          0.24234822591145833,
+          0.2711588541666667
+        ],
+        "mean_physical_difference": -16.66650390625
+      },
+      "scout50": {
+        "gain": 0.13216145833333334,
+        "percentile_ci95": [
+          0.12044067382812498,
+          0.14420572916666666
+        ],
+        "mean_physical_difference": -17.083251953125
+      }
+    }
+  },
+  "strata": [
+    {
+      "family": "asymmetric",
+      "width": 0.015,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        480,
+        506
+      ],
+      "mean_cap": 499.5390625,
+      "outcomes": {
+        "winner": {
+          "target_hits": 296,
+          "target_rate": 0.578125,
+          "mean_gap": 0.4219089002357558,
+          "mean_capped_gap": 0.421908896381925,
+          "mean_logical": 470.4765625,
+          "mean_physical": 470.4765625,
+          "physical_range": [
+            444,
+            482
+          ]
+        },
+        "compact": {
+          "target_hits": 136,
+          "target_rate": 0.265625,
+          "mean_gap": 0.7265435937286345,
+          "mean_capped_gap": 0.7265435937286345,
+          "mean_logical": 512.0,
+          "mean_physical": 501.814453125,
+          "physical_range": [
+            480,
+            506
+          ]
+        },
+        "scout50": {
+          "target_hits": 196,
+          "target_rate": 0.3828125,
+          "mean_gap": 0.6150828581252675,
+          "mean_capped_gap": 0.6150828581252675,
+          "mean_logical": 512.0,
+          "mean_physical": 502.70703125,
+          "physical_range": [
+            496,
+            510
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.3125,
+          "percentile_ci95": [
+            0.244140625,
+            0.376953125
+          ],
+          "mean_physical_difference": -31.337890625
+        },
+        "scout50": {
+          "gain": 0.1953125,
+          "percentile_ci95": [
+            0.115234375,
+            0.271484375
+          ],
+          "mean_physical_difference": -32.23046875
+        }
+      }
+    },
+    {
+      "family": "asymmetric",
+      "width": 0.015,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        974,
+        1018
+      ],
+      "mean_cap": 998.111328125,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.2016963217172365e-05,
+          "mean_capped_gap": 1.2016963217172365e-05,
+          "mean_logical": 974.111328125,
+          "mean_physical": 974.111328125,
+          "physical_range": [
+            950,
+            994
+          ]
+        },
+        "compact": {
+          "target_hits": 205,
+          "target_rate": 0.400390625,
+          "mean_gap": 0.5889525744981154,
+          "mean_capped_gap": 0.5889525744981154,
+          "mean_logical": 1024.0,
+          "mean_physical": 1007.1796875,
+          "physical_range": [
+            974,
+            1020
+          ]
+        },
+        "scout50": {
+          "target_hits": 323,
+          "target_rate": 0.630859375,
+          "mean_gap": 0.367094257638168,
+          "mean_capped_gap": 0.367094257638168,
+          "mean_logical": 1024.0,
+          "mean_physical": 1002.693359375,
+          "physical_range": [
+            992,
+            1018
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.599609375,
+          "percentile_ci95": [
+            0.5546875,
+            0.642578125
+          ],
+          "mean_physical_difference": -33.068359375
+        },
+        "scout50": {
+          "gain": 0.369140625,
+          "percentile_ci95": [
+            0.31635742187500004,
+            0.423828125
+          ],
+          "mean_physical_difference": -28.58203125
+        }
+      }
+    },
+    {
+      "family": "asymmetric",
+      "width": 0.06,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        480,
+        506
+      ],
+      "mean_cap": 491.48828125,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 3.7713793235626472e-06,
+          "mean_capped_gap": 3.7713793235626472e-06,
+          "mean_logical": 467.48828125,
+          "mean_physical": 467.48828125,
+          "physical_range": [
+            456,
+            482
+          ]
+        },
+        "compact": {
+          "target_hits": 329,
+          "target_rate": 0.642578125,
+          "mean_gap": 0.3404172256456108,
+          "mean_capped_gap": 0.3404172256456108,
+          "mean_logical": 512.0,
+          "mean_physical": 494.984375,
+          "physical_range": [
+            480,
+            506
+          ]
+        },
+        "scout50": {
+          "target_hits": 500,
+          "target_rate": 0.9765625,
+          "mean_gap": 0.021674387549763995,
+          "mean_capped_gap": 0.021674387549763995,
+          "mean_logical": 512.0,
+          "mean_physical": 496.37109375,
+          "physical_range": [
+            496,
+            506
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.357421875,
+          "percentile_ci95": [
+            0.314453125,
+            0.400390625
+          ],
+          "mean_physical_difference": -27.49609375
+        },
+        "scout50": {
+          "gain": 0.0234375,
+          "percentile_ci95": [
+            0.0078125,
+            0.041015625
+          ],
+          "mean_physical_difference": -28.8828125
+        }
+      }
+    },
+    {
+      "family": "asymmetric",
+      "width": 0.06,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        974,
+        1005
+      ],
+      "mean_cap": 986.880859375,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 7.328416293710463e-07,
+          "mean_capped_gap": 7.328416293710463e-07,
+          "mean_logical": 962.880859375,
+          "mean_physical": 962.880859375,
+          "physical_range": [
+            950,
+            981
+          ]
+        },
+        "compact": {
+          "target_hits": 423,
+          "target_rate": 0.826171875,
+          "mean_gap": 0.1646597029659704,
+          "mean_capped_gap": 0.1646597029659704,
+          "mean_logical": 1024.0,
+          "mean_physical": 993.79296875,
+          "physical_range": [
+            974,
+            1020
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.343097607957311e-10,
+          "mean_capped_gap": 1.343097607957311e-10,
+          "mean_logical": 1024.0,
+          "mean_physical": 992.05078125,
+          "physical_range": [
+            992,
+            1005
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.173828125,
+          "percentile_ci95": [
+            0.142578125,
+            0.20703125
+          ],
+          "mean_physical_difference": -30.912109375
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -29.169921875
+        }
+      }
+    },
+    {
+      "family": "asymmetric",
+      "width": 0.24,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        480,
+        502
+      ],
+      "mean_cap": 488.330078125,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 2.3079981301805073e-07,
+          "mean_capped_gap": 2.3079981301805073e-07,
+          "mean_logical": 464.330078125,
+          "mean_physical": 464.330078125,
+          "physical_range": [
+            456,
+            478
+          ]
+        },
+        "compact": {
+          "target_hits": 488,
+          "target_rate": 0.953125,
+          "mean_gap": 0.046875000337584946,
+          "mean_capped_gap": 0.046875000337584946,
+          "mean_logical": 512.0,
+          "mean_physical": 488.833984375,
+          "physical_range": [
+            480,
+            508
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.0521363598067768e-10,
+          "mean_capped_gap": 1.0521363598067768e-10,
+          "mean_logical": 512.0,
+          "mean_physical": 496.09375,
+          "physical_range": [
+            496,
+            503
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.046875,
+          "percentile_ci95": [
+            0.029296875,
+            0.064453125
+          ],
+          "mean_physical_difference": -24.50390625
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -31.763671875
+        }
+      }
+    },
+    {
+      "family": "asymmetric",
+      "width": 0.24,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        974,
+        998
+      ],
+      "mean_cap": 985.953125,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 4.6463296989388e-08,
+          "mean_capped_gap": 4.6463296989388e-08,
+          "mean_logical": 961.953125,
+          "mean_physical": 961.953125,
+          "physical_range": [
+            950,
+            974
+          ]
+        },
+        "compact": {
+          "target_hits": 511,
+          "target_rate": 0.998046875,
+          "mean_gap": 0.001953125149864554,
+          "mean_capped_gap": 0.001953125149864554,
+          "mean_logical": 1024.0,
+          "mean_physical": 989.103515625,
+          "physical_range": [
+            974,
+            1020
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.9822044266398775e-10,
+          "mean_capped_gap": 1.9822044266398775e-10,
+          "mean_logical": 1024.0,
+          "mean_physical": 992.1015625,
+          "physical_range": [
+            992,
+            1005
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.001953125,
+          "percentile_ci95": [
+            0.0,
+            0.005859375
+          ],
+          "mean_physical_difference": -27.150390625
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -30.1484375
+        }
+      }
+    },
+    {
+      "family": "hidden",
+      "width": 0.015,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        506,
+        506
+      ],
+      "mean_cap": 506.0,
+      "outcomes": {
+        "winner": {
+          "target_hits": 308,
+          "target_rate": 0.6015625,
+          "mean_gap": 0.3984643505052152,
+          "mean_capped_gap": 0.39846434579474355,
+          "mean_logical": 477.21875,
+          "mean_physical": 477.21875,
+          "physical_range": [
+            470,
+            482
+          ]
+        },
+        "compact": {
+          "target_hits": 134,
+          "target_rate": 0.26171875,
+          "mean_gap": 0.7281185610056686,
+          "mean_capped_gap": 0.7281185610056686,
+          "mean_logical": 512.0,
+          "mean_physical": 506.0,
+          "physical_range": [
+            506,
+            506
+          ]
+        },
+        "scout50": {
+          "target_hits": 197,
+          "target_rate": 0.384765625,
+          "mean_gap": 0.615234375,
+          "mean_capped_gap": 0.615234375,
+          "mean_logical": 512.0,
+          "mean_physical": 506.0,
+          "physical_range": [
+            506,
+            506
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.33984375,
+          "percentile_ci95": [
+            0.267578125,
+            0.412109375
+          ],
+          "mean_physical_difference": -28.78125
+        },
+        "scout50": {
+          "gain": 0.216796875,
+          "percentile_ci95": [
+            0.134765625,
+            0.298828125
+          ],
+          "mean_physical_difference": -28.78125
+        }
+      }
+    },
+    {
+      "family": "hidden",
+      "width": 0.015,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        1018,
+        1018
+      ],
+      "mean_cap": 1018.0,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.0057945264989928e-05,
+          "mean_capped_gap": 1.0057945264989928e-05,
+          "mean_logical": 994.0,
+          "mean_physical": 994.0,
+          "physical_range": [
+            994,
+            994
+          ]
+        },
+        "compact": {
+          "target_hits": 194,
+          "target_rate": 0.37890625,
+          "mean_gap": 0.612285174933578,
+          "mean_capped_gap": 0.612285174933578,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.0,
+          "physical_range": [
+            1018,
+            1018
+          ]
+        },
+        "scout50": {
+          "target_hits": 320,
+          "target_rate": 0.625,
+          "mean_gap": 0.3699234619514458,
+          "mean_capped_gap": 0.3699234619514458,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.0,
+          "physical_range": [
+            1018,
+            1018
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.62109375,
+          "percentile_ci95": [
+            0.578125,
+            0.662109375
+          ],
+          "mean_physical_difference": -24.0
+        },
+        "scout50": {
+          "gain": 0.375,
+          "percentile_ci95": [
+            0.322265625,
+            0.431640625
+          ],
+          "mean_physical_difference": -24.0
+        }
+      }
+    },
+    {
+      "family": "hidden",
+      "width": 0.06,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        506,
+        506
+      ],
+      "mean_cap": 506.0,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 3.0028615679135798e-06,
+          "mean_capped_gap": 3.0028615679135798e-06,
+          "mean_logical": 482.0,
+          "mean_physical": 482.0,
+          "physical_range": [
+            482,
+            482
+          ]
+        },
+        "compact": {
+          "target_hits": 328,
+          "target_rate": 0.640625,
+          "mean_gap": 0.34192381978807845,
+          "mean_capped_gap": 0.34192381978807845,
+          "mean_logical": 512.0,
+          "mean_physical": 506.0,
+          "physical_range": [
+            506,
+            506
+          ]
+        },
+        "scout50": {
+          "target_hits": 497,
+          "target_rate": 0.970703125,
+          "mean_gap": 0.029296875,
+          "mean_capped_gap": 0.029296875,
+          "mean_logical": 512.0,
+          "mean_physical": 506.0,
+          "physical_range": [
+            506,
+            506
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.359375,
+          "percentile_ci95": [
+            0.314453125,
+            0.40234375
+          ],
+          "mean_physical_difference": -24.0
+        },
+        "scout50": {
+          "gain": 0.029296875,
+          "percentile_ci95": [
+            0.01171875,
+            0.048828125
+          ],
+          "mean_physical_difference": -24.0
+        }
+      }
+    },
+    {
+      "family": "hidden",
+      "width": 0.06,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        1018,
+        1018
+      ],
+      "mean_cap": 1018.0,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 6.286215790624397e-07,
+          "mean_capped_gap": 6.286215790624397e-07,
+          "mean_logical": 994.0,
+          "mean_physical": 994.0,
+          "physical_range": [
+            994,
+            994
+          ]
+        },
+        "compact": {
+          "target_hits": 413,
+          "target_rate": 0.806640625,
+          "mean_gap": 0.17701081744449976,
+          "mean_capped_gap": 0.17701081744449976,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.0,
+          "physical_range": [
+            1018,
+            1018
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 0.0,
+          "mean_capped_gap": 0.0,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.0,
+          "physical_range": [
+            1018,
+            1018
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.193359375,
+          "percentile_ci95": [
+            0.16015625,
+            0.2266113281249993
+          ],
+          "mean_physical_difference": -24.0
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -24.0
+        }
+      }
+    },
+    {
+      "family": "hidden",
+      "width": 0.24,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        506,
+        506
+      ],
+      "mean_cap": 506.0,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.8767884799562873e-07,
+          "mean_capped_gap": 1.8767884799562873e-07,
+          "mean_logical": 482.0,
+          "mean_physical": 482.0,
+          "physical_range": [
+            482,
+            482
+          ]
+        },
+        "compact": {
+          "target_hits": 486,
+          "target_rate": 0.94921875,
+          "mean_gap": 0.05078125,
+          "mean_capped_gap": 0.05078125,
+          "mean_logical": 512.0,
+          "mean_physical": 506.0,
+          "physical_range": [
+            506,
+            506
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 0.0,
+          "mean_capped_gap": 0.0,
+          "mean_logical": 512.0,
+          "mean_physical": 506.0,
+          "physical_range": [
+            506,
+            506
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.05078125,
+          "percentile_ci95": [
+            0.033203125,
+            0.0703125
+          ],
+          "mean_physical_difference": -24.0
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -24.0
+        }
+      }
+    },
+    {
+      "family": "hidden",
+      "width": 0.24,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        1018,
+        1018
+      ],
+      "mean_cap": 1018.0,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 3.928884869091459e-08,
+          "mean_capped_gap": 3.928884869091459e-08,
+          "mean_logical": 994.0,
+          "mean_physical": 994.0,
+          "physical_range": [
+            994,
+            994
+          ]
+        },
+        "compact": {
+          "target_hits": 510,
+          "target_rate": 0.99609375,
+          "mean_gap": 0.00390625,
+          "mean_capped_gap": 0.00390625,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.0,
+          "physical_range": [
+            1018,
+            1018
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 0.0,
+          "mean_capped_gap": 0.0,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.0,
+          "physical_range": [
+            1018,
+            1018
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.00390625,
+          "percentile_ci95": [
+            0.0,
+            0.009765625
+          ],
+          "mean_physical_difference": -24.0
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -24.0
+        }
+      }
+    },
+    {
+      "family": "ripple_decoy",
+      "width": 0.015,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        480,
+        508
+      ],
+      "mean_cap": 505.56640625,
+      "outcomes": {
+        "winner": {
+          "target_hits": 290,
+          "target_rate": 0.56640625,
+          "mean_gap": 0.2522336738772293,
+          "mean_capped_gap": 0.2522336738772293,
+          "mean_logical": 488.57421875,
+          "mean_physical": 488.57421875,
+          "physical_range": [
+            456,
+            496
+          ]
+        },
+        "compact": {
+          "target_hits": 48,
+          "target_rate": 0.09375,
+          "mean_gap": 0.5288240753743921,
+          "mean_capped_gap": 0.5288240753743921,
+          "mean_logical": 512.0,
+          "mean_physical": 505.783203125,
+          "physical_range": [
+            480,
+            510
+          ]
+        },
+        "scout50": {
+          "target_hits": 74,
+          "target_rate": 0.14453125,
+          "mean_gap": 0.477157161525325,
+          "mean_capped_gap": 0.477157161525325,
+          "mean_logical": 512.0,
+          "mean_physical": 506.3671875,
+          "physical_range": [
+            501,
+            510
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.47265625,
+          "percentile_ci95": [
+            0.408203125,
+            0.537109375
+          ],
+          "mean_physical_difference": -17.208984375
+        },
+        "scout50": {
+          "gain": 0.421875,
+          "percentile_ci95": [
+            0.349609375,
+            0.494140625
+          ],
+          "mean_physical_difference": -17.79296875
+        }
+      }
+    },
+    {
+      "family": "ripple_decoy",
+      "width": 0.015,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        974,
+        1020
+      ],
+      "mean_cap": 1014.30859375,
+      "outcomes": {
+        "winner": {
+          "target_hits": 486,
+          "target_rate": 0.94921875,
+          "mean_gap": 0.00898613524255452,
+          "mean_capped_gap": 0.00898613524255452,
+          "mean_logical": 1002.30859375,
+          "mean_physical": 1002.30859375,
+          "physical_range": [
+            962,
+            1008
+          ]
+        },
+        "compact": {
+          "target_hits": 69,
+          "target_rate": 0.134765625,
+          "mean_gap": 0.4794152128959661,
+          "mean_capped_gap": 0.4794152128959661,
+          "mean_logical": 1024.0,
+          "mean_physical": 1016.146484375,
+          "physical_range": [
+            974,
+            1022
+          ]
+        },
+        "scout50": {
+          "target_hits": 158,
+          "target_rate": 0.30859375,
+          "mean_gap": 0.37306402620042245,
+          "mean_capped_gap": 0.37306402620042245,
+          "mean_logical": 1024.0,
+          "mean_physical": 1016.4765625,
+          "physical_range": [
+            992,
+            1022
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.814453125,
+          "percentile_ci95": [
+            0.775390625,
+            0.8515625
+          ],
+          "mean_physical_difference": -13.837890625
+        },
+        "scout50": {
+          "gain": 0.640625,
+          "percentile_ci95": [
+            0.5859375,
+            0.697265625
+          ],
+          "mean_physical_difference": -14.16796875
+        }
+      }
+    },
+    {
+      "family": "ripple_decoy",
+      "width": 0.06,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        480,
+        510
+      ],
+      "mean_cap": 505.478515625,
+      "outcomes": {
+        "winner": {
+          "target_hits": 499,
+          "target_rate": 0.974609375,
+          "mean_gap": 0.00412917664128303,
+          "mean_capped_gap": 0.00412917664128303,
+          "mean_logical": 493.478515625,
+          "mean_physical": 493.478515625,
+          "physical_range": [
+            468,
+            498
+          ]
+        },
+        "compact": {
+          "target_hits": 145,
+          "target_rate": 0.283203125,
+          "mean_gap": 0.3823042628740264,
+          "mean_capped_gap": 0.3823042628740264,
+          "mean_logical": 512.0,
+          "mean_physical": 505.880859375,
+          "physical_range": [
+            480,
+            510
+          ]
+        },
+        "scout50": {
+          "target_hits": 226,
+          "target_rate": 0.44140625,
+          "mean_gap": 0.22341974115783542,
+          "mean_capped_gap": 0.22341974115783542,
+          "mean_logical": 512.0,
+          "mean_physical": 507.396484375,
+          "physical_range": [
+            501,
+            510
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.69140625,
+          "percentile_ci95": [
+            0.646484375,
+            0.732421875
+          ],
+          "mean_physical_difference": -12.40234375
+        },
+        "scout50": {
+          "gain": 0.533203125,
+          "percentile_ci95": [
+            0.4765625,
+            0.587890625
+          ],
+          "mean_physical_difference": -13.91796875
+        }
+      }
+    },
+    {
+      "family": "ripple_decoy",
+      "width": 0.06,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        974,
+        1021
+      ],
+      "mean_cap": 1013.32421875,
+      "outcomes": {
+        "winner": {
+          "target_hits": 483,
+          "target_rate": 0.943359375,
+          "mean_gap": 0.01015201487772031,
+          "mean_capped_gap": 0.01015201487772031,
+          "mean_logical": 1001.32421875,
+          "mean_physical": 1001.32421875,
+          "physical_range": [
+            962,
+            1009
+          ]
+        },
+        "compact": {
+          "target_hits": 209,
+          "target_rate": 0.408203125,
+          "mean_gap": 0.2784175472650801,
+          "mean_capped_gap": 0.2784175472650801,
+          "mean_logical": 1024.0,
+          "mean_physical": 1016.26953125,
+          "physical_range": [
+            974,
+            1022
+          ]
+        },
+        "scout50": {
+          "target_hits": 391,
+          "target_rate": 0.763671875,
+          "mean_gap": 0.046022246557979624,
+          "mean_capped_gap": 0.046022246557979624,
+          "mean_logical": 1024.0,
+          "mean_physical": 1015.486328125,
+          "physical_range": [
+            992,
+            1022
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.53515625,
+          "percentile_ci95": [
+            0.48828125,
+            0.58203125
+          ],
+          "mean_physical_difference": -14.9453125
+        },
+        "scout50": {
+          "gain": 0.1796875,
+          "percentile_ci95": [
+            0.12890625,
+            0.23046875
+          ],
+          "mean_physical_difference": -14.162109375
+        }
+      }
+    },
+    {
+      "family": "ripple_decoy",
+      "width": 0.24,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        480,
+        510
+      ],
+      "mean_cap": 506.2109375,
+      "outcomes": {
+        "winner": {
+          "target_hits": 509,
+          "target_rate": 0.994140625,
+          "mean_gap": 0.000866452103824258,
+          "mean_capped_gap": 0.000866452103824258,
+          "mean_logical": 494.8671875,
+          "mean_physical": 494.8671875,
+          "physical_range": [
+            468,
+            508
+          ]
+        },
+        "compact": {
+          "target_hits": 359,
+          "target_rate": 0.701171875,
+          "mean_gap": 0.11566984314666162,
+          "mean_capped_gap": 0.11566984314666162,
+          "mean_logical": 512.0,
+          "mean_physical": 506.6015625,
+          "physical_range": [
+            480,
+            510
+          ]
+        },
+        "scout50": {
+          "target_hits": 469,
+          "target_rate": 0.916015625,
+          "mean_gap": 0.01101782897347289,
+          "mean_capped_gap": 0.01101782897347289,
+          "mean_logical": 512.0,
+          "mean_physical": 507.779296875,
+          "physical_range": [
+            501,
+            510
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.29296875,
+          "percentile_ci95": [
+            0.25385742187500004,
+            0.333984375
+          ],
+          "mean_physical_difference": -11.734375
+        },
+        "scout50": {
+          "gain": 0.078125,
+          "percentile_ci95": [
+            0.048828125,
+            0.111328125
+          ],
+          "mean_physical_difference": -12.912109375
+        }
+      }
+    },
+    {
+      "family": "ripple_decoy",
+      "width": 0.24,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        974,
+        1020
+      ],
+      "mean_cap": 1017.82421875,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 3.0678152285472556e-07,
+          "mean_capped_gap": 3.0678152285472556e-07,
+          "mean_logical": 1013.08984375,
+          "mean_physical": 1013.08984375,
+          "physical_range": [
+            974,
+            1020
+          ]
+        },
+        "compact": {
+          "target_hits": 446,
+          "target_rate": 0.87109375,
+          "mean_gap": 0.04367612811394149,
+          "mean_capped_gap": 0.04367612811394149,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.15625,
+          "physical_range": [
+            974,
+            1020
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 6.028164079019405e-17,
+          "mean_capped_gap": 6.028164079019405e-17,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.26953125,
+          "physical_range": [
+            1018,
+            1020
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.12890625,
+          "percentile_ci95": [
+            0.1015625,
+            0.158203125
+          ],
+          "mean_physical_difference": -5.06640625
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -5.1796875
+        }
+      }
+    },
+    {
+      "family": "smooth_multi",
+      "width": 0.015,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        506,
+        510
+      ],
+      "mean_cap": 506.70703125,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 5.249354784756183e-06,
+          "mean_capped_gap": 5.249354784756183e-06,
+          "mean_logical": 506.70703125,
+          "mean_physical": 506.70703125,
+          "physical_range": [
+            506,
+            510
+          ]
+        },
+        "compact": {
+          "target_hits": 440,
+          "target_rate": 0.859375,
+          "mean_gap": 0.23973973725364603,
+          "mean_capped_gap": 0.13623176598419798,
+          "mean_logical": 512.0,
+          "mean_physical": 507.107421875,
+          "physical_range": [
+            506,
+            510
+          ]
+        },
+        "scout50": {
+          "target_hits": 456,
+          "target_rate": 0.890625,
+          "mean_gap": 0.03232806186088646,
+          "mean_capped_gap": 0.03232806186088646,
+          "mean_logical": 512.0,
+          "mean_physical": 508.01953125,
+          "physical_range": [
+            506,
+            510
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.140625,
+          "percentile_ci95": [
+            0.111328125,
+            0.171875
+          ],
+          "mean_physical_difference": -0.400390625
+        },
+        "scout50": {
+          "gain": 0.109375,
+          "percentile_ci95": [
+            0.078125,
+            0.14453125
+          ],
+          "mean_physical_difference": -1.3125
+        }
+      }
+    },
+    {
+      "family": "smooth_multi",
+      "width": 0.015,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        1018,
+        1020
+      ],
+      "mean_cap": 1018.08203125,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.1365725652526942e-06,
+          "mean_capped_gap": 1.1365725652526942e-06,
+          "mean_logical": 1018.08203125,
+          "mean_physical": 1018.08203125,
+          "physical_range": [
+            1018,
+            1020
+          ]
+        },
+        "compact": {
+          "target_hits": 504,
+          "target_rate": 0.984375,
+          "mean_gap": 0.024014884778704833,
+          "mean_capped_gap": 0.014577817974052856,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.36328125,
+          "physical_range": [
+            1018,
+            1020
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.713039432527097e-17,
+          "mean_capped_gap": 1.713039432527097e-17,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.49609375,
+          "physical_range": [
+            1018,
+            1020
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.015625,
+          "percentile_ci95": [
+            0.005859375,
+            0.02734375
+          ],
+          "mean_physical_difference": -0.28125
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -0.4140625
+        }
+      }
+    },
+    {
+      "family": "smooth_multi",
+      "width": 0.06,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        506,
+        508
+      ],
+      "mean_cap": 506.171875,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 4.021545254512867e-07,
+          "mean_capped_gap": 4.021545254512867e-07,
+          "mean_logical": 506.171875,
+          "mean_physical": 506.171875,
+          "physical_range": [
+            506,
+            508
+          ]
+        },
+        "compact": {
+          "target_hits": 504,
+          "target_rate": 0.984375,
+          "mean_gap": 0.026228574792431777,
+          "mean_capped_gap": 0.015150070636256658,
+          "mean_logical": 512.0,
+          "mean_physical": 506.57421875,
+          "physical_range": [
+            506,
+            510
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.7780915628762273e-16,
+          "mean_capped_gap": 1.7780915628762273e-16,
+          "mean_logical": 512.0,
+          "mean_physical": 506.58203125,
+          "physical_range": [
+            506,
+            508
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.015625,
+          "percentile_ci95": [
+            0.005859375,
+            0.02734375
+          ],
+          "mean_physical_difference": -0.40234375
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -0.41015625
+        }
+      }
+    },
+    {
+      "family": "smooth_multi",
+      "width": 0.06,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        1018,
+        1018
+      ],
+      "mean_cap": 1018.0,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 8.195135790681554e-08,
+          "mean_capped_gap": 8.195135790681554e-08,
+          "mean_logical": 1018.0,
+          "mean_physical": 1018.0,
+          "physical_range": [
+            1018,
+            1018
+          ]
+        },
+        "compact": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 3.3523531173251797e-16,
+          "mean_capped_gap": 3.3523531173251797e-16,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.1640625,
+          "physical_range": [
+            1018,
+            1020
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 3.421742056364252e-16,
+          "mean_capped_gap": 3.421742056364252e-16,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.0,
+          "physical_range": [
+            1018,
+            1018
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -0.1640625
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": 0.0
+        }
+      }
+    },
+    {
+      "family": "smooth_multi",
+      "width": 0.24,
+      "original_budget": 512,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        506,
+        508
+      ],
+      "mean_cap": 506.025390625,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 7.437029346285713e-08,
+          "mean_capped_gap": 7.437029346285713e-08,
+          "mean_logical": 506.025390625,
+          "mean_physical": 506.025390625,
+          "physical_range": [
+            506,
+            508
+          ]
+        },
+        "compact": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 2.0044729764912006e-15,
+          "mean_capped_gap": 2.0044729764912006e-15,
+          "mean_logical": 512.0,
+          "mean_physical": 506.23828125,
+          "physical_range": [
+            506,
+            508
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 3.1537272793258353e-15,
+          "mean_capped_gap": 3.1537272793258353e-15,
+          "mean_logical": 512.0,
+          "mean_physical": 506.1953125,
+          "physical_range": [
+            506,
+            508
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -0.212890625
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -0.169921875
+        }
+      }
+    },
+    {
+      "family": "smooth_multi",
+      "width": 0.24,
+      "original_budget": 1024,
+      "rows": 512,
+      "blocks": 256,
+      "cap_range": [
+        1018,
+        1018
+      ],
+      "mean_cap": 1018.0,
+      "outcomes": {
+        "winner": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.565143227869048e-08,
+          "mean_capped_gap": 1.565143227869048e-08,
+          "mean_logical": 1018.0,
+          "mean_physical": 1018.0,
+          "physical_range": [
+            1018,
+            1018
+          ]
+        },
+        "compact": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 1.9765005604410746e-15,
+          "mean_capped_gap": 1.9765005604410746e-15,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.08984375,
+          "physical_range": [
+            1018,
+            1020
+          ]
+        },
+        "scout50": {
+          "target_hits": 512,
+          "target_rate": 1.0,
+          "mean_gap": 2.4340338772299575e-15,
+          "mean_capped_gap": 2.4340338772299575e-15,
+          "mean_logical": 1024.0,
+          "mean_physical": 1018.0,
+          "physical_range": [
+            1018,
+            1018
+          ]
+        }
+      },
+      "winner_minus_control": {
+        "compact": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": -0.08984375
+        },
+        "scout50": {
+          "gain": 0.0,
+          "percentile_ci95": [
+            0.0,
+            0.0
+          ],
+          "mean_physical_difference": 0.0
+        }
+      }
+    }
+  ]
+}
