@@ -4,6 +4,17 @@ Single-file bounded 1D research optimizer and explicit experimental local APIs.
 Read REPORT.md and DECISIONS.md for the measured adoption decision. This adds a
 new opt-in API; every v0.17 public API and its old code remains unchanged.
 
+## Experiments since the v0.18 archive
+
+| Study | Result |
+| --- | --- |
+| [Frozen panel reproduction](https://github.com/RyoSpiralArchitect/spiral-opt/blob/main/experiments/frozen_reproduction/README.md) | Across 3,456 fresh Linux runs, all three modes agreed within each of the 1,152 paired groups. Against the original host, 1,151 groups matched both transcript hashes. All final points and values matched. |
+| [Replay cost across request budgets](https://github.com/RyoSpiralArchitect/spiral-opt/blob/main/experiments/budget_replay/REPORT.ja.md) | On four additional functions at 2,048 requests with L-BFGS-B, compact replay missed the prespecified 2% speedup over raw-value sharing in all three macOS timing batches. |
+| [Discovering a distant narrow well](https://github.com/RyoSpiralArchitect/spiral-opt/blob/main/experiments/hidden_well/REPORT.md) | At width 0.03 and 512 requests, a uniform grid discovered the well at all 16 centers. Spiral Opt discovered it in 16 of 48 runs across the same centers and three seeds. |
+| [Passing the best grid point to the solver](https://github.com/RyoSpiralArchitect/spiral-opt/blob/main/experiments/scout_start/REPORT.md) | On 32 fresh centers at width 0.03, starting Spiral Opt at the best point from a 256-request grid reached the target gap in 52/96 runs. The same two-stage budget with a restart at zero reached it in 21/96. Both used 506 physical calls per run. |
+
+The original 56 files are available at the [v0.18 import](https://github.com/RyoSpiralArchitect/spiral-opt/tree/882e6f8402833e560ae31e9405e60034cebec4c2). The supplied ZIP had SHA-256 `d1a3c336643afb28aee6fdc74a6238d137ce840a59a8ffaedce09aa5c749f3d9`. The reproduction's full request trace and per-run records are available in the [data release](https://github.com/RyoSpiralArchitect/spiral-opt/releases/tag/frozen-reproduction-20261204).
+
 ## Use one file
 
 Only `spiral_opt.py`, Python, NumPy and SciPy are needed at runtime. No baseline,
