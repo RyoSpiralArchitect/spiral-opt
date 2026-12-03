@@ -1,0 +1,245 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "stages": [
+    {
+      "stage": "confirm",
+      "summary_sha256": "f1515fff5b1ff817a33bdf71a8bb03964129874055f24e3bcc0da51001b6720b",
+      "raw_sha256": "58c9f81859870f219b33ed679ec09ac3e13302514cab88b03685a972faab7256",
+      "rows": 196608,
+      "paid_objective_calls": 75497472,
+      "measured_errors": 0,
+      "verified_casewise_routes": 65536,
+      "offline_scout_calls": 22020096,
+      "route_counts": {
+        "p12-interleave": 0,
+        "r-spread-steep-off": 65536
+      },
+      "family_routing": {
+        "flat_needle": {
+          "r-spread-steep-off": 16384
+        },
+        "hidden": {
+          "r-spread-steep-off": 16384
+        },
+        "asymmetric": {
+          "r-spread-steep-off": 16384
+        },
+        "ripple_decoy": {
+          "r-spread-steep-off": 16384
+        }
+      },
+      "primary_hits_given_branch": {
+        "r-spread-steep-off": {
+          "p12-interleave": 46242,
+          "r-spread-steep-off": 46468,
+          "routed-four": 46468
+        }
+      },
+      "verified_internal_prefix_reads": 22020096,
+      "verified_internal_audit_reads": 0,
+      "overall": {
+        "p12-interleave": {
+          "rows": 65536,
+          "scout_primary_hits": 4493,
+          "mean_explore_calls": 26.5177001953125,
+          "mean_polish_calls": 21.4822998046875,
+          "primary_hits": 46242,
+          "strict_hits": 46240,
+          "mean_capped_gap": 0.2646460983608354,
+          "mean_physical": 384.0
+        },
+        "r-spread-steep-off": {
+          "rows": 65536,
+          "scout_primary_hits": 4493,
+          "mean_explore_calls": 37.81935119628906,
+          "mean_polish_calls": 10.180648803710938,
+          "primary_hits": 46468,
+          "strict_hits": 46395,
+          "mean_capped_gap": 0.26040387206366633,
+          "mean_physical": 384.0
+        },
+        "routed-four": {
+          "rows": 65536,
+          "scout_primary_hits": 4493,
+          "mean_explore_calls": 37.81935119628906,
+          "mean_polish_calls": 10.180648803710938,
+          "primary_hits": 46468,
+          "strict_hits": 46395,
+          "mean_capped_gap": 0.26040387206366633,
+          "mean_physical": 384.0
+        }
+      },
+      "paired": {
+        "r-spread-steep-off": {
+          "primary": {
+            "gain": 0.003448486328125,
+            "wins": 1336,
+            "losses": 1110,
+            "ci95": [
+              0.0006103515625,
+              0.00628662109375
+            ]
+          },
+          "strict": {
+            "gain": 0.0023651123046875,
+            "wins": 1270,
+            "losses": 1115,
+            "ci95": [
+              -0.0003814697265625,
+              0.0051727294921875
+            ]
+          }
+        },
+        "routed-four": {
+          "primary": {
+            "gain": 0.003448486328125,
+            "wins": 1336,
+            "losses": 1110,
+            "ci95": [
+              0.0006103515625,
+              0.00628662109375
+            ]
+          },
+          "strict": {
+            "gain": 0.0023651123046875,
+            "wins": 1270,
+            "losses": 1115,
+            "ci95": [
+              -0.0003814697265625,
+              0.0051727294921875
+            ]
+          }
+        }
+      },
+      "passed": {
+        "r-spread-steep-off": false,
+        "routed-four": false
+      }
+    },
+    {
+      "stage": "transfer",
+      "summary_sha256": "0f9629d4fb11a2a351df242ab655aa1a01b9c924f83db6a527cd50262d6e5469",
+      "raw_sha256": "b79fd8405b37149ef07e59b52b7df14c56299707638f0ee17df0a3875095b036",
+      "rows": 98304,
+      "paid_objective_calls": 37748736,
+      "measured_errors": 0,
+      "verified_casewise_routes": 32768,
+      "offline_scout_calls": 11010048,
+      "route_counts": {
+        "p12-interleave": 24576,
+        "r-spread-steep-off": 8192
+      },
+      "family_routing": {
+        "cusp": {
+          "p12-interleave": 8192
+        },
+        "double_basin": {
+          "r-spread-steep-off": 8192
+        },
+        "chirp": {
+          "p12-interleave": 8192
+        },
+        "edge_well": {
+          "p12-interleave": 8192
+        }
+      },
+      "primary_hits_given_branch": {
+        "p12-interleave": {
+          "p12-interleave": 22208,
+          "r-spread-steep-off": 22474,
+          "routed-four": 22208
+        },
+        "r-spread-steep-off": {
+          "p12-interleave": 8192,
+          "r-spread-steep-off": 8185,
+          "routed-four": 8185
+        }
+      },
+      "verified_internal_prefix_reads": 11010048,
+      "verified_internal_audit_reads": 9437184,
+      "overall": {
+        "p12-interleave": {
+          "rows": 32768,
+          "scout_primary_hits": 5919,
+          "mean_explore_calls": 3.0,
+          "mean_polish_calls": 45.0,
+          "primary_hits": 30400,
+          "strict_hits": 29945,
+          "mean_capped_gap": 0.07232481647632974,
+          "mean_physical": 384.0
+        },
+        "r-spread-steep-off": {
+          "rows": 32768,
+          "scout_primary_hits": 5919,
+          "mean_explore_calls": 31.77984619140625,
+          "mean_polish_calls": 16.22015380859375,
+          "primary_hits": 30659,
+          "strict_hits": 29675,
+          "mean_capped_gap": 0.06284010741815672,
+          "mean_physical": 384.0
+        },
+        "routed-four": {
+          "rows": 32768,
+          "scout_primary_hits": 5919,
+          "mean_explore_calls": 6.01409912109375,
+          "mean_polish_calls": 41.98590087890625,
+          "primary_hits": 30393,
+          "strict_hits": 29938,
+          "mean_capped_gap": 0.07243590097738198,
+          "mean_physical": 384.0
+        }
+      },
+      "paired": {
+        "r-spread-steep-off": {
+          "primary": {
+            "gain": 0.007904052734375,
+            "wins": 341,
+            "losses": 82,
+            "ci95": [
+              0.0067138671875,
+              0.00909423828125
+            ]
+          },
+          "strict": {
+            "gain": -0.00823974609375,
+            "wins": 262,
+            "losses": 532,
+            "ci95": [
+              -0.009857177734375,
+              -0.0067138671875
+            ]
+          }
+        },
+        "routed-four": {
+          "primary": {
+            "gain": -0.000213623046875,
+            "wins": 0,
+            "losses": 7,
+            "ci95": [
+              -0.0003662109375,
+              -6.103515625e-05
+            ]
+          },
+          "strict": {
+            "gain": -0.000213623046875,
+            "wins": 0,
+            "losses": 7,
+            "ci95": [
+              -0.0003662109375,
+              -6.103515625e-05
+            ]
+          }
+        }
+      },
+      "passed": {
+        "r-spread-steep-off": true,
+        "routed-four": true
+      }
+    }
+  ],
+  "prior_centers": 17344,
+  "new_centers": 6144,
+  "audit_source_sha256": "5b4006808cc686ba50158bebfc7a8afeb2e4cc7e58eaac04afc4929bbfda2187",
+  "common_verify_sha256": "2be7b615193e0f36e21d0a032aff486f131a4adf97fae2e265b44931cc5ab784"
+}
