@@ -1,0 +1,295 @@
+{
+  "archived_cases": 48,
+  "mismatches": 0,
+  "actual_audit_calls": 36581,
+  "cases": [
+    {
+      "task": "b00_near_coarse",
+      "polisher": "lbfgsb",
+      "budget": 512,
+      "query_sha256": "30f5e193c10dd468d7d3829df89a2dab0fbfa2566851bde106045858637253d4"
+    },
+    {
+      "task": "b00_near_fine",
+      "polisher": "contract_both",
+      "budget": 1024,
+      "query_sha256": "6acccfecd8af8010628e3fdf632bd16379b7d4b29029d243896bd59e562d5038"
+    },
+    {
+      "task": "b00_far_coarse",
+      "polisher": "contract_secant",
+      "budget": 512,
+      "query_sha256": "87a861074095b3981cfb007e09ebd8b7f02bd109716d38fd0daf92d3cc894cbb"
+    },
+    {
+      "task": "b00_far_fine",
+      "polisher": "lbfgsb",
+      "budget": 1024,
+      "query_sha256": "1f8eceafd91206a71e6d709933543d93cf4c32c25153395e5b89b63d80e84c83"
+    },
+    {
+      "task": "b01_near_coarse",
+      "polisher": "contract_both",
+      "budget": 512,
+      "query_sha256": "d54df922136dc8fb9dc71b6addef58f852c1b79b86f455947145548159706a20"
+    },
+    {
+      "task": "b01_near_fine",
+      "polisher": "contract_secant",
+      "budget": 1024,
+      "query_sha256": "d74d726e6753deb23c708134f047c6f1d5f7269494212643c231dcd14412202f"
+    },
+    {
+      "task": "b01_far_coarse",
+      "polisher": "lbfgsb",
+      "budget": 512,
+      "query_sha256": "84b6c91ba34d21ff48fd1a1fc741bfc6adcc1d4ff416149c1aa41dc18504015f"
+    },
+    {
+      "task": "b01_far_fine",
+      "polisher": "contract_both",
+      "budget": 1024,
+      "query_sha256": "5850e3127a79c761658669c92d386e2c851719dccd7223797230678c3e97302e"
+    },
+    {
+      "task": "b02_near_coarse",
+      "polisher": "contract_secant",
+      "budget": 512,
+      "query_sha256": "af891c393f8ee2905db3adcbc87080b209dff63e1d842665edc54091668feb1b"
+    },
+    {
+      "task": "b02_near_fine",
+      "polisher": "lbfgsb",
+      "budget": 1024,
+      "query_sha256": "42001b60443a8a68ba41224b09cf975c080c3c0d38eab791ef400305c25b90ef"
+    },
+    {
+      "task": "b02_far_coarse",
+      "polisher": "contract_both",
+      "budget": 512,
+      "query_sha256": "22d9432e9f49009423fcaf6569bc0b6894aa7d419b5f6dad9eeae9e817361756"
+    },
+    {
+      "task": "b02_far_fine",
+      "polisher": "contract_secant",
+      "budget": 1024,
+      "query_sha256": "238f1c3728b9b13d3389ed9feb8a01bcda76c5818d2427d83a8f71f0a9793dd5"
+    },
+    {
+      "task": "b03_near_coarse",
+      "polisher": "lbfgsb",
+      "budget": 512,
+      "query_sha256": "db79938ec078dd48037a349fa494c3fa0eb72220b20593728204163b980b43d1"
+    },
+    {
+      "task": "b03_near_fine",
+      "polisher": "contract_both",
+      "budget": 1024,
+      "query_sha256": "1497a0a314738f0fda9debf8d896d50a0235cc2eaa8ad5cd4739e2a930365b8e"
+    },
+    {
+      "task": "b03_far_coarse",
+      "polisher": "contract_secant",
+      "budget": 512,
+      "query_sha256": "b2ed99bde2af83c5cb9462851584a95df4518e4886249f8be0e668cb8e60ca4e"
+    },
+    {
+      "task": "b03_far_fine",
+      "polisher": "lbfgsb",
+      "budget": 1024,
+      "query_sha256": "2271e502447d8ff11459b6ddd0fc2aec3ea6aa2283287a31abf0091b1696f7eb"
+    },
+    {
+      "task": "b04_near_coarse",
+      "polisher": "contract_both",
+      "budget": 512,
+      "query_sha256": "bea980786cf0e95557dabb1062de71db907bb111cb6b04a2f8bc4ac0780eaac2"
+    },
+    {
+      "task": "b04_near_fine",
+      "polisher": "contract_secant",
+      "budget": 1024,
+      "query_sha256": "a85478cfbbef75e4ad63e460a8ff2b7adeb8999ea0606be6a1a4984996e5da1c"
+    },
+    {
+      "task": "b04_far_coarse",
+      "polisher": "lbfgsb",
+      "budget": 512,
+      "query_sha256": "659dfea076430b5c4086733c975570588bc8eb0db9427b646207ea7632bced75"
+    },
+    {
+      "task": "b04_far_fine",
+      "polisher": "contract_both",
+      "budget": 1024,
+      "query_sha256": "9ccbfa274eb38e9ecf253186f88e14f3cfeb2cfa38aae0c51cf7fe025e9266e5"
+    },
+    {
+      "task": "b05_near_coarse",
+      "polisher": "contract_secant",
+      "budget": 512,
+      "query_sha256": "1576e424dfd66dd5740a402a69bdb03bed5f93d9eddff1976beb0ab03a6a8078"
+    },
+    {
+      "task": "b05_near_fine",
+      "polisher": "lbfgsb",
+      "budget": 1024,
+      "query_sha256": "ff3b096691394b62585fe1b56fbcea6f888c6a9082e3b12029220c3430636994"
+    },
+    {
+      "task": "b05_far_coarse",
+      "polisher": "contract_both",
+      "budget": 512,
+      "query_sha256": "4b1cde84f6ef12daa9fc0fb6d142deeb3b2b88a1d77feca8f81213267c1444c7"
+    },
+    {
+      "task": "b05_far_fine",
+      "polisher": "contract_secant",
+      "budget": 1024,
+      "query_sha256": "487ff4a5ccff7c98d8e203569b9488b1d689c495d033f88ea1cf6e1788ecedbc"
+    },
+    {
+      "task": "b06_near_coarse",
+      "polisher": "lbfgsb",
+      "budget": 512,
+      "query_sha256": "ce8ec22946b7cf3f517681ba6468650c50be44cf2eb9eaedc35aac4a29f929e8"
+    },
+    {
+      "task": "b06_near_fine",
+      "polisher": "contract_both",
+      "budget": 1024,
+      "query_sha256": "1680e3b355c07321373567fb5e3306b99e967ae5a30d8cf943bf690c8916e2f3"
+    },
+    {
+      "task": "b06_far_coarse",
+      "polisher": "contract_secant",
+      "budget": 512,
+      "query_sha256": "e97b57cd9dcd3d7692526ad5d2e808268d3eadc33751c8cf93f6bfbd78e68135"
+    },
+    {
+      "task": "b06_far_fine",
+      "polisher": "lbfgsb",
+      "budget": 1024,
+      "query_sha256": "0ede739dbec4d1c7c33a788d1a0154cb51b41368ab88678794a86d931d39548a"
+    },
+    {
+      "task": "b07_near_coarse",
+      "polisher": "contract_both",
+      "budget": 512,
+      "query_sha256": "058a1a7dea78e8f388b8c561222dc578dd16fb8cca8d9c3347cfbadff5b983bc"
+    },
+    {
+      "task": "b07_near_fine",
+      "polisher": "contract_secant",
+      "budget": 1024,
+      "query_sha256": "9311ac969ae42901b07b0114fba34b82489fcbef52a58c9542f0b403b6da9dfe"
+    },
+    {
+      "task": "b07_far_coarse",
+      "polisher": "lbfgsb",
+      "budget": 512,
+      "query_sha256": "f3f5b789544c6cf67c6cb7c9ca98af68d2b9699332ec07e387c0e8938dc52e01"
+    },
+    {
+      "task": "b07_far_fine",
+      "polisher": "contract_both",
+      "budget": 1024,
+      "query_sha256": "6ec5fdf42ddabe2ac10d7d6815fbdc657e1149d1c166864fa219613ca9195f51"
+    },
+    {
+      "task": "b08_near_coarse",
+      "polisher": "contract_secant",
+      "budget": 512,
+      "query_sha256": "b022db2f79f80aa8fed173c7abd6df538da715a49466428b259047ef5a40dee9"
+    },
+    {
+      "task": "b08_near_fine",
+      "polisher": "lbfgsb",
+      "budget": 1024,
+      "query_sha256": "5f8bea78d9811a16f0e05035bbe4fe6380261e0aa343ecd72cd7e5353985269a"
+    },
+    {
+      "task": "b08_far_coarse",
+      "polisher": "contract_both",
+      "budget": 512,
+      "query_sha256": "b56670cfdecf8eaef6cee9abc3843a8f303f7ae37efc73ce3795588c79a15a65"
+    },
+    {
+      "task": "b08_far_fine",
+      "polisher": "contract_secant",
+      "budget": 1024,
+      "query_sha256": "aca16c94bd0be9aa173e0b895f66486c86cbf1e4442e1a5c8f596359ba20d30f"
+    },
+    {
+      "task": "b09_near_coarse",
+      "polisher": "lbfgsb",
+      "budget": 512,
+      "query_sha256": "840e6245d67902ee657ee8e6f6b2911b4d8f240fcf001f261ed2ef6190fea920"
+    },
+    {
+      "task": "b09_near_fine",
+      "polisher": "contract_both",
+      "budget": 1024,
+      "query_sha256": "fa2c2404cafb668a27d4d751cccb2cb859cbb5c7d13cbb849536770791e993dd"
+    },
+    {
+      "task": "b09_far_coarse",
+      "polisher": "contract_secant",
+      "budget": 512,
+      "query_sha256": "a46a47a66629c0e6f7964204175416f913926f799d037d961efcbfa38299e99c"
+    },
+    {
+      "task": "b09_far_fine",
+      "polisher": "lbfgsb",
+      "budget": 1024,
+      "query_sha256": "1a3742c6d50be3143c36f3186cc9114ab7bfc63315b750ee6667fedbbd1d821d"
+    },
+    {
+      "task": "b10_near_coarse",
+      "polisher": "contract_both",
+      "budget": 512,
+      "query_sha256": "0b4120f4412d12827a9123b9dff87c294d9233aed90f8921f22ca4fd16bbcd52"
+    },
+    {
+      "task": "b10_near_fine",
+      "polisher": "contract_secant",
+      "budget": 1024,
+      "query_sha256": "a702f5877856a45d9b5586a999615ea86424afd02123a55b9c54200f4dc06200"
+    },
+    {
+      "task": "b10_far_coarse",
+      "polisher": "lbfgsb",
+      "budget": 512,
+      "query_sha256": "91cebe3b4b7a7a6f4f9414a7cdccad5e8e822911db8fd1b21091ba065568fbd4"
+    },
+    {
+      "task": "b10_far_fine",
+      "polisher": "contract_both",
+      "budget": 1024,
+      "query_sha256": "03b892713e43743c2b58714c62c5987dfe81721f0ca5b0a5726fe7e3dbc3ad7e"
+    },
+    {
+      "task": "b11_near_coarse",
+      "polisher": "contract_secant",
+      "budget": 512,
+      "query_sha256": "5ca9a6bf77c4d313fed17029d89a4bcbdde87d1aa486b3283e3e0ffa97d72aa7"
+    },
+    {
+      "task": "b11_near_fine",
+      "polisher": "lbfgsb",
+      "budget": 1024,
+      "query_sha256": "efdb5fc301fa3771975717ec9b895395ef6d1cdb95e892a1ff091f80bd0fefcb"
+    },
+    {
+      "task": "b11_far_coarse",
+      "polisher": "contract_both",
+      "budget": 512,
+      "query_sha256": "a2490137ee8910bd4699aa19beb4a5a92fb8f0867f48dac6016744fb078072ed"
+    },
+    {
+      "task": "b11_far_fine",
+      "polisher": "contract_secant",
+      "budget": 1024,
+      "query_sha256": "37fc9341e23e0fb51834f5238ac0ed6e3824fae50e8407cd7c7ece84c067dda2"
+    }
+  ]
+}

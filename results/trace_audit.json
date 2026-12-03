@@ -1,0 +1,20 @@
+{
+  "runs": 3456,
+  "requests": 2654208,
+  "physical_calls": 2634360,
+  "cache_hits": 19848,
+  "replayed_sessions": 3462,
+  "replayed_requests": 10440,
+  "paired_groups": 1152,
+  "violations": 0,
+  "checks": [
+    "exact request bits/phases",
+    "backend provenance",
+    "session key and eligibility",
+    "session transcript restoration",
+    "complete logical result hash",
+    "budget/phase counts",
+    "quality unchanged",
+    "frozen output checksums"
+  ]
+}

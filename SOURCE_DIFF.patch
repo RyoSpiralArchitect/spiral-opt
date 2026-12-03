@@ -1,0 +1,386 @@
+--- v0.17/spiral_opt.py
++++ v0.18/spiral_opt.py
+@@ -2357,6 +2357,383 @@
+         out['oracle_trace']=oracle.records
+     return out
+ 
++# ============================================================================
++# v0.18: fixed-scope compact replay. Earlier APIs remain byte-preserved.
++# No objective-call savings beyond raw-value sharing, no reinvestment.
++# ============================================================================
++COMPACT_REPLAY_VERSION = '0.18.0'
++
++
++@dataclass(frozen=True, slots=True)
++class _CompactScope:
++    """Owned scalar/frozen settings for one serial tail block, never updated."""
++    kind: str
++    units: UnitMap1D
++    contract: LocalContract1D
++    requested_gap: float | None
++    bounds: tuple
++    objective_revision: str
++    fd_relative: float
++    relative_fd: bool
++    cfg: _sched_Config
++    digest: str
++
++
++@dataclass(frozen=True, slots=True)
++class _CompactCapsule:
++    key: tuple
++    source_session: int
++    rows: tuple
++    raw_checks: tuple
++    query_bytes: bytes
++    phase_counts: tuple
++    counter_deltas: tuple
++    end_phase: str
++    end_current: tuple
++    # Privately owned report, read-only after capture. Nested data is shared only
++    # inside this call and detached before returning a public mutable result.
++    report: dict
++
++
++def _compact_report_copy(value):
++    """Copy a known plain-data result tree, not arbitrary Python objects."""
++    if isinstance(value, dict):
++        return {k: _compact_report_copy(v) for k, v in value.items()}
++    if isinstance(value, list):
++        return [_compact_report_copy(v) for v in value]
++    if isinstance(value, tuple):
++        return tuple(_compact_report_copy(v) for v in value)
++    if value is None or isinstance(value, (str, int, float, bool, bytes)):
++        return value
++    raise TypeError('non-plain diagnostic payload in compact replay')
++
++
++class _CompactTerminalSessionReuse:
++    """One owned fixed scope and at most one eligible terminal capsule.
++
++    Only used by the synchronous public runner below. No callbacks expose state
++    or a configuration mutation API. Construct a NEW manager to change numerical
++    settings or the objective revision. Private-state mutation is unsupported.
++    Cached raw data is still preflighted on every replay before changing counters.
++    """
++    _COUNTERS = _TerminalSessionReuse._COUNTERS
++
++    def __init__(self, *, enabled, oracle):
++        if not isinstance(enabled, bool):
++            raise TypeError('session_reuse must be bool')
++        if enabled and oracle.mode != 'tail':
++            raise ValueError('session replay requires reuse="tail"')
++        self.enabled = enabled
++        self.oracle = oracle
++        self.scope = None
++        self.entry = None
++        self.logs = []
++        self.solver_calls = self.replays = self.replayed_requests = self.replayed_njev = 0
++        self.scope_builds = 0
++        self._report_indices = []
++
++    def bind(self, state, kind, units, contract, requested_gap):
++        if self.scope is not None:
++            raise RuntimeError('compact scope is already bound; create a new context')
++        # Construct privately owned frozen copies. Do not retain caller-owned
++        # dataclass subclasses or nested configuration containers.
++        from dataclasses import fields
++        owned_units = UnitMap1D(tuple(units.bounds), units.coordinate_normalization,
++                                units.value_scale, units.offset)
++        owned_contract = LocalContract1D(**{
++            f.name: getattr(contract, f.name) for f in fields(LocalContract1D)})
++        owned_cfg = _sched_Config(**{
++            f.name: getattr(state.cfg, f.name) for f in fields(_sched_Config)})
++        e = state.ev
++        spec = _terminal_exact(dict(
++            implementation=COMPACT_REPLAY_VERSION,
++            objective_revision=self.oracle.objective_revision,
++            kind=kind, bounds=tuple(e.bounds), units=owned_units,
++            contract=owned_contract, requested_gap=requested_gap,
++            relative_fd=e.relative, fd_relative=e.fd_relative, cfg=owned_cfg,
++            native_options=dict(maxiter=100, gtol=1e-6, ftol=1e-12)))
++        digest = hashlib.sha256(repr(spec).encode()).hexdigest()
++        self.scope = _CompactScope(kind, owned_units, owned_contract, requested_gap,
++            tuple(e.bounds), self.oracle.objective_revision, e.fd_relative,
++            e.relative, owned_cfg, digest)
++        self.scope_builds += 1
++
++    @staticmethod
++    def key(state):
++        return (_tail_struct.pack('!dd', state.ev.best_x, state.ev.best_f), state.ticket)
++
++    def _preflight(self, state, cap):
++        e, o = state.ev, self.oracle
++        n = len(cap.rows)
++        if not o._session or o.mode != 'tail' or state.remaining <= 0:
++            return False
++        if n >= state.ticket or e.nfev+n > e.budget or o.n_requests+n > o.max_requests:
++            return False
++        # Source values must remain in the exact raw cache. A missing cache is a
++        # miss, not permission to evaluate an objective while claiming replay.
++        for raw_key, value_bytes in cap.raw_checks:
++            raw = o._cache.get(raw_key)
++            if raw is None:
++                return False
++            if _tail_struct.pack('!d', raw[0]) != value_bytes:
++                raise RuntimeError('raw-cache value corrupted before compact replay')
++            if raw[3] >= o._session:
++                return False
++        return True
++
++    def _replay(self, state, reason, cap):
++        e, o = state.ev, self.oracle
++        n0, f0, x0 = e.nfev, e.best_f, e.best_x
++        prefix = e.query_hash.hexdigest()
++        count = len(cap.rows)
++        request0 = o.n_requests
++
++        # All these points were already observed in this same run, and the
++        # eligibility condition proves no query can improve the unchanged archive.
++        # points/max_abs_x/improvements therefore need no change.
++        e.query_hash.update(cap.query_bytes)
++        o.request_hash.update(cap.query_bytes)
++        e.queries.extend([list(row) for row in cap.rows])
++        e.nfev += count
++        o.n_requests += count
++        o.n_hits += count
++        o.cross_session_hits += count
++        for phase, delta in cap.phase_counts:
++            e.counts[phase] += delta
++            o.request_phase_counts[phase] += delta
++            o.hit_phase_counts[phase] += delta
++        for name, delta in zip(self._COUNTERS, cap.counter_deltas):
++            setattr(e, name, getattr(e, name)+delta)
++        e.phase = cap.end_phase
++        e.current_x, e.current_f = cap.end_current
++
++        if o.record_trace:
++            for i, ((x, value, phase), (raw_key, _)) in enumerate(zip(cap.rows, cap.raw_checks)):
++                _, source_eval, source_request, source_session = o._cache[raw_key]
++                o.records.append(dict(request=request0+i+1, evaluation=source_eval,
++                    x=x, value=value, phase=phase, session=o._session, cache_hit=True,
++                    source_request=source_request, source_session=source_session,
++                    session_replayed=True, source_terminal_session=cap.source_session))
++
++        state.last_gain = (f0-e.best_f)/max(1., abs(f0))
++        state.last_used_cap = count == state.ticket
++        state.last_polish_n, state.last_polish_best = e.nfev, e.best_f
++        state.x = e.best_x
++        # Copy-on-write top level. The private nested source report stays read-only
++        # through the numerical loop; public copies are detached in finish_reports.
++        session = dict(cap.report)
++        session.update(n_start=n0, n_end=e.nfev, before_f=f0, after_f=e.best_f,
++            start_x=x0, end_best_x=state.x, reason=reason,
++            relative_gain=state.last_gain, query_prefix_start=prefix,
++            query_prefix_end=e.query_hash.hexdigest())
++        self._report_indices.append(len(state.sessions))
++        state.sessions.append(session)
++        state.remaining -= 1
++        e.begin_slice(e.budget)
++        self.replays += 1
++        self.replayed_requests += count
++        self.replayed_njev += cap.counter_deltas[0]
++
++    def execute(self, state, reason, *, tail_number):
++        if self.scope is None:
++            raise RuntimeError('bind a compact scope before use')
++        e, scope = state.ev, self.scope
++        n0 = e.nfev
++        key = self.key(state)
++        entry = self.entry if self.enabled else None
++        if entry is not None and entry.key == key and self._preflight(state, entry):
++            self._replay(state, reason, entry)
++            self.logs.append(dict(tail_session=tail_number, mode='replayed',
++                source_session=entry.source_session, request_start=n0,
++                request_end=e.nfev, requests=e.nfev-n0,
++                saved_solver_invocations=1, eligibility='completed_exact_noop',
++                dynamic_key_hex=key[0].hex(), allowance=key[1]))
++            return
++        counters = tuple(getattr(e, f) for f in self._COUNTERS)
++        self.solver_calls += 1
++        _integrated_polish(state, reason, scope.kind, scope.units,
++                           scope.contract, scope.requested_gap)
++        session = state.sessions[-1]
++        queries = e.queries[n0:e.nfev]  # new outer slice, no deep copy
++        eligible, why = _TerminalSessionReuse.eligibility(session, queries)
++        # Preserve the last eligible entry on an ineligible miss. Because the
++        # archive improves monotonically, a different incumbent cannot revert.
++        if self.enabled and eligible:
++            rows = tuple(tuple(row) for row in queries)
++            raw_checks = tuple((_tail_struct.pack('!d', x), _tail_struct.pack('!d', v))
++                               for x, v, _ in rows)
++            query_bytes = b''.join(_tail_struct.pack('<dd', x, v) for x, v, _ in rows)
++            phases = tuple(Counter(row[2] for row in rows).items())
++            self.entry = _CompactCapsule(key, tail_number, rows, raw_checks,
++                query_bytes, phases,
++                tuple(getattr(e, f)-v for f, v in zip(self._COUNTERS, counters)),
++                e.phase, (e.current_x, e.current_f), session)
++        self.logs.append(dict(tail_session=tail_number, mode='computed', source_session=None,
++            request_start=n0, request_end=e.nfev, requests=e.nfev-n0,
++            saved_solver_invocations=0, eligibility=why,
++            dynamic_key_hex=key[0].hex(), allowance=key[1]))
++
++    def finish_reports(self, state):
++        # Included in the public function and in end-to-end timing. Callers receive
++        # independent mutable result trees, not aliases of another session's report.
++        for index in self._report_indices:
++            report = state.sessions[index]
++            for key, value in tuple(report.items()):
++                if isinstance(value, (dict, list, tuple)):
++                    report[key] = _compact_report_copy(value)
++        self._report_indices.clear()
++
++
++def minimize_compact_terminal_1d(fun: Callable[[float], float], *, x0: float=0.,
++        bounds=(-16.,16.), seed: int=0, max_requests: int=1024,
++        proposal: str='no_small33', polisher: str='lbfgsb',
++        contract: LocalContract1D | None=None, requested_gap: float | None=None,
++        polish_scale_multiplier: float=1., reuse: str='off', session_reuse: bool=False,
++        deterministic: bool=False, objective_revision: str | None=None,
++        trace: bool=False) -> dict:
++    """Compact fixed-scope version of exact completed-noop reuse; older APIs unchanged.
++
++    session_reuse=True requires reuse='tail' and an immutable pure objective.
++    Native local work is skipped ONLY for an exact terminal-key hit. Its transcript
++    is still replayed through request accounting: same clocks, caps and archive.
++    One owned numerical scope is fixed at tail entry. Query hashes and counters
++    are updated from verified cached transcripts. Report detachment is paid before
++    this API returns. No saved work is reinvested. Logical counts are retained;
++    session_accounting separately exposes actually executed local-solver calls.
++    Global quality remains unverified. Serial use only, memory is run-local.
++    """
++    if polisher not in CONTRACT_GLOBAL_POLISHERS:
++        raise ValueError('unknown integrated polisher')
++    if proposal not in PROPOSALS_1D:
++        raise ValueError('unknown proposal')
++    if not math.isfinite(polish_scale_multiplier) or polish_scale_multiplier<=0:
++        raise ValueError('invalid polish scale multiplier')
++    if requested_gap is not None and (not math.isfinite(requested_gap) or requested_gap<=0):
++        raise ValueError('requested_gap must be positive and finite')
++    if contract is not None and not isinstance(contract,LocalContract1D):
++        raise TypeError('contract must be a LocalContract1D')
++    oracle=ExactTailOracle(fun,mode=reuse,deterministic=deterministic,
++        objective_revision=objective_revision,max_requests=max_requests,
++        max_evaluations=max_requests,record_trace=trace)
++    manager=_CompactTerminalSessionReuse(enabled=session_reuse,oracle=oracle)
++    state=_proposal_create(oracle,seed,max_requests,bounds,x0)
++    e=state.ev
++    oracle.bind_phase(lambda:e.phase)
++    if contract is None:
++        contract=LocalContract1D(step_radius=(e.bounds[1]-e.bounds[0])/8.)
++    units=None
++    calibration=None
++    logs=[]
++    tail=[]
++
++    def polish(reason):
++        nonlocal units,calibration
++        if units is None:
++            vals=[q[1] for q in e.queries]
++            spread=max(vals)-min(vals)
++            if not math.isfinite(spread):
++                raise FloatingPointError('paid-history scale overflows')
++            identified=spread>0
++            scale=(spread if identified else 1.)*polish_scale_multiplier
++            units=UnitMap1D(e.bounds,False,scale,vals[0])
++            calibration=dict(source='paid_prefix_before_first_polish',extra_calls=0,
++                n_prefix=e.nfev,query_prefix_sha256=e.query_hash.hexdigest(),
++                value_min=min(vals),value_max=max(vals),observed_span=spread,
++                scale_identified=identified,value_scale=scale,offset=vals[0],
++                coordinate_normalization=False,scale_multiplier=polish_scale_multiplier)
++        late=reason=='reserve_fallback'
++        before=oracle.accounting()
++        if late:
++            oracle.begin_tail_session(len(tail)+1)
++        try:
++            if late:
++                if manager.scope is None:
++                    manager.bind(state,polisher,units,contract,requested_gap)
++                manager.execute(state,reason,tail_number=len(tail)+1)
++            else:
++                manager.solver_calls += 1
++                _integrated_polish(state,reason,polisher,units,contract,requested_gap)
++        finally:
++            if late:
++                oracle.end_tail_session()
++        if late:
++            after=oracle.accounting()
++            s=state.sessions[-1]
++            tail.append(dict(session=len(tail)+1,request_start=s['n_start'],request_end=s['n_end'],
++                n_requests=after['n_requests']-before['n_requests'],
++                n_evaluations=after['n_evaluations']-before['n_evaluations'],
++                n_cache_hits=after['n_cache_hits']-before['n_cache_hits'],
++                same_session_hits=after['same_session_hits']-before['same_session_hits'],
++                cross_session_hits=after['cross_session_hits']-before['cross_session_hits'],
++                start_x=s['start_x'],end_best_x=s['end_best_x'],before_f=s['before_f'],after_f=s['after_f'],
++                cap=s['cap'],native_success=s['native_success'],message=s['message'],
++                exhausted=s['calls']==s['cap']))
++
++    # Unchanged policy loop: nfev and all slice boundaries are REQUEST indices.
++    with warnings.catch_warnings():
++        warnings.simplefilter('ignore',OptimizeWarning)
++        warnings.simplefilter('ignore',RuntimeWarning)
++        while e.nfev<e.budget:
++            before=e.nfev
++            reserve=state.remaining*state.ticket
++            forced=state.remaining>0 and (state.finalizing or e.budget-e.nfev<=reserve)
++            if forced:
++                state.finalizing=True
++                polish('reserve_fallback')
++            elif state.remaining==4 and e.nfev>=int(e.budget*state.cfg.event_warmup_fraction):
++                polish('early_clock')
++            else:
++                e.begin_slice(e.budget-reserve)
++                try:
++                    state.x=_sched_short_local(e,state.x)
++                    state.x=_proposal_propose(state,proposal,seed%3,logs)
++                    state.cycles+=1
++                except _sched_SliceExhausted:
++                    if e.slice_best_x is not None:
++                        state.x=e.slice_best_x
++            if e.nfev==before:
++                raise RuntimeError('no progress in integrated budget loop')
++    manager.finish_reports(state)
++    logical=_state_result(state,include_queries=trace)
++    logical.update(x=e.best_x,fun=e.best_f,polisher=polisher,method=proposal,seed=seed,
++        budget=max_requests,bounds=list(e.bounds),status='budget_exhausted',
++        polish_cap_each=state.ticket,proposal_log=logs,calibration=calibration,version=__version__,
++        algorithm='spiral_local_contract_v014',
++        quality=dict(requested_gap=requested_gap,status='unverified',gap_upper=None,evidence_source=None,assumptions=[]),
++        verification_calls=0,global_certified=False)
++    account=oracle.accounting()
++    if e.nfev!=account['n_requests'] or e.query_hash.hexdigest()!=account['request_sha256']:
++        raise RuntimeError('oracle / request ledger mismatch')
++    if account['n_requests']!=account['n_evaluations']+account['n_cache_hits']:
++        raise RuntimeError('oracle accounting mismatch')
++    if any(v>state.ticket for v in (t['n_requests'] for t in tail)):
++        raise RuntimeError('tail request allowance exceeded')
++    out=dict(x=e.best_x,fun=e.best_f,nfev=account['n_evaluations'],
++        n_requests=e.nfev,n_cache_hits=account['n_cache_hits'],max_requests=max_requests,
++        budget_basis='requests_no_reinvestment',reuse_mode=reuse,objective_revision=objective_revision,
++        status='request_budget_exhausted',quality=copy.deepcopy(logical['quality']),
++        global_certified=False,verification_calls=0,version=COMPACT_REPLAY_VERSION,
++        accounting=account,tail_sessions=tail,logical_result=logical)
++    out['session_reuse_enabled']=session_reuse
++    out['session_accounting']=dict(
++        logical_polish_sessions=len(state.sessions),
++        executed_solver_calls=manager.solver_calls,
++        replayed_sessions=manager.replays,
++        replayed_requests=manager.replayed_requests,
++        logical_njev=e.njev,
++        executed_njev=e.njev-manager.replayed_njev,
++        reused_njev=manager.replayed_njev,
++        cached_terminal_entries=int(manager.entry is not None),
++        fixed_scope_builds=manager.scope_builds,
++        fixed_scope_sha256=manager.scope.digest if manager.scope else None,
++        session_records=manager.logs,
++    )
++    if manager.solver_calls+manager.replays != len(state.sessions):
++        raise RuntimeError('session work accounting mismatch')
++    if trace:
++        out['oracle_trace']=oracle.records
++    return out
++
+ def _cli():
+     import argparse
+     parser = argparse.ArgumentParser(description='Spiral Opt: standard 1D core and experimental 2D polishing')

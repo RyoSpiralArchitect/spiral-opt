@@ -1,0 +1,245 @@
+{
+  "status": "Post-outcome diagnosis. Profiled times are not the serial native timing endpoint. No implementation retuning.",
+  "data": {
+    "values": {
+      "runs": 100,
+      "records": [
+        {
+          "file": "spiral_opt.py",
+          "line": 1605,
+          "name": "_integrated_polish",
+          "primitive_calls": 400,
+          "calls": 400,
+          "own_seconds": 0.01813191,
+          "cumulative_seconds": 0.196077844
+        },
+        {
+          "file": "copy.py",
+          "line": 119,
+          "name": "deepcopy",
+          "primitive_calls": 100,
+          "calls": 1100,
+          "own_seconds": 0.003189396,
+          "cumulative_seconds": 0.006214515
+        },
+        {
+          "file": "experiment.py",
+          "line": 32,
+          "name": "execute",
+          "primitive_calls": 100,
+          "calls": 100,
+          "own_seconds": 0.001217418,
+          "cumulative_seconds": 2.4620288720000003
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 1404,
+          "name": "polish_contract_1d",
+          "primitive_calls": 400,
+          "calls": 400,
+          "own_seconds": 0.028698861000000003,
+          "cumulative_seconds": 0.17514209
+        }
+      ]
+    },
+    "heavy": {
+      "runs": 100,
+      "records": [
+        {
+          "file": "spiral_opt.py",
+          "line": 1605,
+          "name": "_integrated_polish",
+          "primitive_calls": 200,
+          "calls": 200,
+          "own_seconds": 0.006448721,
+          "cumulative_seconds": 0.140141176
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2138,
+          "name": "_preflight",
+          "primitive_calls": 200,
+          "calls": 200,
+          "own_seconds": 0.0017964830000000002,
+          "cumulative_seconds": 0.0047259680000000005
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2150,
+          "name": "_replay",
+          "primitive_calls": 200,
+          "calls": 200,
+          "own_seconds": 0.005197828000000001,
+          "cumulative_seconds": 0.099044779
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2062,
+          "name": "_terminal_exact",
+          "primitive_calls": 3100,
+          "calls": 15700,
+          "own_seconds": 0.036760745000000004,
+          "cumulative_seconds": 0.078235524
+        },
+        {
+          "file": "copy.py",
+          "line": 119,
+          "name": "deepcopy",
+          "primitive_calls": 500,
+          "calls": 30000,
+          "own_seconds": 0.048567689000000004,
+          "cumulative_seconds": 0.096049619
+        },
+        {
+          "file": "experiment.py",
+          "line": 32,
+          "name": "execute",
+          "primitive_calls": 100,
+          "calls": 100,
+          "own_seconds": 0.0018293810000000001,
+          "cumulative_seconds": 2.7680292910000004
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2186,
+          "name": "execute",
+          "primitive_calls": 300,
+          "calls": 300,
+          "own_seconds": 0.005679544000000001,
+          "cumulative_seconds": 0.28004273900000004
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2105,
+          "name": "key",
+          "primitive_calls": 300,
+          "calls": 300,
+          "own_seconds": 0.004249181,
+          "cumulative_seconds": 0.075630107
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 1404,
+          "name": "polish_contract_1d",
+          "primitive_calls": 200,
+          "calls": 200,
+          "own_seconds": 0.017754517,
+          "cumulative_seconds": 0.132054474
+        }
+      ]
+    },
+    "compact": {
+      "runs": 100,
+      "records": [
+        {
+          "file": "spiral_opt.py",
+          "line": 2398,
+          "name": "_compact_report_copy",
+          "primitive_calls": 800,
+          "calls": 5800,
+          "own_seconds": 0.009527615000000001,
+          "cumulative_seconds": 0.012453181
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 1605,
+          "name": "_integrated_polish",
+          "primitive_calls": 200,
+          "calls": 200,
+          "own_seconds": 0.006750486000000001,
+          "cumulative_seconds": 0.15120824900000002
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2465,
+          "name": "_preflight",
+          "primitive_calls": 200,
+          "calls": 200,
+          "own_seconds": 0.000640265,
+          "cumulative_seconds": 0.001415751
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2484,
+          "name": "_replay",
+          "primitive_calls": 200,
+          "calls": 200,
+          "own_seconds": 0.0037109800000000004,
+          "cumulative_seconds": 0.006128448000000001
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2062,
+          "name": "_terminal_exact",
+          "primitive_calls": 500,
+          "calls": 4400,
+          "own_seconds": 0.010769771000000001,
+          "cumulative_seconds": 0.023272983
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2435,
+          "name": "bind",
+          "primitive_calls": 100,
+          "calls": 100,
+          "own_seconds": 0.0037854620000000003,
+          "cumulative_seconds": 0.037745168
+        },
+        {
+          "file": "copy.py",
+          "line": 119,
+          "name": "deepcopy",
+          "primitive_calls": 100,
+          "calls": 1100,
+          "own_seconds": 0.002383201,
+          "cumulative_seconds": 0.006137231000000001
+        },
+        {
+          "file": "experiment.py",
+          "line": 32,
+          "name": "execute",
+          "primitive_calls": 100,
+          "calls": 100,
+          "own_seconds": 0.002203417,
+          "cumulative_seconds": 2.5561498410000003
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2537,
+          "name": "execute",
+          "primitive_calls": 300,
+          "calls": 300,
+          "own_seconds": 0.004783633000000001,
+          "cumulative_seconds": 0.058452044
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2576,
+          "name": "finish_reports",
+          "primitive_calls": 100,
+          "calls": 100,
+          "own_seconds": 0.0029561160000000004,
+          "cumulative_seconds": 0.016376032000000002
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 2461,
+          "name": "key",
+          "primitive_calls": 300,
+          "calls": 300,
+          "own_seconds": 0.00020830500000000002,
+          "cumulative_seconds": 0.00044286300000000005
+        },
+        {
+          "file": "spiral_opt.py",
+          "line": 1404,
+          "name": "polish_contract_1d",
+          "primitive_calls": 200,
+          "calls": 200,
+          "own_seconds": 0.021261903000000002,
+          "cumulative_seconds": 0.14282835800000002
+        }
+      ]
+    }
+  }
+}

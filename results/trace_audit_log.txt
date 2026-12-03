@@ -1,0 +1,26 @@
+{'runs': 576, 'requests': 442368, 'physical_calls': 439050, 'cache_hits': 3318, 'replayed_sessions': 608, 'replayed_requests': 1824}
+{'runs': 1152, 'requests': 884736, 'physical_calls': 878163, 'cache_hits': 6573, 'replayed_sessions': 1174, 'replayed_requests': 3522}
+{'runs': 1728, 'requests': 1327104, 'physical_calls': 1317246, 'cache_hits': 9858, 'replayed_sessions': 1732, 'replayed_requests': 5196}
+{'runs': 2304, 'requests': 1769472, 'physical_calls': 1756257, 'cache_hits': 13215, 'replayed_sessions': 2328, 'replayed_requests': 6984}
+{'runs': 2880, 'requests': 2211840, 'physical_calls': 2195361, 'cache_hits': 16479, 'replayed_sessions': 2894, 'replayed_requests': 8682}
+{'runs': 3456, 'requests': 2654208, 'physical_calls': 2634360, 'cache_hits': 19848, 'replayed_sessions': 3462, 'replayed_requests': 10440}
+{
+  "runs": 3456,
+  "requests": 2654208,
+  "physical_calls": 2634360,
+  "cache_hits": 19848,
+  "replayed_sessions": 3462,
+  "replayed_requests": 10440,
+  "paired_groups": 1152,
+  "violations": 0,
+  "checks": [
+    "exact request bits/phases",
+    "backend provenance",
+    "session key and eligibility",
+    "session transcript restoration",
+    "complete logical result hash",
+    "budget/phase counts",
+    "quality unchanged",
+    "frozen output checksums"
+  ]
+}

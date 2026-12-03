@@ -1,0 +1,116 @@
+# Spiral Opt v0.18: compact terminal replay
+
+Single-file bounded 1D research optimizer and explicit experimental local APIs.
+Read REPORT.md and DECISIONS.md for the measured adoption decision. This adds a
+new opt-in API; every v0.17 public API and its old code remains unchanged.
+
+## Use one file
+
+Only `spiral_opt.py`, Python, NumPy and SciPy are needed at runtime. No baseline,
+manifest, comparison script or previous project directory is imported.
+
+```python
+import math
+from spiral_opt import minimize_compact_terminal_1d
+
+f = lambda x: math.sin(2*x) + .5*math.cos(5*x) + .05*(x-2)**2
+r = minimize_compact_terminal_1d(
+    f, bounds=(-16.,16.), x0=0., max_requests=512, seed=0,
+    polisher='contract_secant', reuse='tail', session_reuse=True,
+    deterministic=True, objective_revision='immutable-objective-v1',
+    requested_gap=1e-6,
+)
+print(r['x'], r['fun'])
+print(r['n_requests'], r['nfev'], r['n_cache_hits'])
+print(r['session_accounting']['executed_solver_calls'])
+print(r['session_accounting']['replayed_sessions'])
+print(r['quality']['status'])  # unverified, NOT a global certificate
+```
+
+`reuse='off', session_reuse=False` remain the defaults. `lbfgsb` remains the
+polisher default. Replay requires raw sharing (`reuse='tail'`), an explicit
+immutable deterministic side-effect-free objective contract and revision label.
+No cross-run cache, concurrency or external callbacks into numerical state.
+A new objective, map or settings need a NEW run/context. Frozen settings do not
+prove objective purity or make mutable external data safe.
+
+`n_requests` is the logical budget (including replayed requests), `nfev` is the
+actual physical objective-call count. Saved work is NOT reinvested. Logical
+iteration/gradient counts are not newly executed computations on a replay.
+Actual solver calls and reused derivative diagnostics are reported separately.
+
+## What changed
+
+- Bind privately owned frozen numerical settings once at the final block.
+- Compare only start x/f binary64 bits and the cap on each ticket.
+- Require the SAME previous eligibility as v0.17: native success, below cap,
+  no external verification, exactly unchanged global archive x/f.
+- Check every raw source value before replay. Cache absence is a miss; corrupted
+  cached values raise. Do not reuse partial or failed local computation as done.
+- Batch the EXACT old query bytes into the hash and add ledger/counter deltas.
+  No solver or backend call occurs on a replay.
+- Keep private diagnostic references read-only while numerical work runs;
+  detach nested output trees before the public API returns. Output copies are
+  included in timing. The live algorithm never inspects those nested reports.
+
+This is NOT simply a saved digest appended to another digest. The original
+serialized x/f bytes are fed into both existing SHA-256 streams, preserving the
+full logical transcript hash. Source raw-cache provenance remains inspectable.
+
+Single-entry storage is sufficient for this tested final block: the archive is
+monotone, settings fixed, and a different incumbent does not later revert.
+No-op session reuse is not a proof of an optimum or requested accuracy.
+
+## Reproduce
+
+Measured environment: Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0. Reproduction pins,
+not a claim these are newest versions. Keep delivered outputs; work on a COPY.
+
+```bash
+python -m pip install -r requirements-dev.txt
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest -q tests
+python demo.py
+python analyze.py
+python replay.py
+```
+
+For an exact full rerun, archive `results/runs.jsonl.gz`, `query_traces.jsonl.gz`
+and `completion.json` first. Keep manifest, manifest seal and freeze.
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+    python experiment.py --run --workers 4
+python analyze.py
+python audit.py
+```
+
+`audit.py` requires the separately supplied all-query trace in `results/`.
+The compact ZIP contains the finished trace audit and its checksum.
+
+For the predeclared serial timing, archive `results/timing.json`, ensure no
+experiments/audits are running, then:
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python timing.py
+```
+
+Context creation, failed hits, full logical records, hashing and report copies
+are inside each measured call. GC is enabled, one allowed CPU is selected when
+supported, orders interleaved, no artificial delays. See timing.json for all raw
+repeats and batch results. This is a host-specific implementation experiment.
+
+## Package
+
+- `spiral_opt.py`: runnable monolith, historical version string preserved for
+  old logical result parity; new API version is COMPACT_REPLAY_VERSION=0.18.0.
+- `baseline_v017/spiral_opt.py`: unchanged comparison source, not runtime dependency.
+- `baseline/spiral_opt_v016.py`: inherited unit-test comparator only.
+- `experiment.py`, `panel.py`, `analyze.py`, `timing.py`: frozen recipes.
+- `audit.py`, `replay.py`, `tests/`: invariants and mechanical validation.
+- `fixtures_v017.jsonl.gz`: 48 saved previous results for parity, not new samples.
+- `manifest.json`, `freeze.json`: fresh parameters and in-session seals.
+- `results/`: raw results, timing repeats and completed audits.
+
+No fresh optimizer-quality score is claimed because every compared logical
+trajectory is identical. Tests and source hashes are evidence within their scope,
+not a formal equivalence proof. Do not infer cross-platform wall-time guarantees.

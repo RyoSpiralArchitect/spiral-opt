@@ -1,0 +1,113 @@
+timing batch 1 complete 1701
+timing batch 2 complete 3402
+timing batch 3 complete 5103
+{
+  "all": {
+    "cases": 27,
+    "heavy_vs_values": {
+      "median_ratio": 1.0591549306296373,
+      "min_ratio": 0.9380822130855149,
+      "max_ratio": 1.2116632754166934,
+      "faster_cases": 5
+    },
+    "compact_vs_values": {
+      "median_ratio": 1.0177560208541985,
+      "min_ratio": 0.9188164552994555,
+      "max_ratio": 1.0873028521410446,
+      "faster_cases": 9
+    },
+    "compact_vs_heavy": {
+      "median_ratio": 0.9651503940469632,
+      "min_ratio": 0.8911775916043132,
+      "max_ratio": 1.0938453608917098,
+      "faster_cases": 24
+    },
+    "compact_cpu_vs_values": {
+      "median_ratio": 1.0178066770249747,
+      "min_ratio": 0.9189807777574145,
+      "max_ratio": 1.0872292009947284,
+      "faster_cases": 9
+    }
+  },
+  "lbfgsb": {
+    "cases": 9,
+    "heavy_vs_values": {
+      "median_ratio": 1.0063527561173504,
+      "min_ratio": 0.9380822130855149,
+      "max_ratio": 1.1134660258568472,
+      "faster_cases": 4
+    },
+    "compact_vs_values": {
+      "median_ratio": 0.9856282357639121,
+      "min_ratio": 0.9188164552994555,
+      "max_ratio": 1.026437309238346,
+      "faster_cases": 6
+    },
+    "compact_vs_heavy": {
+      "median_ratio": 0.9696939923952583,
+      "min_ratio": 0.902854908231975,
+      "max_ratio": 1.0055455299641645,
+      "faster_cases": 8
+    },
+    "compact_cpu_vs_values": {
+      "median_ratio": 0.9856261890077604,
+      "min_ratio": 0.9189807777574145,
+      "max_ratio": 1.0263659738518938,
+      "faster_cases": 6
+    }
+  },
+  "contract_both": {
+    "cases": 9,
+    "heavy_vs_values": {
+      "median_ratio": 1.0768166772532521,
+      "min_ratio": 0.976983791457441,
+      "max_ratio": 1.2116632754166934,
+      "faster_cases": 1
+    },
+    "compact_vs_values": {
+      "median_ratio": 1.0424084716854225,
+      "min_ratio": 0.9943928010037913,
+      "max_ratio": 1.0798071596212424,
+      "faster_cases": 1
+    },
+    "compact_vs_heavy": {
+      "median_ratio": 0.9648672108239819,
+      "min_ratio": 0.8911775916043132,
+      "max_ratio": 1.0938453608917098,
+      "faster_cases": 8
+    },
+    "compact_cpu_vs_values": {
+      "median_ratio": 1.039602559826681,
+      "min_ratio": 0.9944716186337861,
+      "max_ratio": 1.0797172918578943,
+      "faster_cases": 1
+    }
+  },
+  "contract_secant": {
+    "cases": 9,
+    "heavy_vs_values": {
+      "median_ratio": 1.0591549306296373,
+      "min_ratio": 1.0112785517694245,
+      "max_ratio": 1.1390445882302016,
+      "faster_cases": 0
+    },
+    "compact_vs_values": {
+      "median_ratio": 1.0182904873459362,
+      "min_ratio": 0.9475822717859992,
+      "max_ratio": 1.0873028521410446,
+      "faster_cases": 2
+    },
+    "compact_vs_heavy": {
+      "median_ratio": 0.9567327789365623,
+      "min_ratio": 0.8939865022563447,
+      "max_ratio": 1.0198451896584488,
+      "faster_cases": 8
+    },
+    "compact_cpu_vs_values": {
+      "median_ratio": 1.0182928101759914,
+      "min_ratio": 0.9475235516707062,
+      "max_ratio": 1.0872292009947284,
+      "faster_cases": 2
+    }
+  }
+}
