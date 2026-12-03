@@ -52,6 +52,9 @@ def numerical(row, block, cell, prefixes):
         result = main.run_schedule(arm,counted,bounds,budget)
     elif arm == main.PARENT:
         result = main.relief.run_rule(arm,counted,bounds,budget,capture=True)
+    elif arm in solver.RULES:
+        # T2 and T4 are also witnessed directly with the original frozen registry.
+        result = solver.run_rule(arm,counted,bounds,budget,capture=True)
     else:
         result = neighbors.run_vertex(CUT[arm],counted,bounds,budget,capture=True)
     require(result["physical"] == int(row["physical"]) == len(paid)//16 and
