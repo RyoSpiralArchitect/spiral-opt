@@ -1,0 +1,235 @@
+{
+  "series": "relief",
+  "verification_source_sha256": "2be7b615193e0f36e21d0a032aff486f131a4adf97fae2e265b44931cc5ab784",
+  "python": "3.13.5",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "prior_centers": 13760,
+  "stages": [
+    {
+      "stage": "screen",
+      "summary_sha256": "e4168234669e39f0b501c7c21d7f18717716ffe900c44b908d24407f8fb1a4fe",
+      "raw_sha256": "3292f8348a217080c74d617e3de853d275e03af0ab650280d82bf9a7df66d9e0",
+      "blocks_sha256": "1fd66ceaca056d5f4421ea257f8cf5c3e8105dd98435f7ab15bbcf658730108d",
+      "examples_sha256": "9040a4844fee0472e909eaab157d625debc02eec9578d83324b4cb6a1fb27d5b",
+      "sources": {
+        "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+        "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+        "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+        "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+        "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+        "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b",
+        "experiments/allocation_sweep/relief.py": "bc33a88a9a863db9b54d2deeeadb25d80bad072935bed1b17d1420cf3ba488ab",
+        "experiments/allocation_sweep/relief_study.py": "3c4999177a5806ffa3692aa9574ba732511ee3088dec7cc6e45e6f3ca8084147"
+      },
+      "rows": 155648,
+      "errors": 0,
+      "paid": 59768832,
+      "winner": "r-spread-steep-off",
+      "control": {
+        "rows": 8192,
+        "scout_primary_hits": 540,
+        "mean_explore_calls": 26.4990234375,
+        "mean_polish_calls": 21.5009765625,
+        "primary_hits": 5785,
+        "strict_hits": 5785,
+        "mean_capped_gap": 0.26350706254387907,
+        "mean_physical": 384.0
+      },
+      "selected": {
+        "rows": 8192,
+        "scout_primary_hits": 540,
+        "mean_explore_calls": 37.7960205078125,
+        "mean_polish_calls": 10.2039794921875,
+        "primary_hits": 5835,
+        "strict_hits": 5829,
+        "mean_capped_gap": 0.2576088860983807,
+        "mean_physical": 384.0
+      },
+      "binary64_replays": 64,
+      "replay_only_calls": 24832,
+      "legacy_example_decision_sha256": "4d62e4e632fffe01706354b9061b07276f263537069f410b39beec7e184446f5",
+      "equal_physical_all_arms": true,
+      "distinct_candidate_evaluation_transcripts": 18
+    },
+    {
+      "stage": "confirm",
+      "summary_sha256": "130602e283696b39b91a238c15bba3cd1f128d1cded1aab553e6e8ac5901a028",
+      "raw_sha256": "b446c2b0d7d82f14765e558f0fe3182991c1f505759d2a82aabdb353651a03f9",
+      "blocks_sha256": "29d88fe9d9aa7bb459450c3b478f21ff5c12eaf44f603b10b60826aafcecd6bc",
+      "examples_sha256": "f842538140828dc9409a735a9284017ad4093dd2d6553bb0eae9183869c0de6e",
+      "sources": {
+        "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+        "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+        "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+        "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+        "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+        "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b",
+        "experiments/allocation_sweep/relief.py": "bc33a88a9a863db9b54d2deeeadb25d80bad072935bed1b17d1420cf3ba488ab",
+        "experiments/allocation_sweep/relief_study.py": "3c4999177a5806ffa3692aa9574ba732511ee3088dec7cc6e45e6f3ca8084147"
+      },
+      "rows": 65536,
+      "errors": 0,
+      "paid": 25165824,
+      "winner": "r-spread-steep-off",
+      "control": {
+        "rows": 32768,
+        "scout_primary_hits": 2311,
+        "mean_explore_calls": 26.5517578125,
+        "mean_polish_calls": 21.4482421875,
+        "primary_hits": 23044,
+        "strict_hits": 23043,
+        "mean_capped_gap": 0.26659072948890006,
+        "mean_physical": 384.0
+      },
+      "selected": {
+        "rows": 32768,
+        "scout_primary_hits": 2311,
+        "mean_explore_calls": 37.840301513671875,
+        "mean_polish_calls": 10.159698486328125,
+        "primary_hits": 23192,
+        "strict_hits": 23165,
+        "mean_capped_gap": 0.2619194592820736,
+        "mean_physical": 384.0
+      },
+      "binary64_replays": 64,
+      "replay_only_calls": 24832,
+      "legacy_example_decision_sha256": "b3eae1f368f50548afc1ba6e052aac6d36b8773dbaa64f21fd4212b42e951c11",
+      "equal_physical_all_arms": true,
+      "paired": {
+        "primary": {
+          "gain": 0.0045166015625,
+          "wins": 662,
+          "losses": 514,
+          "ci95": [
+            0.0005790710449218753,
+            0.00836181640625
+          ]
+        },
+        "strict": {
+          "gain": 0.00372314453125,
+          "wins": 641,
+          "losses": 519,
+          "ci95": [
+            -0.00015335083007812474,
+            0.007537841796875
+          ]
+        }
+      },
+      "family_hit_differences": {
+        "asymmetric": 1,
+        "flat_needle": 37,
+        "hidden": 12,
+        "ripple_decoy": 98
+      },
+      "gate_checks": {
+        "equal_cost_each_pair": true,
+        "primary_gain_at_least_one_point": false,
+        "primary_lower_above_zero": true,
+        "family_guard": true
+      },
+      "gate_passed": false,
+      "flat_needle_given_common_scout": {
+        "well_observed": {
+          "paired_cases": 4941,
+          "primary_hits": {
+            "p12-interleave": 4941,
+            "r-spread-steep-off": 4941
+          },
+          "mean_exploration_calls": {
+            "p12-interleave": 36.0,
+            "r-spread-steep-off": 36.0
+          }
+        },
+        "well_unobserved": {
+          "paired_cases": 3251,
+          "primary_hits": {
+            "p12-interleave": 237,
+            "r-spread-steep-off": 274
+          },
+          "mean_exploration_calls": {
+            "p12-interleave": 36.0,
+            "r-spread-steep-off": 47.08551215010766
+          }
+        }
+      }
+    },
+    {
+      "stage": "transfer",
+      "summary_sha256": "962e98878a24548288ce82d7b15bfd29f4e3167d8a7351fb9e0236147fc7a785",
+      "raw_sha256": "9439b22d7999559e05114250c5b320b08a6f603215e965cf7e4415f61d743dd8",
+      "blocks_sha256": "ae520a8df8d5f332294fef6be5635b1afef7dd43a1259a72240c9546645b02b3",
+      "examples_sha256": "c39ffc5b7f4c1524915f183fe4da9c25d853f45ef4ff693113ec227f660beb04",
+      "sources": {
+        "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+        "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+        "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+        "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+        "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+        "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b",
+        "experiments/allocation_sweep/relief.py": "bc33a88a9a863db9b54d2deeeadb25d80bad072935bed1b17d1420cf3ba488ab",
+        "experiments/allocation_sweep/relief_study.py": "3c4999177a5806ffa3692aa9574ba732511ee3088dec7cc6e45e6f3ca8084147"
+      },
+      "rows": 32768,
+      "errors": 0,
+      "paid": 12582912,
+      "winner": "r-spread-steep-off",
+      "control": {
+        "rows": 16384,
+        "scout_primary_hits": 3063,
+        "mean_explore_calls": 3.0,
+        "mean_polish_calls": 45.0,
+        "primary_hits": 15151,
+        "strict_hits": 14927,
+        "mean_capped_gap": 0.07531385221389143,
+        "mean_physical": 384.0
+      },
+      "selected": {
+        "rows": 16384,
+        "scout_primary_hits": 3063,
+        "mean_explore_calls": 31.82427978515625,
+        "mean_polish_calls": 16.17572021484375,
+        "primary_hits": 15307,
+        "strict_hits": 14826,
+        "mean_capped_gap": 0.0644855172303919,
+        "mean_physical": 384.0
+      },
+      "binary64_replays": 64,
+      "replay_only_calls": 24832,
+      "legacy_example_decision_sha256": "697bf0251248fb097a107bd908241f4e33039f864122f8c5681dce01e789905a",
+      "equal_physical_all_arms": true,
+      "paired": {
+        "primary": {
+          "gain": 0.009521484375,
+          "wins": 188,
+          "losses": 32,
+          "ci95": [
+            0.00787353515625,
+            0.01116943359375
+          ]
+        },
+        "strict": {
+          "gain": -0.00616455078125,
+          "wins": 144,
+          "losses": 245,
+          "ci95": [
+            -0.00830078125,
+            -0.00396728515625
+          ]
+        }
+      },
+      "family_hit_differences": {
+        "chirp": 0,
+        "edge_well": -16,
+        "cusp": 173,
+        "double_basin": -1
+      },
+      "gate_checks": {
+        "equal_cost_each_pair": true,
+        "primary_within_one_point": true,
+        "family_guard": true
+      },
+      "gate_passed": true
+    }
+  ],
+  "new_centers": 3584
+}
