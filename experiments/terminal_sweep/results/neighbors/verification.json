@@ -1,0 +1,551 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "prior_centers": 36800,
+  "new_centers": 6144,
+  "stages": [
+    {
+      "stage": "confirm",
+      "domain": "familiar",
+      "blocks": 4096,
+      "rows": 393216,
+      "physical_calls": 150994944,
+      "matched_case_groups": 65536,
+      "prefix_checks": 262144,
+      "numerical_witnesses": 24,
+      "summary_sha256": "6adb9b5a1887fa50234c52e7d861417e30be5d1926aca9d15e04ecd27d5c54ae",
+      "raw_sha256": "fa6cb7f48f9624066c8f0df9339d43d135d538bb7c05717d4fe244a75473ffc1",
+      "blocks_sha256": "76adf25fc9e529ca0ba23120041c6a2a4994b88d43726a40ccbfeaf777694d64",
+      "examples_sha256": "73dcfb7b92a2c27c6d1b8ad0d1a686da0893aa41d838ff0d512ef0c9b9f8d2b0",
+      "source_sha256": {
+        "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+        "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+        "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+        "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+        "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+        "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b",
+        "experiments/allocation_sweep/relief.py": "bc33a88a9a863db9b54d2deeeadb25d80bad072935bed1b17d1420cf3ba488ab",
+        "experiments/terminal_sweep/solver.py": "08349b5cd14b67b1834c19ee76fd645f8c0f93c3b61b1be35d88965f332a6cf1",
+        "experiments/terminal_sweep/study.py": "e9f640aab729364c860125143543b2685282cd975d7326ff0f8f7a930c3b4fff",
+        "experiments/terminal_sweep/neighbors.py": "a2de357aecf6673c08fd607ad1ccf02c67a66963a80f171aed50c08938df495b"
+      },
+      "selection_sha256": "d6e76e6dcad52e41f11359b442315557b9117be178c6be17dac0d3c5d5e2de06",
+      "paired": {
+        "t1-vertex": {
+          "p12-interleave": {
+            "primary": {
+              "gain": 0.0030670166015625,
+              "wins": 1327,
+              "losses": 1126,
+              "ci95": [
+                0.0003509521484375,
+                0.005828857421875
+              ]
+            },
+            "strict": {
+              "gain": 0.002166748046875,
+              "wins": 1273,
+              "losses": 1131,
+              "ci95": [
+                -0.0005039215087890624,
+                0.0048828125
+              ]
+            }
+          },
+          "r-spread-steep-off": {
+            "primary": {
+              "gain": 0.000213623046875,
+              "wins": 22,
+              "losses": 8,
+              "ci95": [
+                0.0,
+                0.000457763671875
+              ]
+            },
+            "strict": {
+              "gain": 0.0003814697265625,
+              "wins": 29,
+              "losses": 4,
+              "ci95": [
+                0.0001983642578125,
+                0.000579833984375
+              ]
+            }
+          },
+          "t2-vertex": {
+            "primary": {
+              "gain": -3.0517578125e-05,
+              "wins": 5,
+              "losses": 7,
+              "ci95": [
+                -0.0001373291015625,
+                6.141662597655695e-05
+              ]
+            },
+            "strict": {
+              "gain": 6.103515625e-05,
+              "wins": 15,
+              "losses": 11,
+              "ci95": [
+                -7.62939453125e-05,
+                0.000213623046875
+              ],
+              "ci_bonferroni": [
+                -0.0001373291015625,
+                0.0002593994140625
+              ]
+            }
+          }
+        },
+        "t2-vertex": {
+          "p12-interleave": {
+            "primary": {
+              "gain": 0.0030975341796875,
+              "wins": 1331,
+              "losses": 1128,
+              "ci95": [
+                0.00038108825683593763,
+                0.005859375
+              ]
+            },
+            "strict": {
+              "gain": 0.002105712890625,
+              "wins": 1273,
+              "losses": 1135,
+              "ci95": [
+                -0.0005496978759765624,
+                0.0048065185546875
+              ]
+            }
+          },
+          "r-spread-steep-off": {
+            "primary": {
+              "gain": 0.000244140625,
+              "wins": 29,
+              "losses": 13,
+              "ci95": [
+                0.0,
+                0.000518798828125
+              ]
+            },
+            "strict": {
+              "gain": 0.0003204345703125,
+              "wins": 33,
+              "losses": 12,
+              "ci95": [
+                0.0001220703125,
+                0.0005340576171875
+              ]
+            }
+          }
+        },
+        "t3-vertex": {
+          "p12-interleave": {
+            "primary": {
+              "gain": 0.0029144287109375,
+              "wins": 1319,
+              "losses": 1128,
+              "ci95": [
+                0.00018310546875,
+                0.0056610107421875
+              ]
+            },
+            "strict": {
+              "gain": 0.00201416015625,
+              "wins": 1267,
+              "losses": 1135,
+              "ci95": [
+                -0.0006256103515625,
+                0.004700469970703114
+              ]
+            }
+          },
+          "r-spread-steep-off": {
+            "primary": {
+              "gain": 6.103515625e-05,
+              "wins": 31,
+              "losses": 27,
+              "ci95": [
+                -0.00021400451660156237,
+                0.0003662109375
+              ]
+            },
+            "strict": {
+              "gain": 0.0002288818359375,
+              "wins": 36,
+              "losses": 21,
+              "ci95": [
+                0.0,
+                0.0004730224609375
+              ]
+            }
+          },
+          "t2-vertex": {
+            "primary": {
+              "gain": -0.00018310546875,
+              "wins": 5,
+              "losses": 17,
+              "ci95": [
+                -0.0003509521484375,
+                -3.0517578125e-05
+              ]
+            },
+            "strict": {
+              "gain": -9.1552734375e-05,
+              "wins": 6,
+              "losses": 12,
+              "ci95": [
+                -0.000244140625,
+                4.57763671875e-05
+              ],
+              "ci_bonferroni": [
+                -0.0002899169921875,
+                9.1552734375e-05
+              ]
+            }
+          }
+        },
+        "t4-vertex": {
+          "p12-interleave": {
+            "primary": {
+              "gain": 0.0027008056640625,
+              "wins": 1305,
+              "losses": 1128,
+              "ci95": [
+                0.0,
+                0.00543212890625
+              ]
+            },
+            "strict": {
+              "gain": 0.0018463134765625,
+              "wins": 1257,
+              "losses": 1136,
+              "ci95": [
+                -0.0008090972900390624,
+                0.0045623779296875
+              ]
+            }
+          },
+          "r-spread-steep-off": {
+            "primary": {
+              "gain": -0.000152587890625,
+              "wins": 28,
+              "losses": 38,
+              "ci95": [
+                -0.00042724609375,
+                0.0001373291015625
+              ]
+            },
+            "strict": {
+              "gain": 6.103515625e-05,
+              "wins": 34,
+              "losses": 30,
+              "ci95": [
+                -0.0001678466796875,
+                0.00030517578125
+              ]
+            }
+          },
+          "t2-vertex": {
+            "primary": {
+              "gain": -0.000396728515625,
+              "wins": 8,
+              "losses": 34,
+              "ci95": [
+                -0.0006256103515625,
+                -0.00018310546875
+              ]
+            },
+            "strict": {
+              "gain": -0.0002593994140625,
+              "wins": 10,
+              "losses": 27,
+              "ci95": [
+                -0.0004730224609375,
+                -4.57763671875e-05
+              ],
+              "ci_bonferroni": [
+                -0.0005519231160481771,
+                1.7865498860680784e-05
+              ]
+            }
+          }
+        }
+      },
+      "gate": false,
+      "legacy_gate": false
+    },
+    {
+      "stage": "transfer",
+      "domain": "affine",
+      "blocks": 2048,
+      "rows": 196608,
+      "physical_calls": 75497472,
+      "matched_case_groups": 32768,
+      "prefix_checks": 131072,
+      "numerical_witnesses": 24,
+      "summary_sha256": "c2e28158d30eec933db55ef033a7b1a784dbffa0cc3b15520ba2b4aecd7350bd",
+      "raw_sha256": "0fbe4e9111f1c6947feedb29978fddc923e2778ab44dcc14cd51ca9b59932fa7",
+      "blocks_sha256": "57f5b562ecd5b6667a620cb76e766413c65b01854e712750f4a3758d5f352cc4",
+      "examples_sha256": "5a544bb04d07a47bb03c1a8d6e6b98e0d4d35ba1ba70193b4808ec209a75c83b",
+      "source_sha256": {
+        "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+        "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+        "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+        "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+        "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+        "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b",
+        "experiments/allocation_sweep/relief.py": "bc33a88a9a863db9b54d2deeeadb25d80bad072935bed1b17d1420cf3ba488ab",
+        "experiments/terminal_sweep/solver.py": "08349b5cd14b67b1834c19ee76fd645f8c0f93c3b61b1be35d88965f332a6cf1",
+        "experiments/terminal_sweep/study.py": "e9f640aab729364c860125143543b2685282cd975d7326ff0f8f7a930c3b4fff",
+        "experiments/terminal_sweep/neighbors.py": "a2de357aecf6673c08fd607ad1ccf02c67a66963a80f171aed50c08938df495b"
+      },
+      "selection_sha256": "d6e76e6dcad52e41f11359b442315557b9117be178c6be17dac0d3c5d5e2de06",
+      "paired": {
+        "t1-vertex": {
+          "p12-interleave": {
+            "primary": {
+              "gain": 0.008331298828125,
+              "wins": 346,
+              "losses": 73,
+              "ci95": [
+                0.007110595703125,
+                0.009552001953125
+              ]
+            },
+            "strict": {
+              "gain": 0.017913818359375,
+              "wins": 647,
+              "losses": 60,
+              "ci95": [
+                0.016387939453125,
+                0.019439697265625
+              ]
+            }
+          },
+          "r-spread-steep-off": {
+            "primary": {
+              "gain": 9.1552734375e-05,
+              "wins": 3,
+              "losses": 0,
+              "ci95": [
+                0.0,
+                0.000213623046875
+              ]
+            },
+            "strict": {
+              "gain": 0.02490234375,
+              "wins": 816,
+              "losses": 0,
+              "ci95": [
+                0.0233154296875,
+                0.026458740234375
+              ]
+            }
+          },
+          "t2-vertex": {
+            "primary": {
+              "gain": -0.001220703125,
+              "wins": 1,
+              "losses": 41,
+              "ci95": [
+                -0.001617431640625,
+                -0.0008544921875
+              ]
+            },
+            "strict": {
+              "gain": -0.0037841796875,
+              "wins": 1,
+              "losses": 125,
+              "ci95": [
+                -0.00445556640625,
+                -0.003143310546875
+              ],
+              "ci_bonferroni": [
+                -0.00469970703125,
+                -0.0029296875
+              ]
+            }
+          }
+        },
+        "t2-vertex": {
+          "p12-interleave": {
+            "primary": {
+              "gain": 0.009552001953125,
+              "wins": 350,
+              "losses": 37,
+              "ci95": [
+                0.00836181640625,
+                0.010711669921875
+              ]
+            },
+            "strict": {
+              "gain": 0.021697998046875,
+              "wins": 735,
+              "losses": 24,
+              "ci95": [
+                0.020111083984375,
+                0.0233154296875
+              ]
+            }
+          },
+          "r-spread-steep-off": {
+            "primary": {
+              "gain": 0.001312255859375,
+              "wins": 44,
+              "losses": 1,
+              "ci95": [
+                0.000946044921875,
+                0.001708984375
+              ]
+            },
+            "strict": {
+              "gain": 0.0286865234375,
+              "wins": 941,
+              "losses": 1,
+              "ci95": [
+                0.027008056640625,
+                0.030364990234375
+              ]
+            }
+          }
+        },
+        "t3-vertex": {
+          "p12-interleave": {
+            "primary": {
+              "gain": 0.009552001953125,
+              "wins": 350,
+              "losses": 37,
+              "ci95": [
+                0.00836181640625,
+                0.010681915283203114
+              ]
+            },
+            "strict": {
+              "gain": 0.022003173828125,
+              "wins": 745,
+              "losses": 24,
+              "ci95": [
+                0.020446014404296876,
+                0.02362060546875
+              ]
+            }
+          },
+          "r-spread-steep-off": {
+            "primary": {
+              "gain": 0.001312255859375,
+              "wins": 44,
+              "losses": 1,
+              "ci95": [
+                0.000946044921875,
+                0.001708984375
+              ]
+            },
+            "strict": {
+              "gain": 0.02899169921875,
+              "wins": 952,
+              "losses": 2,
+              "ci95": [
+                0.027313232421875,
+                0.03070068359375
+              ]
+            }
+          },
+          "t2-vertex": {
+            "primary": {
+              "gain": 0.0,
+              "wins": 1,
+              "losses": 1,
+              "ci95": [
+                -9.1552734375e-05,
+                9.1552734375e-05
+              ]
+            },
+            "strict": {
+              "gain": 0.00030517578125,
+              "wins": 12,
+              "losses": 2,
+              "ci95": [
+                9.1552734375e-05,
+                0.00054931640625
+              ],
+              "ci_bonferroni": [
+                3.0517578125e-05,
+                0.000640869140625
+              ]
+            }
+          }
+        },
+        "t4-vertex": {
+          "p12-interleave": {
+            "primary": {
+              "gain": 0.009613037109375,
+              "wins": 352,
+              "losses": 37,
+              "ci95": [
+                0.008452606201171876,
+                0.010772705078125
+              ]
+            },
+            "strict": {
+              "gain": 0.022064208984375,
+              "wins": 747,
+              "losses": 24,
+              "ci95": [
+                0.020477294921875,
+                0.023681640625
+              ]
+            }
+          },
+          "r-spread-steep-off": {
+            "primary": {
+              "gain": 0.001373291015625,
+              "wins": 46,
+              "losses": 1,
+              "ci95": [
+                0.001007080078125,
+                0.001800537109375
+              ]
+            },
+            "strict": {
+              "gain": 0.029052734375,
+              "wins": 953,
+              "losses": 1,
+              "ci95": [
+                0.027374267578125,
+                0.03076171875
+              ]
+            }
+          },
+          "t2-vertex": {
+            "primary": {
+              "gain": 6.103515625e-05,
+              "wins": 3,
+              "losses": 1,
+              "ci95": [
+                -6.103515625e-05,
+                0.00018310546875
+              ]
+            },
+            "strict": {
+              "gain": 0.0003662109375,
+              "wins": 14,
+              "losses": 2,
+              "ci95": [
+                0.000152587890625,
+                0.0006103515625
+              ],
+              "ci_bonferroni": [
+                6.103515625e-05,
+                0.000732421875
+              ]
+            }
+          }
+        }
+      },
+      "gate": true,
+      "legacy_gate": true
+    }
+  ],
+  "verification_source_sha256": "c957d92ef6e106ba666454628a3f9bf9f104130a90f1c035f624570eabec030b"
+}
