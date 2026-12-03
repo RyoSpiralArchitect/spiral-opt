@@ -1,0 +1,15 @@
+# Does a value-guided scout improve the existing bounded 1D solver?
+
+Freeze the design and the numerical driver before evaluating these 128 new paired blocks. The solver receives only the objective, bounds, evaluation cap and fixed arm. All three arms spend B−48 evaluations on scouting and feed the ordered observations to the same four-bracket, 12-evaluation, spare-midpoint, interleaved parabolic policy from commit c82f8bd.
+
+| Scout | Selection rule |
+|---|---|
+| uniform | The production endpoint-inclusive grid from p12-interleave. Check its paid observation trace against the published solver. |
+| coverage | Start with floor((B−48)/2) endpoint-inclusive uniform samples (at least two). Fill the remaining scout slots at the midpoint of the widest eligible interval. Break equal-width ties by smaller left coordinate. |
+| adaptive | Use the same coarse grid. Alternate a widest-interval midpoint with a midpoint selected by the lowest observed endpoint value. Break value ties by larger interval width, then smaller left coordinate. When spending a value-guided slot, require both child widths to be at least half the uniform final nominal spacing. Fall back to the widest interval if no eligible candidate exists. |
+
+All paid observations count, including the full grid. The local polisher, budget reserve and midpoint-infill formula are fixed. Scouting can change which valleys are found, which can in turn change infill positions, selected brackets and polishing points. An ordered evaluation hash covers the input coordinates and objective values as binary64; a separate decision hash commits to the solver's order of decisions. Record enough information to reproduce a run with the same code, parameters and numeric environment.
+
+Generate 128 fresh blocks with Python random.Random(202612046301), following the six-family familiar panel's draw order. Use flat_needle, hidden, ripple_decoy and asymmetric on [−16,16], widths 0.015 and 0.06, budgets 256 and 512. This makes 2,048 paired cases and 6,144 solver runs. Every arm is executed independently. Each case and family has the same weight. The main comparison is adaptive minus uniform in final fraction at normalized gap ≤0.01. Report a paired 95% percentile interval by resampling entire blocks 5,000 times, with seed 202612046302. The coverage comparison measures the effect of the two-stage grid without using objective values. It is descriptive. Also report gap ≤0.001, mean capped gap, paid counts, and breakdowns by family, width and budget.
+
+Distinguish scout attainment of the final accuracy target from discovery of a basin. For flat_needle, a paid value below the background of 1 proves entry into the well, independent of target accuracy. Report first-stage signal and final attainment to see whether the simple adaptive rule helps before or after observing the well. Other families may contain informative values or competing basins outside the global well. All results are pilot estimates on these four synthetic families. Any candidate for general adoption needs a separate, untouched validation panel.
