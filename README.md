@@ -4,6 +4,21 @@ Single-file bounded 1D research optimizer and explicit experimental local APIs.
 Read REPORT.md and DECISIONS.md for the measured adoption decision. This adds a
 new opt-in API; every v0.17 public API and its old code remains unchanged.
 
+## Alternating parabolic refinement
+
+On fresh synthetic bounded 1D functions from six familiar families, the highest hit rates at both tested accuracy targets came from using up to four sampled valleys and twelve local evaluations per valley. After a paid, safeguarded quadratic interpolation, it takes one incumbent-preserving step before attempting interpolation again. Spare reservations buy additional grid midpoints. The two solver modules use only the Python standard library.
+
+```python
+from spiral_refine_schedule import run_schedule
+
+result = run_schedule("p12-interleave", lambda x: (x - 0.7)**2, (-16, 16), 512)
+print(result["x"], result["fun"], result["physical"])
+```
+
+Across 1,024 fresh parameter blocks from six familiar families, interleaving attained a normalized objective gap of 0.001 in **91.07%**, compared with **86.89%** when consecutive interpolations were allowed. Both averaged 597.33 objective calls across budgets of 256, 512 and 1,024. On 768 fresh blocks from four other families, the methods tied at the 0.01 target (96.74%). At 0.001, consecutive interpolation led 96.61% to 96.08%, with the difference confined to cusp-shaped wells. To use consecutive interpolation on the same geometry, choose `"p12-free"`. [Precision results by family (Japanese)](experiments/refinement_sweep/PRECISION_REPORT.ja.md)
+
+The nine-stage experiment measured **2,774,016 runs on 8,256 distinct parameter blocks**, with 1,670,400,449 objective evaluations charged to the solvers and zero failed runs. This includes a 216-configuration screen, independent selections and a grid-phase replication. [Six design choices and the first five stages (Japanese)](experiments/refinement_sweep/REPORT.ja.md) · [Reproduction commands and raw data](experiments/refinement_sweep/REPRODUCE.md)
+
 ## Grid and bracket search
 
 The standalone `spiral_bracket.py` accepts a deterministic finite scalar objective, a bounded interval and at least 256 requests. It lays down a uniform grid, then refines up to four sampled minima for twelve calls each. Enable midpoint infill to use spare evaluation slots when fewer than four candidate minima appear. The returned point is the best one actually evaluated.

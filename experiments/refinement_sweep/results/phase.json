@@ -1,0 +1,179 @@
+{
+  "rows": 196608,
+  "blocks": 2048,
+  "route_ids": [
+    "k4-r12-end-infill-parabolic-equal",
+    "k4-r12-shift-infill-parabolic-equal"
+  ],
+  "source_stream": "archived holdout",
+  "block_start": 2048,
+  "block_end_exclusive": 4096,
+  "bootstrap_seed": 202612046101,
+  "bootstrap_draws": 5000,
+  "global_result": {
+    "end": {
+      "target": 0.9067111545138888,
+      "strict": 0.8657136140046295,
+      "physical": 597.3333333333333
+    },
+    "shift": {
+      "target": 0.9090169270833333,
+      "strict": 0.8689778645833333,
+      "physical": 597.3333333333333
+    },
+    "gain": 0.0023057725694444436,
+    "gain_ci95": [
+      -0.001184534143518518,
+      0.0057418258101851844
+    ],
+    "strict_gain": 0.0032642505787037037,
+    "strict_gain_ci95": [
+      -0.0007324218749999998,
+      0.007315176504629629
+    ]
+  },
+  "families": {
+    "asymmetric": {
+      "end": {
+        "target": 0.8751085069444444,
+        "strict": 0.6291232638888888,
+        "physical": 597.3333333333333
+      },
+      "shift": {
+        "target": 0.8816189236111112,
+        "strict": 0.6413845486111112,
+        "physical": 597.3333333333333
+      },
+      "gain": 0.006510416666666667,
+      "gain_ci95": [
+        0.0012478298611111114,
+        0.011881510416666668
+      ],
+      "strict_gain": 0.012261284722222224,
+      "strict_gain_ci95": [
+        0.0034722222222222225,
+        0.021267361111111112
+      ]
+    },
+    "flat_needle": {
+      "end": {
+        "target": 0.8256293402777777,
+        "strict": 0.8256293402777777,
+        "physical": 597.3333333333333
+      },
+      "shift": {
+        "target": 0.8273111979166667,
+        "strict": 0.8273111979166667,
+        "physical": 597.3333333333333
+      },
+      "gain": 0.0016818576388888883,
+      "gain_ci95": [
+        -0.005914984809027779,
+        0.009008789062499961
+      ],
+      "strict_gain": 0.0016818576388888883,
+      "strict_gain_ci95": [
+        -0.005914984809027779,
+        0.009008789062499961
+      ]
+    },
+    "hidden": {
+      "end": {
+        "target": 0.8827039930555556,
+        "strict": 0.8827039930555556,
+        "physical": 597.3333333333333
+      },
+      "shift": {
+        "target": 0.8846028645833333,
+        "strict": 0.8846028645833333,
+        "physical": 597.3333333333333
+      },
+      "gain": 0.0018988715277777778,
+      "gain_ci95": [
+        -0.003472222222222222,
+        0.007161458333333334
+      ],
+      "strict_gain": 0.0018988715277777778,
+      "strict_gain_ci95": [
+        -0.003472222222222222,
+        0.007161458333333334
+      ]
+    },
+    "rastrigin": {
+      "end": {
+        "target": 1.0,
+        "strict": 1.0,
+        "physical": 597.3333333333333
+      },
+      "shift": {
+        "target": 1.0,
+        "strict": 1.0,
+        "physical": 597.3333333333333
+      },
+      "gain": 0.0,
+      "gain_ci95": [
+        0.0,
+        0.0
+      ],
+      "strict_gain": 0.0,
+      "strict_gain_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "ripple_decoy": {
+      "end": {
+        "target": 0.8568250868055556,
+        "strict": 0.8568250868055556,
+        "physical": 597.3333333333333
+      },
+      "shift": {
+        "target": 0.8605685763888888,
+        "strict": 0.8605685763888888,
+        "physical": 597.3333333333333
+      },
+      "gain": 0.003743489583333333,
+      "gain_ci95": [
+        -0.0018988715277777782,
+        0.009385850694444444
+      ],
+      "strict_gain": 0.003743489583333333,
+      "strict_gain_ci95": [
+        -0.0018988715277777782,
+        0.009385850694444444
+      ]
+    },
+    "smooth_multi": {
+      "end": {
+        "target": 1.0,
+        "strict": 1.0,
+        "physical": 597.3333333333333
+      },
+      "shift": {
+        "target": 1.0,
+        "strict": 1.0,
+        "physical": 597.3333333333333
+      },
+      "gain": 0.0,
+      "gain_ci95": [
+        0.0,
+        0.0
+      ],
+      "strict_gain": 0.0,
+      "strict_gain_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "decision": "inconclusive at the prespecified margin",
+  "cost_total": 117440512,
+  "raw_sha256": "459c8b33dafb6e70afb9748e7f969ce3a575ccbcc94af2408765d8479c836ddb",
+  "sources_sha256": {
+    "experiments/refinement_sweep/phase_check.py": "5538a99698fedf54068f96f095ba689972f1b237faa46088db52e2292c4490b2",
+    "experiments/refinement_sweep/PHASE_PROTOCOL.md": "6f31c5ae1c8e117f32a9f2174271989cfd00da9c642a7c7f1da6ebeeb76c1252",
+    "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+    "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+    "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df"
+  }
+}
