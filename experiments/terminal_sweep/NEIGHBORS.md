@@ -1,0 +1,9 @@
+# Resolve the lower boundary of the terminal window
+
+The frozen screen picked t2-vertex, the shortest of eight tested windows. Before examining either of its large independent panels, fix a direct local comparison to distinguish a one-call finish, a two-call finish and nearby windows. No additional rule is selected on these data. The index case remains the already locked t2-vertex. Only the number of final calls changes; the rebracketing and consecutive guarded interpolation rule is common to all four arms.
+
+On every case run T = 1, 2, 3 and 4 and both original controls independently. Require byte-identical parent trajectories through B−T and equal actual costs. The original t2-vertex and t4-vertex implementations must give the same results here. The two, three and four remaining evaluations may include exploration if the solver has no feasible observed valley.
+
+Use 4,096 new familiar blocks with seed 202612048201 and 2,048 affine blocks with seed 202612048202. Keep the same four families, two widths and two budgets within each domain. This supplies 589,824 additional scored runs. Test the locked two-call rule against both controls with the same joint precision/retention checks as before. The resulting intervals use 5,000 paired whole-block resamples, seed 202612048211. In addition compare each of T = 1, 3, 4 directly against T = 2 on the same blocks. For these six strict-target neighbor contrasts across both domains, use two-sided Bonferroni-adjusted percentile endpoints 0.05/12 and 1−0.05/12. Report the observed coarse-target and strict differences, cost and uncertainty; neighboring rules are sensitivity checks, without a second winner election. A numerical tie, a failed retention check or a wide interval must remain visible.
+
+[Original protocol](PROTOCOL.md) · [Screen winner locked before both studies](https://github.com/RyoSpiralArchitect/spiral-opt/commit/5a955edf321a61351fac24de2d82eb7d8113ae57)
