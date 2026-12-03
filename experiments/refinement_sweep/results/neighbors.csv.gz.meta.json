@@ -1,0 +1,288 @@
+{
+  "stage": "neighbors",
+  "rows": 516096,
+  "errors": 0,
+  "blocks": 768,
+  "cells": [
+    [
+      "hidden",
+      0.015,
+      256
+    ],
+    [
+      "hidden",
+      0.015,
+      512
+    ],
+    [
+      "hidden",
+      0.015,
+      1024
+    ],
+    [
+      "hidden",
+      0.06,
+      256
+    ],
+    [
+      "hidden",
+      0.06,
+      512
+    ],
+    [
+      "hidden",
+      0.06,
+      1024
+    ],
+    [
+      "hidden",
+      0.24,
+      256
+    ],
+    [
+      "hidden",
+      0.24,
+      512
+    ],
+    [
+      "hidden",
+      0.24,
+      1024
+    ],
+    [
+      "asymmetric",
+      0.015,
+      256
+    ],
+    [
+      "asymmetric",
+      0.015,
+      512
+    ],
+    [
+      "asymmetric",
+      0.015,
+      1024
+    ],
+    [
+      "asymmetric",
+      0.06,
+      256
+    ],
+    [
+      "asymmetric",
+      0.06,
+      512
+    ],
+    [
+      "asymmetric",
+      0.06,
+      1024
+    ],
+    [
+      "asymmetric",
+      0.24,
+      256
+    ],
+    [
+      "asymmetric",
+      0.24,
+      512
+    ],
+    [
+      "asymmetric",
+      0.24,
+      1024
+    ],
+    [
+      "ripple_decoy",
+      0.015,
+      256
+    ],
+    [
+      "ripple_decoy",
+      0.015,
+      512
+    ],
+    [
+      "ripple_decoy",
+      0.015,
+      1024
+    ],
+    [
+      "ripple_decoy",
+      0.06,
+      256
+    ],
+    [
+      "ripple_decoy",
+      0.06,
+      512
+    ],
+    [
+      "ripple_decoy",
+      0.06,
+      1024
+    ],
+    [
+      "ripple_decoy",
+      0.24,
+      256
+    ],
+    [
+      "ripple_decoy",
+      0.24,
+      512
+    ],
+    [
+      "ripple_decoy",
+      0.24,
+      1024
+    ],
+    [
+      "smooth_multi",
+      0.015,
+      256
+    ],
+    [
+      "smooth_multi",
+      0.015,
+      512
+    ],
+    [
+      "smooth_multi",
+      0.015,
+      1024
+    ],
+    [
+      "smooth_multi",
+      0.06,
+      256
+    ],
+    [
+      "smooth_multi",
+      0.06,
+      512
+    ],
+    [
+      "smooth_multi",
+      0.06,
+      1024
+    ],
+    [
+      "smooth_multi",
+      0.24,
+      256
+    ],
+    [
+      "smooth_multi",
+      0.24,
+      512
+    ],
+    [
+      "smooth_multi",
+      0.24,
+      1024
+    ],
+    [
+      "flat_needle",
+      0.015,
+      256
+    ],
+    [
+      "flat_needle",
+      0.015,
+      512
+    ],
+    [
+      "flat_needle",
+      0.015,
+      1024
+    ],
+    [
+      "flat_needle",
+      0.06,
+      256
+    ],
+    [
+      "flat_needle",
+      0.06,
+      512
+    ],
+    [
+      "flat_needle",
+      0.06,
+      1024
+    ],
+    [
+      "flat_needle",
+      0.24,
+      256
+    ],
+    [
+      "flat_needle",
+      0.24,
+      512
+    ],
+    [
+      "flat_needle",
+      0.24,
+      1024
+    ],
+    [
+      "rastrigin",
+      0.06,
+      256
+    ],
+    [
+      "rastrigin",
+      0.06,
+      512
+    ],
+    [
+      "rastrigin",
+      0.06,
+      1024
+    ]
+  ],
+  "route_count": 14,
+  "routes": [
+    "k4-r12-end-infill-parabolic-equal",
+    "k2-r12-end-infill-parabolic-equal",
+    "k4-r6-end-infill-parabolic-equal",
+    "k4-r12-end-expire-parabolic-equal",
+    "k4-r12-end-infill-gold-equal",
+    "k4-r12-end-infill-anchor-equal",
+    "k4-r12-end-infill-parabolic-ranked",
+    "k4-r12-end-infill-hybrid-equal",
+    "k4-r12-shift-infill-parabolic-equal",
+    "k4-r18-end-infill-parabolic-equal",
+    "prev_infill",
+    "prev_combined",
+    "single12",
+    "scipy_bounded"
+  ],
+  "started_utc": "2026-12-03T18:15:20.669376+00:00",
+  "elapsed_seconds": 27.768173328997364,
+  "workers": 6,
+  "platform": "Linux",
+  "machine": "x86_64",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "raw_sha256": "3d0f99ab707b24df047cf4e40d561dbb994d862bdd7df97fdaf5c02bc7c9b574",
+  "blocks_sha256": "4cc486c75f71e6afa5e867bfbda48451c59197de0d14de3126ce41b8c6a8dc18",
+  "selection_sha256": "da40ad33fd0f4903813aecd9b9238c4edc72a6c552ae3804d5ec7e1f88fff3cb",
+  "source_sha256": {
+    "spiral_bracket.py": "f67802ee953bb4ffb442a7d1c768f102e03e1b045fe2229c101668612dd0799c",
+    "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+    "spiral_opt.py": "dd7cf4426171ebc517ac05abe3a84524655eccfcd7132c7c1551c9bc12eddf17",
+    "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+    "experiments/strategy_sweep/routes.py": "9d51e688faffe1905fce29ea4c28e336d0c904aef849eee30136b72287218302",
+    "experiments/refinement_sweep/run.py": "efeea6cccae145e3f38078f5367e127453c51c901b3dffe5f3af026f7e58b5e0",
+    "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+    "experiments/refinement_sweep/analyze.py": "11595c35e0866e4092e8c765cb9a542a107ca715cf8b5173f7e8be39b48f0cb4",
+    "experiments/refinement_sweep/PROTOCOL.md": "2594b70b1c52be363a75335d024546a776aa658724d3bd2b1ce4356fa36715ab",
+    "experiments/refinement_sweep/CASES.md": "bb4715aee979bf5f5ab8c975fa02d81a68ca854ea40c9058670d0a0e952cc871"
+  }
+}
