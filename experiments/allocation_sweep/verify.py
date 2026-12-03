@@ -7,10 +7,13 @@ import hashlib
 from itertools import product
 import json
 import math
+import os
 from pathlib import Path
+import platform
 import random
 import struct
 import sys
+import tempfile
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -22,6 +25,9 @@ from spiral_refine_schedule import run_schedule
 CONTROL = "p12-interleave"
 STAGES = {"screen": (256, 202612047101), "confirm": (2048, 202612047102),
           "transfer": (1024, 202612047103)}
+RELIEF_STAGES = {"screen": (512, 202612047201), "confirm": (2048, 202612047202),
+                "transfer": (1024, 202612047203)}
+SERIES = {"allocation": (STAGES, 202612047111, 36), "relief": (RELIEF_STAGES, 202612047211, 18)}
 KNOWN = ("flat_needle", "hidden", "asymmetric", "ripple_decoy")
 NOVEL = ("cusp", "double_basin", "chirp", "edge_well")
 LEVELS = (("primary", 0.01), ("strict", 0.001))
@@ -43,7 +49,7 @@ def archived_draws(n, seed, split):
         return cases.make_blocks(split)
 
 
-def prior_centers():
+def prior_centers(series="allocation"):
     """Recreate the earlier refinement, precision, phase, adaptive and strategy center streams."""
     prior = [cases.make_blocks(name) for name in cases.SIZES]
     for n, seed, split in ((384, 202612046001, "confirm"), (1024, 202612046002, "confirm"),
@@ -52,13 +58,16 @@ def prior_centers():
         prior.append(archived_draws(n, seed, split))
     prior.extend((panel.make_blocks("holdout", 4096)[2048:], panel.make_blocks("dev", 128),
                   panel.make_blocks("holdout", 512), panel.make_blocks("transfer", 384)))
+    if series == "relief":
+        for name, (n, seed) in STAGES.items():
+            prior.append(archived_draws(n, seed, "transfer" if name == "transfer" else "confirm"))
     centers = {b["center"] for stream in prior for b in stream}
     require(len(centers) == sum(map(len, prior)), "duplicated historical center")
     return centers
 
 
-def new_panel(stage, previous):
-    n, seed = STAGES[stage]
+def new_panel(stage, previous, stages):
+    n, seed = stages[stage]
     blocks = archived_draws(n, seed, "transfer" if stage == "transfer" else "confirm")
     centers = {b["center"] for b in blocks}
     require(len(centers) == n and centers.isdisjoint(previous), f"overlapping centers: {stage}")
@@ -104,7 +113,7 @@ class Records:
         if block["split"] == "transfer":
             low, high = [block["coordinate_shift"] + block["coordinate_scale"] * bound
                          for bound in panel.BOUNDS]
-            offset, scale = block["value_shift"], block["value_gain"]
+            offset, scale = block["value_shift"], block["value_scale"]
         normalized = (y - (offset - scale)) / scale
         require(low <= x <= high and normalized >= -1e-11 and
                 math.isclose(gap, max(0.0, normalized), rel_tol=1e-12, abs_tol=1e-13),
@@ -138,7 +147,7 @@ def check_metrics(records, indices, saved):
     return actual
 
 
-def paired_inference(winner, baseline, n_cells):
+def paired_inference(winner, baseline, n_cells, seed):
     n = len(baseline.gaps) // n_cells
     deltas, results = {}, {}
     for key, threshold in LEVELS:
@@ -146,7 +155,7 @@ def paired_inference(winner, baseline, n_cells):
         deltas[key] = [sum(gains[i:i+n_cells]) for i in range(0, len(gains), n_cells)]
         results[key] = dict(gain=sum(gains)/len(gains), wins=gains.count(1), losses=gains.count(-1))
     draws = {key: [] for key in deltas}
-    rng = random.Random(202612047111)
+    rng = random.Random(seed)
     for _ in range(5000):
         ids = [rng.randrange(n) for _ in range(n)]
         for key, delta in deltas.items():
@@ -162,8 +171,7 @@ def paired_inference(winner, baseline, n_cells):
     return results
 
 
-def replay(arm, row, block, cell):
-    from experiments.allocation_sweep.solver import run_rule
+def replay(arm, row, block, cell, kernel):
     family, width, budget = cell
     objective, bounds, _, _ = cases.make_case(block, family, width)
     transcript, points = hashlib.sha256(), []
@@ -177,7 +185,7 @@ def replay(arm, row, block, cell):
     if arm == CONTROL:
         result = run_schedule(CONTROL, counted, bounds, budget)
     else:
-        result = run_rule(arm, counted, bounds, budget, capture=True)
+        result = kernel.run_rule(arm, counted, bounds, budget, capture=True)
         require(result["trace_sha256"] == row["trace_sha256"], "replayed decision digest mismatch")
     n = budget - 48
     lo, hi = bounds
@@ -191,9 +199,8 @@ def replay(arm, row, block, cell):
     return len(points)
 
 
-def verify_examples(folder, summary, blocks, cells, data):
+def verify_examples(folder, summary, blocks, cells, data, kernel):
     from experiments.adaptive_scout.solver import run_scout, trace_digest as legacy_trace_digest
-    from experiments.allocation_sweep.solver import trace_digest
     path = folder / "examples.json.gz"
     require(file_hash(path) == summary["examples_sha256"], "example bytes do not match manifest")
     with gzip.open(path, "rt") as stream:
@@ -225,33 +232,42 @@ def verify_examples(folder, summary, blocks, cells, data):
         else:
             events = record["decisions"]
             require(b"".join(PAIR.pack(*e[-2:]) for e in events) == raw and
-                    trace_digest(arm, bounds, cell[2], events) == record["trace_sha256"],
+                    kernel.trace_digest(arm, bounds, cell[2], events) == record["trace_sha256"],
                     "example decision trail differs")
     return legacy_hash, audit_calls
 
 
-def verify_stage(stage, folder, previous_centers, selection=None):
-    from experiments.allocation_sweep.solver import RULES
+def verify_stage(stage, folder, previous_centers, selection=None, *, series="allocation"):
+    if series == "allocation":
+        from experiments.allocation_sweep import solver as kernel
+    else:
+        from experiments.allocation_sweep import relief as kernel
+    stages, boot_seed, rule_count = SERIES[series]
+    rules = kernel.RULES
 
     summary_path = folder / "summary.json"
     summary = json.loads(summary_path.read_text())
-    blocks, block_hash, cells = new_panel(stage, previous_centers)
+    blocks, block_hash, cells = new_panel(stage, previous_centers, stages)
     n = len(blocks)
     raw = folder / "trials.csv.gz"
     require(summary["stage"] == stage and summary["errors"] == 0 and
-            summary["blocks"] == n and summary["panel_seed"] == STAGES[stage][1], "incorrect stage manifest")
+            summary["blocks"] == n and summary["panel_seed"] == stages[stage][1] and
+            summary["bootstrap_seed"] == boot_seed and summary["bootstrap_draws"] == 5000, "incorrect stage manifest")
     require(summary["raw_sha256"] == file_hash(raw) and block_hash == summary["blocks_sha256"],
             "dataset or panel digest mismatch")
     sources = summary["source_sha256"]
     required_sources = {"experiments/allocation_sweep/solver.py", "experiments/allocation_sweep/study.py",
                         "spiral_refine.py", "spiral_refine_schedule.py",
                         "experiments/strategy_sweep/panel.py", "experiments/refinement_sweep/cases.py"}
+    if series == "relief":
+        required_sources.update(("experiments/allocation_sweep/relief_study.py",
+                                 "experiments/allocation_sweep/relief.py"))
     require(required_sources.issubset(sources), "incomplete source manifest")
     for name, digest in sources.items():
         require(file_hash(ROOT / name) == digest, f"source mismatch: {name}")
     winner = summary["winner"]
-    candidates = list(RULES) if stage == "screen" else [winner]
-    require(len(RULES) == 36 and CONTROL not in candidates and winner in RULES, "wrong arm set")
+    candidates = list(rules) if stage == "screen" else [winner]
+    require(len(rules) == rule_count and CONTROL not in candidates and winner in rules, "wrong arm set")
     if stage != "screen":
         require(selection is not None and winner == selection[0] and summary["selection_sha256"] == selection[1],
                 "winner or selection file differs between stages")
@@ -283,13 +299,15 @@ def verify_stage(stage, folder, previous_centers, selection=None):
                 rows, indices, summary["families"][family][arm])["primary_hits"]
         for i, (f, w, budget) in enumerate(cells):
             check_metrics(rows, range(i, len(all_cases), len(cells)), summary["cells"][f"{f}/{w}/{budget}"][arm])
-    audit_calls = sum(replay(*args) for args in witnesses)
-    legacy_digest, extra_calls = verify_examples(folder, summary, blocks, cells, data)
+    audit_calls = sum(replay(*args, kernel) for args in witnesses)
+    legacy_digest, extra_calls = verify_examples(folder, summary, blocks, cells, data, kernel)
     paid = sum(sum(v.calls) for v in data.values())
     require(paid == summary["paid_objective_calls"], "total callbacks mismatch")
     mismatches = {a: sum(x != y for x, y in zip(data[a].calls, data[CONTROL].calls)) for a in candidates}
     require(mismatches == summary["paired_cost_mismatches"], "paired mismatches differ")
-    out = dict(stage=stage, rows=summary["rows"], paid=paid, winner=winner, control=results[CONTROL],
+    out = dict(stage=stage, summary_sha256=file_hash(summary_path), raw_sha256=summary["raw_sha256"],
+               blocks_sha256=block_hash, examples_sha256=summary["examples_sha256"], sources=summary["source_sha256"],
+               rows=summary["rows"], errors=summary["errors"], paid=paid, winner=winner, control=results[CONTROL],
                selected=results[winner], binary64_replays=len(witnesses), replay_only_calls=audit_calls + extra_calls,
                legacy_example_decision_sha256=legacy_digest, equal_physical_all_arms=all(comparable.values()))
     if stage == "screen":
@@ -299,7 +317,7 @@ def verify_stage(stage, folder, previous_centers, selection=None):
         hashes = {hashlib.sha256(rows.eval_hashes).digest() for a, rows in data.items() if a != CONTROL}
         out["distinct_candidate_evaluation_transcripts"] = len(hashes)
     else:
-        paired = paired_inference(data[winner], data[CONTROL], len(cells))
+        paired = paired_inference(data[winner], data[CONTROL], len(cells), boot_seed)
         for name, _ in LEVELS:
             actual, stated = paired[name], summary["paired"][name]
             numbers = zip([actual["gain"], *actual["ci95"]], [stated["gain"], *stated["ci95"]])
@@ -316,29 +334,51 @@ def verify_stage(stage, folder, previous_centers, selection=None):
                           family_guard=min(counts.values())*100 >= -5*(n*4))
         success = all(checks.values())
         require(summary["gate"] == {"checks": checks, "passed": success}, "incorrect holdout decision")
-        out.update(paired=paired, family_hit_differences=counts, gate_passed=success)
+        out.update(paired=paired, family_hit_differences=counts, gate_checks=checks, gate_passed=success)
+        if stage == "confirm":
+            # On this flat_needle, all scout values equal 1 until a sample enters its support.
+            flat_indices = [i for i in all_cases if cells[i%len(cells)][0] == "flat_needle"]
+            out["flat_needle_given_common_scout"] = {}
+            for label, found in (("well_observed", True), ("well_unobserved", False)):
+                ids = [i for i in flat_indices if (data[CONTROL].scout_gaps[i] < 2.0) == found]
+                out["flat_needle_given_common_scout"][label] = dict(
+                    paired_cases=len(ids),
+                    primary_hits={a: sum(data[a].gaps[i] <= .01 for i in ids) for a in arms},
+                    mean_exploration_calls={a: (sum(data[a].explore[i] for i in ids)/len(ids) if ids else None) for a in arms}
+                )
     return out, (winner, file_hash(summary_path))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--series", choices=tuple(SERIES), default="allocation")
     parser.add_argument("screen", type=Path)
     parser.add_argument("confirm", type=Path, nargs="?")
     parser.add_argument("transfer", type=Path, nargs="?")
+    parser.add_argument("--write", type=Path, help="atomically create a new JSON report after verification")
     args = parser.parse_args()
-    seen = prior_centers()
-    output = dict(prior_centers=len(seen), stages=[])
+    if args.write and args.write.exists():
+        raise FileExistsError(args.write)
+    seen = prior_centers(args.series)
+    output = dict(series=args.series, verification_source_sha256=file_hash(Path(__file__)), python=platform.python_version(),
+                  platform=platform.platform(), prior_centers=len(seen), stages=[])
     selection = None
-    for stage in STAGES:
+    for stage in SERIES[args.series][0]:
         directory = getattr(args, stage)
         if directory is None:
             continue
-        report, result = verify_stage(stage, directory, seen, selection)
+        report, result = verify_stage(stage, directory, seen, selection, series=args.series)
         if stage == "screen":
             selection = result
         output["stages"].append(report)
     output["new_centers"] = len(seen) - output["prior_centers"]
-    print(json.dumps(output, indent=2, allow_nan=False))
+    text = json.dumps(output, indent=2, allow_nan=False) + "\n"
+    if args.write:
+        with tempfile.NamedTemporaryFile(dir=args.write.parent, mode="w", encoding="utf-8") as temp:
+            temp.write(text)
+            temp.flush()
+            os.link(temp.name, args.write)
+    print(text, end="")
 
 
 if __name__ == "__main__":
