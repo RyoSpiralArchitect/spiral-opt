@@ -1,0 +1,50 @@
+{
+  "split": "dev",
+  "block_count": 128,
+  "rows": 59904,
+  "errors": 0,
+  "workers": 6,
+  "routes": [
+    "compact",
+    "grid",
+    "scout25",
+    "scout50",
+    "scout75",
+    "bracket1_12",
+    "bracket1_24",
+    "bracket4_12",
+    "bracket4_24"
+  ],
+  "solver_seeds": [
+    17,
+    41
+  ],
+  "started_utc": "2026-12-03T17:50:37.462405+00:00",
+  "elapsed_seconds": 13.721068811002624,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "system": "Linux",
+    "machine": "x86_64",
+    "numerical_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    }
+  },
+  "source_sha256": {
+    "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+    "experiments/strategy_sweep/routes.py": "9d51e688faffe1905fce29ea4c28e336d0c904aef849eee30136b72287218302",
+    "experiments/strategy_sweep/run.py": "7bd1c8d2abb815e404c9da9df1052c9cf2e98895d410b58dc69cf0d33f444671",
+    "experiments/strategy_sweep/analyze.py": "d1e86c5dd619bc46bf777f92dd0e6977680c80a4c12f8296676881a3960dcf50",
+    "experiments/strategy_sweep/PANEL.md": "f2506137201f48c5137a1c97345b51ae82f34c79623ed041324d39aa851bb8cb",
+    "experiments/strategy_sweep/PROTOCOL.md": "a68fab4082834201b7c3dbd453b3369a0d0ef995279a7799fcb52281afdf1d31",
+    "spiral_opt.py": "dd7cf4426171ebc517ac05abe3a84524655eccfcd7132c7c1551c9bc12eddf17"
+  },
+  "blocks_sha256": "c8a14ee01af46325c4bf12c216f383e2be04635bd90395aaa0a2220254643811",
+  "selection_sha256": null,
+  "raw_sha256": "9dea04ed54ebed017972ee61ef8d7c17c6807c7b4d9f89920b19bb73b5c61165"
+}
