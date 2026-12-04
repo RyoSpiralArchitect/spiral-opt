@@ -1,0 +1,70 @@
+{
+  "rule": {
+    "model": "apex",
+    "toward_depth": 1,
+    "away_depth": 1,
+    "ordered": true,
+    "a": 9.5367431640625e-07,
+    "b": 0.9999990463256836
+  },
+  "id": "apex-d11-strength-t00-17",
+  "rules": 13421,
+  "qualified": 8811,
+  "worst_linear_fraction": "4/15",
+  "unrestricted_worst_linear_fraction": "1",
+  "scanned_target_cases": 21102592,
+  "replayed_disagreements": 3781,
+  "effects": {
+    "linear_well/a": {
+      "strict_saved": 11,
+      "strict_lost": 0,
+      "coarse_saved": 9,
+      "coarse_lost": 0
+    },
+    "linear_well/b": {
+      "strict_saved": 8,
+      "strict_lost": 0,
+      "coarse_saved": 7,
+      "coarse_lost": 0
+    },
+    "quadratic_well/a": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "quadratic_well/b": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "ripple_decoy/a": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "ripple_decoy/b": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    }
+  },
+  "supported_linear_losses": {
+    "a": 24,
+    "b": 30
+  },
+  "files": {
+    "features.csv.gz": "46b08878ceaf90659a6779b904930df279caba43c62b30b49d086e27f4d9c898",
+    "scores.csv.gz": "cb98fd2ac8beaf22f2ed6471677a55a5b490db36aeacd787a820bfcfcdb898a6",
+    "historical-linear.json": "5017fedaaa37134b5060f7c9cd3df56aae485026cd91dc840037174da9ef20ba"
+  },
+  "sources": {
+    "geometry.py": "30554e2d59b65cc6f368c6a884cae32d1c426dd7beef4bdf4db5b8be710d757a",
+    "design.py": "4a781d9ebb12c0bb25c9ada23da45648de85640d31781e8fbc90a55e8443ba89",
+    "training.py": "57290d29dc7d20c659d353d2a6099ad3aab02acc7ca2e5f38b2906e7325d41b4",
+    "PROTOCOL.md": "41b28e7341815ccbfb8938679828a152b75083d89598562a9fece0f15601f068"
+  }
+}
