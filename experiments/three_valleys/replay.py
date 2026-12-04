@@ -1,12 +1,10 @@
 """Independent public-callback replay and ordered block commitment verification."""
 import argparse
-from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 import hashlib
 import json
 from pathlib import Path
 import struct
-import tempfile
 
 from experiments import affine_finish, flank_height, gate_correction, three_valleys
 from experiments.affine_finish import common

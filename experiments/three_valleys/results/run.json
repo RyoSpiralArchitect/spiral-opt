@@ -1,0 +1,88 @@
+{
+  "protocol_commit": "ddd4e4d47b2466bfe1c748ddca138bfd7e8f4bac",
+  "first_runner_commit": "0e9fbe86fc8eb7ab42237a4facce17bf07556804",
+  "platform": {
+    "machine": "x86_64",
+    "libc": "glibc 2.43",
+    "reference_python": "3.13.5",
+    "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+    "analysis_python": "Python 3.14.4",
+    "numpy": "2.5.2",
+    "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+  },
+  "tested_source_sha256": {
+    "__init__.py": "933f74784baf3b7c2b2562f557e9338c633fd2982109923f43408df769414cd5",
+    "design.py": "6c36c48ab7e1e6066f5276c416ea0ec83f3d7d90aff267d4594e368b6bcecb7b",
+    "prepare.py": "47918c70f1eb2f5fd8f2c30a52dbb431acbd8e5a61a9ae0a42136e3407741e9c",
+    "cases.hpp": "983164c9854a9ce1e113c57fc5987ac0328904f075ae9af40e230031ec811efb",
+    "solver.hpp": "5562501012862d2875cbc3d6941b4262e34f4673e8909ee58e5f8b852f6aed2c",
+    "measure.cpp": "c6775cecf7574d4fa4a2d02098fc438ba1f5c9b107260e37200e99f8d99c5ad4",
+    "replay.py": "10928d33df1b7e88f69a36f8ede1599d3402fcf4a9e6f81b6c124270b0a66c53",
+    "analysis.py": "c18f3b07c6a0b116676f86cff64e03b9ea54cb3c75540d42aff49f2136d1f708",
+    "audit_counts.py": "4171c17fb978ce7ccd6f713f1cec1f6b6d9ccfd76a4649ed1fc7a0044bd39a19",
+    "test_three_valleys.py": "9231a3143506a76680416fa7c0b5073e3530e9f0301f90f826f7c5adf710fb51"
+  },
+  "measurement_workers": 18,
+  "repeat_workers": 17,
+  "nominal_cases": 26214400,
+  "physical_objective_calls_per_measurement": 10193426825,
+  "six_arm_calls_without_sharing_per_measurement": 60397977600,
+  "new_centers": 1835008,
+  "rerun_sha256": {
+    "familiar-a": "73a6001065148880448ed84e058e13e7bfd753615b32c28e18759d6aa2fd0d83",
+    "familiar-b": "75044faf19d0a7d7607cf11aa254f471d49e48a7e26304e2a67f0c64900ecaf5",
+    "affine-a": "65c9dac502e1d165909e355624702778e52fe65bd1860802fad6cf049871c37c",
+    "affine-b": "3492c1aee1370d620867bd6c47e411584caac0bdaf295f17a0d30f56330b3934",
+    "smooth-a": "a8fe3a12946926b964c3bc4263d0c5a5eb3dc60a25aba02768cca608cf1f41ba",
+    "smooth-b": "76db8b8933dc23a688e200a9dd425417705e841a8b1276621960d76b635ed451"
+  },
+  "public_replay_blocks": 1025,
+  "public_replay_cases": 13112,
+  "public_replay_runs": 78672,
+  "public_replay_objective_calls": 30210048,
+  "release_checksums_sha256": "bf9708590eb7077434f1136e58ff7359bcbeddedbd2ff0c025148ab4e15e5a0f",
+  "historical_preflight_replayed_blocks": 30,
+  "registered_checks": {
+    "familiar-a": {
+      "coarse_net_vs_t2": true,
+      "coarse_vs_height": true,
+      "strict_vs_height": true,
+      "strict_vs_v": true,
+      "strict_vs_parent": true,
+      "coarse_vs_parent": true
+    },
+    "familiar-b": {
+      "coarse_net_vs_t2": true,
+      "coarse_vs_height": true,
+      "strict_vs_height": true,
+      "strict_vs_v": true,
+      "strict_vs_parent": true,
+      "coarse_vs_parent": true
+    },
+    "affine-a": {
+      "coarse_net_vs_t2": true,
+      "coarse_vs_height": true,
+      "cusp_strict_vs_parent": true,
+      "cusp_strict_vs_t4": true,
+      "cusp_retains_99pct_v": true,
+      "strict_vs_t4": true,
+      "coarse_vs_v": true
+    },
+    "affine-b": {
+      "coarse_net_vs_t2": true,
+      "coarse_vs_height": true,
+      "cusp_strict_vs_parent": true,
+      "cusp_strict_vs_t4": true,
+      "cusp_retains_99pct_v": true,
+      "strict_vs_t4": true,
+      "coarse_vs_v": true
+    },
+    "smooth-a": {
+      "smooth_strict_vs_height": false
+    },
+    "smooth-b": {
+      "smooth_strict_vs_height": false
+    }
+  },
+  "unit_tests_passed": 15
+}

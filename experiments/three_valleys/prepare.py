@@ -1,7 +1,6 @@
 """Regenerate the parameter bytes and prove no center was previously used."""
 import argparse
 import hashlib
-import json
 from pathlib import Path
 import struct
 

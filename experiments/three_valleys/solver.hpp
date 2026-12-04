@@ -18,7 +18,7 @@ inline bool later(const Gap& a,const Gap& b) { return key(a)>key(b); }
 inline void require(bool b, const char* msg) { if (!b) throw std::runtime_error(msg); }
 
 struct GridOrder {
-    std::array<int,capacity> rank, by_rank;
+    std::array<int,capacity> rank{}, by_rank{};
     explicit GridOrder(int m) {
         double target=m*(std::sqrt(5.)-1)*.5;
         int stride=1;
@@ -58,11 +58,11 @@ struct State {
     int n, size=0, calls=0, cursor=0, heap_size=0, live=0, streak=0, best_time=-1;
     double low,high,span,best=INFINITY,highest=-INFINITY;
     const GridOrder& order;
-    std::array<Point,capacity> points,history;
-    std::array<double,capacity> grid;
+    std::array<Point,capacity> points{},history{};
+    std::array<double,capacity> grid{};
     std::array<bool,capacity> split{};
-    std::array<Gap,100> heap;
-    std::array<Valley,5> valleys;
+    std::array<Gap,100> heap{};
+    std::array<Valley,5> valleys{};
 
     State(double l,double h,int budget):n(budget-48),low(l),high(h),span(h-l),order(grid_order(n)) {}
     int locate(double x) const {
