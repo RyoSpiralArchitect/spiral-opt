@@ -1,0 +1,228 @@
+{
+  "winner": "anywhere-ge-0.99998474121094|across-le-0.75&outer_strength-le-0.49",
+  "clauses": [
+    [
+      [
+        "anywhere",
+        "ge",
+        0.9999847412109375
+      ]
+    ],
+    [
+      [
+        "across",
+        "le",
+        0.75
+      ],
+      [
+        "outer_strength",
+        "le",
+        0.49
+      ]
+    ]
+  ],
+  "candidates": 549413,
+  "eligible": 0,
+  "tests": 3,
+  "discordant": 4560,
+  "components": [
+    "strict_familiar",
+    "strict_even",
+    "strict_odd",
+    "strict_cusp_a",
+    "strict_cusp_b",
+    "coarse_familiar",
+    "coarse_even",
+    "coarse_odd",
+    "coarse_affine_a",
+    "coarse_affine_b"
+  ],
+  "selected_effects": [
+    -17,
+    -45,
+    -45,
+    1340,
+    1393,
+    -36,
+    -75,
+    -64,
+    542,
+    526
+  ],
+  "unconditional_effects": [
+    -128,
+    -245,
+    -227,
+    1351,
+    1404,
+    -113,
+    -192,
+    -175,
+    560,
+    543
+  ],
+  "breakdown": {
+    "familiar/ripple_decoy": {
+      "strict_v_only_used_p": 27,
+      "strict_p_only_used_p": 17,
+      "coarse_v_only_used_v": 8,
+      "strict_v_only_used_v": 11,
+      "coarse_v_only_used_p": 11,
+      "strict_p_only_used_v": 6,
+      "coarse_p_only_used_p": 9,
+      "coarse_p_only_used_v": 6
+    },
+    "familiar/all": {
+      "strict_v_only_used_p": 43,
+      "strict_p_only_used_p": 154,
+      "coarse_v_only_used_v": 14,
+      "coarse_p_only_used_v": 50,
+      "coarse_p_only_used_p": 99,
+      "strict_v_only_used_v": 13,
+      "coarse_v_only_used_p": 22,
+      "strict_p_only_used_v": 30
+    },
+    "familiar/asymmetric": {
+      "strict_p_only_used_p": 35,
+      "coarse_p_only_used_v": 20,
+      "coarse_p_only_used_p": 30,
+      "coarse_v_only_used_p": 4,
+      "strict_p_only_used_v": 3,
+      "strict_v_only_used_p": 2
+    },
+    "familiar/flat_needle": {
+      "coarse_v_only_used_v": 4,
+      "strict_p_only_used_p": 54,
+      "coarse_p_only_used_p": 27,
+      "coarse_p_only_used_v": 20,
+      "strict_v_only_used_v": 1,
+      "coarse_v_only_used_p": 3,
+      "strict_v_only_used_p": 7,
+      "strict_p_only_used_v": 9
+    },
+    "familiar/hidden": {
+      "coarse_p_only_used_p": 33,
+      "strict_p_only_used_p": 48,
+      "strict_v_only_used_v": 1,
+      "coarse_v_only_used_p": 4,
+      "strict_v_only_used_p": 7,
+      "strict_p_only_used_v": 12,
+      "coarse_p_only_used_v": 4,
+      "coarse_v_only_used_v": 2
+    },
+    "expanded/asymmetric": {
+      "strict_p_only_used_p": 113,
+      "coarse_p_only_used_v": 60,
+      "coarse_p_only_used_p": 119,
+      "strict_p_only_used_v": 24,
+      "coarse_v_only_used_p": 16,
+      "strict_v_only_used_p": 7
+    },
+    "expanded/all": {
+      "strict_p_only_used_p": 595,
+      "coarse_p_only_used_v": 175,
+      "strict_p_only_used_v": 135,
+      "coarse_p_only_used_p": 365,
+      "coarse_v_only_used_p": 137,
+      "strict_v_only_used_p": 213,
+      "strict_v_only_used_v": 45,
+      "coarse_v_only_used_v": 36
+    },
+    "expanded/flat_needle": {
+      "strict_p_only_used_v": 57,
+      "coarse_p_only_used_v": 86,
+      "coarse_v_only_used_p": 32,
+      "strict_v_only_used_p": 41,
+      "strict_p_only_used_p": 203,
+      "coarse_p_only_used_p": 102,
+      "coarse_v_only_used_v": 7,
+      "strict_v_only_used_v": 3
+    },
+    "expanded/hidden": {
+      "coarse_p_only_used_p": 111,
+      "strict_p_only_used_p": 188,
+      "coarse_v_only_used_p": 31,
+      "strict_v_only_used_p": 39,
+      "strict_p_only_used_v": 42,
+      "strict_v_only_used_v": 10,
+      "coarse_v_only_used_v": 11,
+      "coarse_p_only_used_v": 14
+    },
+    "expanded/ripple_decoy": {
+      "coarse_p_only_used_v": 15,
+      "coarse_p_only_used_p": 33,
+      "strict_p_only_used_p": 91,
+      "strict_v_only_used_p": 126,
+      "strict_p_only_used_v": 12,
+      "coarse_v_only_used_p": 58,
+      "coarse_v_only_used_v": 18,
+      "strict_v_only_used_v": 32
+    },
+    "affine-a/cusp": {
+      "strict_v_only_used_v": 1340,
+      "coarse_v_only_used_v": 542,
+      "coarse_v_only_used_p": 18,
+      "strict_v_only_used_p": 11
+    },
+    "affine-a/all": {
+      "strict_v_only_used_v": 1340,
+      "coarse_v_only_used_v": 542,
+      "coarse_v_only_used_p": 18,
+      "strict_v_only_used_p": 11
+    },
+    "affine-b/cusp": {
+      "strict_v_only_used_v": 1393,
+      "coarse_v_only_used_v": 527,
+      "coarse_v_only_used_p": 17,
+      "strict_v_only_used_p": 11,
+      "coarse_p_only_used_v": 1
+    },
+    "affine-b/all": {
+      "strict_v_only_used_v": 1393,
+      "coarse_v_only_used_v": 527,
+      "coarse_v_only_used_p": 17,
+      "strict_v_only_used_p": 12,
+      "coarse_p_only_used_v": 1
+    },
+    "affine-b/double_basin": {
+      "strict_v_only_used_p": 1
+    }
+  },
+  "cohort_summaries": {
+    "familiar": "f4b3d202cb1eb577615ef47982a5914bf2cda93a2ff8f0b5f0fe417cf2647c6c",
+    "expanded": "b1195cdfd3d39d60b09080fe3a253fc13bc2bf040e6c3116c47e2d701c60f3d0",
+    "affine-a": "e05ab5ce25c6324e5c5ab7a9dd40335bd0668308b1d5424bcbd9d71921ca8a44",
+    "affine-b": "9583d1a4ae9d1d1a1d9a64fcd4c8ff97bec5c5195bf8bc9e00d9e46ba336ed83"
+  },
+  "sources": {
+    "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+    "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+    "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+    "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+    "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+    "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b",
+    "experiments/allocation_sweep/relief.py": "bc33a88a9a863db9b54d2deeeadb25d80bad072935bed1b17d1420cf3ba488ab",
+    "experiments/terminal_sweep/solver.py": "08349b5cd14b67b1834c19ee76fd645f8c0f93c3b61b1be35d88965f332a6cf1",
+    "experiments/terminal_sweep/study.py": "e9f640aab729364c860125143543b2685282cd975d7326ff0f8f7a930c3b4fff",
+    "experiments/gate_sweep/solver.py": "bdad7724d6d68fd54a205ab38b00e19d5c5c17c8a4f2fe8ed7a5f06041b687d3",
+    "experiments/gate_sweep/study.py": "f1e76fc155bd6b1689b63bdeb89dae2a12fa450efc3ac1ba133b51e1a41e8015",
+    "experiments/gate_sweep/followup/policy.py": "3e6b53a4da731590604ebcf434fb183c61eb6d828d0d096db8e7277f38c9e953",
+    "experiments/gate_sweep/followup/fit.py": "ab3b3853e20821f5b732881ba2708bf06f5e3d5b57261ae35f9e0823da29bf7e",
+    "experiments/gate_sweep/followup/study.py": "974e7bc10e1cad51dfbdf4db2d4aae51669ace79f3c241c93db6e6a2184cb005",
+    "experiments/gate_sweep/followup/__init__.py": "b253d17335c6602bf8be67f907e271c681a8c006200ef24ea7116843ce58705a",
+    "experiments/gate_correction/solver.py": "12f77b91ba2b013ef1b07b8a8c606c8929cc7f8cef39611688abd749340bf2c7",
+    "experiments/gate_correction/fit.py": "7ec57a1a15e812a6143f9425a9b6393436ee95d13c95ef89766b4f1aaa908f9c",
+    "experiments/gate_correction/__init__.py": "85be41e224f0a9c298ba6931d19d4561832e2137926a85f8daf2d635919bf1b5",
+    "experiments/gate_correction/study.py": "4e4749a40f1d0aa36b5d5d81bb2c9bdd8193ffc7028685542cb7d11648b29a4f",
+    "experiments/affine_finish/solver.py": "1a5796aaf6e9f86bcbbea0c9ab25534eccd2253d10e73e8b9ad74d96f2c09f1a",
+    "experiments/affine_finish/common.py": "97710372260939c46cba6fe270b38612b0487949bdfc056c43330a403215763d",
+    "experiments/affine_finish/develop.py": "17e5c67e11165809ad6238bf57d2b39b7dfe5cdb406544761fffcdb9af556c3a",
+    "experiments/affine_finish/__init__.py": "14245b27c3220e315790cf3dbdba592b9796f1dc1eeea23d8ecf216a0e8fa8d2",
+    "experiments/affine_finish/study.py": "da961fcd8604bdd82456ff3ee0b3b7b47e30c3f8ca4a308163592693b1de1feb",
+    "experiments/flank_gate/solver.py": "8bc7ed8fda1e30c928d9e470b2ba7978e5c58e44c17b1bf90a3654831f378aed",
+    "experiments/flank_gate/development.py": "3a6cc606e04945a09f203fadde8b456f23c2539f4925ac8ba8d11fffcd3ecd49",
+    "experiments/flank_gate/fit.py": "31b3766a633a421ae8c3f1d72be6497b9f04bcd6f487d5fba839ab5b553a0e3d"
+  },
+  "scores_sha256": "930a574f4840efea1cbe99cd8d21523b5606c8cde2dc00ff3b984535d84f5a6f",
+  "top_sha256": "5af3a2cead29ee34277d48516ed1bb9eed6acc06594bc3d5949d8557f3802ea3"
+}
