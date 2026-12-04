@@ -1,0 +1,17 @@
+# Correcting an early or late terminal choice
+
+The reference is the [previous locked geometry gate](../gate_sweep/followup/REPORT.ja.md). It chooses one of the two fixed vertex finishes at B−4. Its independent affine panel had 22 fewer strict successes than always using four calls. The new study keeps the same two actions. Each candidate has an optional **admission**, which sends a previous two-call choice to four, and an optional **veto**, which sends a previous four-call choice to two. Both tests use only the prefix of paid observations, bounds and budget. Each correction uses at most two threshold comparisons. The reference decision is made first and at most one correction applies.
+
+Use all five published panels of the preceding gate study for development only. T2 and T4 were independently measured on the same objective in each of the 2,490,368 cases. Cases where both finishes have identical hit indicators at both thresholds cannot change any predictive comparison; they still count in denominators. Reconstruct the paid prefix for discordant cases to measure local flank straightness, slope and spacing balance, recent improvement age, and observed flat stretches alongside the earlier normalized depth/progress signals. The development procedure, threshold grid, pruning and deterministic tie breaks are frozen in executable source. Archive the full search definition, joint ranking or a reconstructible equivalent, and one selection file before measuring a fresh case. Family and domain never enter the deployed gate.
+
+## Fresh panels and comparisons
+
+Use 131,072 new familiar blocks (seed 202612050101) and 65,536 new affine blocks (seed 202612050102). Each block has the same four domain-specific families, widths 0.015 and 0.06, and budgets 256 and 512. Check disjointness between these centers and all 198,592 historical centers. Every case executes six independent solvers: p12-interleave, r-spread-steep-off, fixed T2, fixed T4, the previous geometry gate, and the selected correction. Each solver pays for its own objective observations. A gate shares the fixed parent trajectory through B−4 and must match the exact chosen fixed branch through termination. Verify actual callback counts, choices and trajectory identities.
+
+For each domain and threshold compare matched hit indicators, average them within each sixteen-case block and compute a two-sided 99% normal interval around the mean across blocks using the sample standard deviation and z = 2.5758293035489004. A hit includes equality. The primary advance requires **all** of the following in **each** fresh panel.
+
+- At normalized objective gap 0.001, the lower endpoint against the previous gate is positive. The lower endpoint against fixed T2 must also remain positive.
+- At 0.01, the lower endpoint versus the previous gate exceeds −0.01 percentage points, the lower endpoint versus fixed T2 exceeds −0.05 points, the lower endpoint versus p12 is positive, and the point estimate reaches the parent's rate.
+- Costs and pairings are valid throughout.
+
+Report the strict difference and interval versus fixed T4 on the affine panel as a separate question. A positive lower endpoint establishes an advantage over T4; a positive point estimate only describes the observed panel. Report rescues and losses from admissions and vetoes, the base rate and the precision available from these two possible actions. The two new cohorts are the only independent tests of the locked choice in this study. Do not reselect using either.
