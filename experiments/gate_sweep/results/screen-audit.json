@@ -1,0 +1,55 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "prior_centers": 42944,
+  "new_centers": 8192,
+  "stages": [
+    {
+      "stage": "screen",
+      "winner": "gain4-gt-0.015625",
+      "selection_sha256": null,
+      "summary_sha256": "07cbe60564c5d9569525d57c28dc859faadf4d49b98099828368a658a47f90dc",
+      "raw_sha256": "295e9bac4c40ec2baf643bf7e767986d75541bc93f8c75257d68611d78a40fe8",
+      "blocks_sha256": "bf04d3073ce1cdf0029049359bda7887d7194e51103fc0f3d9249327a5afb33e",
+      "examples_sha256": "863754d54c6a4cdd317d87c572bd2905de2af6e54346b89c5fe7fe6ffbaf67ca",
+      "domains": {
+        "familiar": {
+          "cases": 65536,
+          "paid_calls": 100663296,
+          "measured_roles": [
+            "legacy",
+            "parent",
+            "t2",
+            "t4"
+          ],
+          "numerical_replays": 32,
+          "observed_restore_reads": 0,
+          "strict_opportunities": {
+            "strict_t4_only": 14,
+            "strict_t2_only": 19
+          }
+        },
+        "affine": {
+          "cases": 65536,
+          "paid_calls": 100663296,
+          "measured_roles": [
+            "legacy",
+            "parent",
+            "t2",
+            "t4"
+          ],
+          "numerical_replays": 32,
+          "observed_restore_reads": 0,
+          "strict_opportunities": {
+            "strict_t4_only": 36,
+            "strict_t2_only": 2
+          }
+        }
+      },
+      "matched_cases": 131072,
+      "physical_runs": 524288,
+      "paid_calls": 201326592
+    }
+  ],
+  "verifier_sha256": "6365c851f96d1de4d4e53fac11d0cae61474683975a6092db8ef19296fb1b119"
+}

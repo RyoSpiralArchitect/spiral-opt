@@ -1,0 +1,510 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "prior_centers": 42944,
+  "new_centers": 57344,
+  "stages": [
+    {
+      "stage": "screen",
+      "winner": "gain4-gt-0.015625",
+      "selection_sha256": null,
+      "summary_sha256": "07cbe60564c5d9569525d57c28dc859faadf4d49b98099828368a658a47f90dc",
+      "raw_sha256": "295e9bac4c40ec2baf643bf7e767986d75541bc93f8c75257d68611d78a40fe8",
+      "blocks_sha256": "bf04d3073ce1cdf0029049359bda7887d7194e51103fc0f3d9249327a5afb33e",
+      "examples_sha256": "863754d54c6a4cdd317d87c572bd2905de2af6e54346b89c5fe7fe6ffbaf67ca",
+      "domains": {
+        "familiar": {
+          "cases": 65536,
+          "paid_calls": 100663296,
+          "measured_roles": [
+            "legacy",
+            "parent",
+            "t2",
+            "t4"
+          ],
+          "numerical_replays": 32,
+          "observed_restore_reads": 0,
+          "strict_opportunities": {
+            "strict_t4_only": 14,
+            "strict_t2_only": 19
+          }
+        },
+        "affine": {
+          "cases": 65536,
+          "paid_calls": 100663296,
+          "measured_roles": [
+            "legacy",
+            "parent",
+            "t2",
+            "t4"
+          ],
+          "numerical_replays": 32,
+          "observed_restore_reads": 0,
+          "strict_opportunities": {
+            "strict_t4_only": 36,
+            "strict_t2_only": 2
+          }
+        }
+      },
+      "matched_cases": 131072,
+      "physical_runs": 524288,
+      "paid_calls": 201326592
+    },
+    {
+      "stage": "confirm",
+      "winner": "gain4-gt-0.015625",
+      "selection_sha256": "07cbe60564c5d9569525d57c28dc859faadf4d49b98099828368a658a47f90dc",
+      "summary_sha256": "624f6a6fdf5d8174dd0c7c1f81c04b881021d2bfa99db1dcbcb4b0f53d0e99f2",
+      "raw_sha256": "c27b8f6c4da2470fcc2bc2fb082ad0741f22e3dd8e9c9b417072563f2ccad1c8",
+      "blocks_sha256": "08b6c16b4a6f59c795bda7ffe20fff9df8cd91919a68681d6c233c31a32bb3c5",
+      "examples_sha256": "85c0c00155a727be84e337459267d6159fd31cb536146dd6158fbe81ab505619",
+      "domains": {
+        "familiar": {
+          "cases": 524288,
+          "paid_calls": 1006632960,
+          "measured_roles": [
+            "legacy",
+            "parent",
+            "t2",
+            "t4",
+            "winner"
+          ],
+          "numerical_replays": 45,
+          "observed_restore_reads": 649560,
+          "strict_opportunities": {
+            "strict_t4_only": 85,
+            "strict_t2_only": 206
+          },
+          "paired": {
+            "p12-interleave": {
+              "primary": {
+                "gain": 0.005443572998046875,
+                "ci95": [
+                  0.004464932140600113,
+                  0.006422213855493637
+                ],
+                "nonzero_blocks": 7030,
+                "wins": 11239,
+                "losses": 8385
+              },
+              "strict": {
+                "gain": 0.0044612884521484375,
+                "ci95": [
+                  0.0034967251483105865,
+                  0.005425851755986288
+                ],
+                "nonzero_blocks": 6907,
+                "wins": 10790,
+                "losses": 8451
+              }
+            },
+            "r-spread-steep-off": {
+              "primary": {
+                "gain": 0.00031280517578125,
+                "ci95": [
+                  0.0002264831945937323,
+                  0.0003991271569687677
+                ],
+                "nonzero_blocks": 348,
+                "wins": 290,
+                "losses": 126
+              },
+              "strict": {
+                "gain": 0.000423431396484375,
+                "ci95": [
+                  0.0003306096101856439,
+                  0.0005162531827831061
+                ],
+                "nonzero_blocks": 459,
+                "wins": 375,
+                "losses": 153
+              }
+            },
+            "t2-vertex": {
+              "primary": {
+                "gain": 4.1961669921875e-05,
+                "ci95": [
+                  1.7005229185872162e-06,
+                  8.222281692516278e-05
+                ],
+                "nonzero_blocks": 113,
+                "wins": 70,
+                "losses": 48
+              },
+              "strict": {
+                "gain": 1.1444091796875e-05,
+                "ci95": [
+                  -3.4645729555869483e-05,
+                  5.7533913149619483e-05
+                ],
+                "nonzero_blocks": 137,
+                "wins": 76,
+                "losses": 70
+              }
+            },
+            "t4-vertex": {
+              "primary": {
+                "gain": 0.0004138946533203125,
+                "ci95": [
+                  0.0003476963015272056,
+                  0.0004800930051134194
+                ],
+                "nonzero_blocks": 185,
+                "wins": 220,
+                "losses": 3
+              },
+              "strict": {
+                "gain": 0.0002422332763671875,
+                "ci95": [
+                  0.00019228581988148236,
+                  0.00029218073285289264
+                ],
+                "nonzero_blocks": 132,
+                "wins": 136,
+                "losses": 9
+              }
+            }
+          },
+          "gate": {
+            "checks": {
+              "equal_cost_and_trace": true,
+              "strict_lower_positive_vs_t2": false,
+              "primary_lower_positive_vs_legacy": true,
+              "primary_at_least_parent": true,
+              "primary_lower_above_margin_vs_t2": true
+            },
+            "passed": false
+          },
+          "family_differences": {
+            "flat_needle": {
+              "early_choices": {
+                "2": 130598,
+                "4": 474
+              },
+              "net_hits_vs_controls": {
+                "p12-interleave": {
+                  "primary": 850,
+                  "strict": 734
+                },
+                "r-spread-steep-off": {
+                  "primary": 67,
+                  "strict": 53
+                },
+                "t2-vertex": {
+                  "primary": 2,
+                  "strict": -7
+                },
+                "t4-vertex": {
+                  "primary": 0,
+                  "strict": 1
+                }
+              }
+            },
+            "hidden": {
+              "early_choices": {
+                "4": 464,
+                "2": 130608
+              },
+              "net_hits_vs_controls": {
+                "p12-interleave": {
+                  "primary": 378,
+                  "strict": 351
+                },
+                "r-spread-steep-off": {
+                  "primary": 71,
+                  "strict": 114
+                },
+                "t2-vertex": {
+                  "primary": 0,
+                  "strict": -2
+                },
+                "t4-vertex": {
+                  "primary": 100,
+                  "strict": 77
+                }
+              }
+            },
+            "asymmetric": {
+              "early_choices": {
+                "4": 519,
+                "2": 130553
+              },
+              "net_hits_vs_controls": {
+                "p12-interleave": {
+                  "primary": 312,
+                  "strict": 6
+                },
+                "r-spread-steep-off": {
+                  "primary": -28,
+                  "strict": -51
+                },
+                "t2-vertex": {
+                  "primary": 2,
+                  "strict": -30
+                },
+                "t4-vertex": {
+                  "primary": 61,
+                  "strict": 26
+                }
+              }
+            },
+            "ripple_decoy": {
+              "early_choices": {
+                "2": 130631,
+                "4": 441
+              },
+              "net_hits_vs_controls": {
+                "p12-interleave": {
+                  "primary": 1314,
+                  "strict": 1248
+                },
+                "r-spread-steep-off": {
+                  "primary": 54,
+                  "strict": 106
+                },
+                "t2-vertex": {
+                  "primary": 18,
+                  "strict": 45
+                },
+                "t4-vertex": {
+                  "primary": 56,
+                  "strict": 23
+                }
+              }
+            }
+          }
+        }
+      },
+      "matched_cases": 524288,
+      "physical_runs": 2621440,
+      "paid_calls": 1006632960
+    },
+    {
+      "stage": "transfer",
+      "winner": "gain4-gt-0.015625",
+      "selection_sha256": "07cbe60564c5d9569525d57c28dc859faadf4d49b98099828368a658a47f90dc",
+      "summary_sha256": "cf0e8cf9f25c8e45b4f07bff1623979a81292674675120c43ee5fc962a772f0d",
+      "raw_sha256": "39d0ecb8d07586ffc175ee5ee0c23b140b01e84c864c8865e726b39fb1956f61",
+      "blocks_sha256": "c82497b1479978c7c6d472116a31e8de391e4e113f83560d06781916e03f37fa",
+      "examples_sha256": "3c6c4000e2f521b6d80e82d616cc95e7c55215ee07174ed3fa7e121573380e0a",
+      "domains": {
+        "affine": {
+          "cases": 262144,
+          "paid_calls": 503316480,
+          "measured_roles": [
+            "legacy",
+            "parent",
+            "t2",
+            "t4",
+            "winner"
+          ],
+          "numerical_replays": 45,
+          "observed_restore_reads": 103488,
+          "strict_opportunities": {
+            "strict_t4_only": 144,
+            "strict_t2_only": 16
+          },
+          "paired": {
+            "p12-interleave": {
+              "primary": {
+                "gain": 0.009578704833984375,
+                "ci95": [
+                  0.009161056964823779,
+                  0.009996352703144971
+                ],
+                "nonzero_blocks": 2899,
+                "wins": 2817,
+                "losses": 306
+              },
+              "strict": {
+                "gain": 0.022411346435546875,
+                "ci95": [
+                  0.0218525098246695,
+                  0.02297018304642425
+                ],
+                "nonzero_blocks": 5613,
+                "wins": 6123,
+                "losses": 248
+              }
+            },
+            "r-spread-steep-off": {
+              "primary": {
+                "gain": 0.001682281494140625,
+                "ci95": [
+                  0.0015217230955657107,
+                  0.0018428398927155393
+                ],
+                "nonzero_blocks": 455,
+                "wins": 451,
+                "losses": 10
+              },
+              "strict": {
+                "gain": 0.030643463134765625,
+                "ci95": [
+                  0.030016898372827026,
+                  0.031270027896704224
+                ],
+                "nonzero_blocks": 6694,
+                "wins": 8046,
+                "losses": 13
+              }
+            },
+            "t2-vertex": {
+              "primary": {
+                "gain": 0.00017547607421875,
+                "ci95": [
+                  0.00011572127799845298,
+                  0.00023523087043904702
+                ],
+                "nonzero_blocks": 64,
+                "wins": 55,
+                "losses": 9
+              },
+              "strict": {
+                "gain": 0.000118255615234375,
+                "ci95": [
+                  6.085303096140847e-05,
+                  0.00017565819950734153
+                ],
+                "nonzero_blocks": 59,
+                "wins": 45,
+                "losses": 14
+              }
+            },
+            "t4-vertex": {
+              "primary": {
+                "gain": 2.6702880859375e-05,
+                "ci95": [
+                  1.908188804685813e-06,
+                  5.1497572914064183e-05
+                ],
+                "nonzero_blocks": 11,
+                "wins": 9,
+                "losses": 2
+              },
+              "strict": {
+                "gain": -0.000370025634765625,
+                "ci95": [
+                  -0.000444953593385654,
+                  -0.000295097676145596
+                ],
+                "nonzero_blocks": 101,
+                "wins": 2,
+                "losses": 99
+              }
+            }
+          },
+          "gate": {
+            "checks": {
+              "equal_cost_and_trace": true,
+              "strict_lower_positive_vs_t2": true,
+              "primary_lower_positive_vs_legacy": true,
+              "primary_at_least_parent": true,
+              "primary_lower_above_margin_vs_t2": true
+            },
+            "passed": true
+          },
+          "family_differences": {
+            "cusp": {
+              "early_choices": {
+                "2": 65232,
+                "4": 304
+              },
+              "net_hits_vs_controls": {
+                "p12-interleave": {
+                  "primary": 2586,
+                  "strict": 5951
+                },
+                "r-spread-steep-off": {
+                  "primary": 63,
+                  "strict": 3999
+                },
+                "t2-vertex": {
+                  "primary": 46,
+                  "strict": 31
+                },
+                "t4-vertex": {
+                  "primary": 6,
+                  "strict": -97
+                }
+              }
+            },
+            "double_basin": {
+              "early_choices": {
+                "2": 65536
+              },
+              "net_hits_vs_controls": {
+                "p12-interleave": {
+                  "primary": -75,
+                  "strict": -76
+                },
+                "r-spread-steep-off": {
+                  "primary": 1,
+                  "strict": 0
+                },
+                "t2-vertex": {
+                  "primary": 0,
+                  "strict": 0
+                },
+                "t4-vertex": {
+                  "primary": 1,
+                  "strict": 0
+                }
+              }
+            },
+            "chirp": {
+              "early_choices": {
+                "2": 65536
+              },
+              "net_hits_vs_controls": {
+                "p12-interleave": {
+                  "primary": 0,
+                  "strict": 0
+                },
+                "r-spread-steep-off": {
+                  "primary": 0,
+                  "strict": 3657
+                },
+                "t2-vertex": {
+                  "primary": 0,
+                  "strict": 0
+                },
+                "t4-vertex": {
+                  "primary": 0,
+                  "strict": 0
+                }
+              }
+            },
+            "edge_well": {
+              "early_choices": {
+                "2": 65536
+              },
+              "net_hits_vs_controls": {
+                "p12-interleave": {
+                  "primary": 0,
+                  "strict": 0
+                },
+                "r-spread-steep-off": {
+                  "primary": 377,
+                  "strict": 377
+                },
+                "t2-vertex": {
+                  "primary": 0,
+                  "strict": 0
+                },
+                "t4-vertex": {
+                  "primary": 0,
+                  "strict": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "matched_cases": 262144,
+      "physical_runs": 1310720,
+      "paid_calls": 503316480
+    }
+  ],
+  "verifier_sha256": "6365c851f96d1de4d4e53fac11d0cae61474683975a6092db8ef19296fb1b119"
+}
