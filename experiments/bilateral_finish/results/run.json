@@ -1,0 +1,127 @@
+{
+  "base_commit": "56bc3c6591a32ab5e31245584f915fae2efd97ca",
+  "registration_commit": "e914ac8205735eab2887a63363244bca8359c372",
+  "historical_scoring_commit": "d022d0259ab58fa1d2b135c970d1b1c19ba00a6c",
+  "selected_commit": "e070e419ae4b63e7105509d55bf2ced714852a9f",
+  "rule": "apex-d11-strength-t00-17",
+  "selection_sha256": "9afbfc2d5711c0fd2149f8a9d7fe3d14e6eee73758fa44d3533a41f24a102aca",
+  "reference": {
+    "architecture": "x86_64",
+    "cpu": "Intel(R) Core(TM) Ultra 9 285K",
+    "libc": "glibc 2.43",
+    "python": "3.13.5",
+    "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+    "statistics_python": "3.14.4",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.1",
+    "zstd": "1.5.7",
+    "measured_executable_sha256": "d33f29572e261c15f49e0e562725394cccb72cc43d2a4d176bab7a3d14d71a89"
+  },
+  "historical_screen": {
+    "cases": 21102592,
+    "public_disagreements": 3781,
+    "rules": 13421,
+    "qualified": 8811,
+    "all_four_repeated_training_files_byte_equal": true,
+    "individual_strict_linear_audited": 54,
+    "all_scores_ranked_by_two_implementations": true
+  },
+  "roles": [
+    "native",
+    "v",
+    "curvature",
+    "veto",
+    "bilateral"
+  ],
+  "budget_per_solver_case": 256,
+  "prior_unique_centers": 29427648,
+  "fresh_centers": 20971520,
+  "matched_cases": 125829120,
+  "logical_calls_per_strategy": 32212254720,
+  "all_five_logical_calls": 161061273600,
+  "distinct_v_endpoints": 125774223,
+  "actual_shared_objective_calls_per_pass": 32338028943,
+  "workers_by_pass": [
+    16,
+    13
+  ],
+  "archives": {
+    "confirm-a": {
+      "raw_bytes": 68157440,
+      "first_sha256": "c7803e217fe860a6082399faca4ae9d8f95aad294b92eaf6672ea3ac1559fc75",
+      "repeat_sha256": "c7803e217fe860a6082399faca4ae9d8f95aad294b92eaf6672ea3ac1559fc75",
+      "archive_bytes": 13828966,
+      "archive_sha256": "bb34f1c7513dd4c68eec1112a779a8e3d75421dd44ede68925ba92dc7c29b1d7",
+      "groups": 163840
+    },
+    "confirm-b": {
+      "raw_bytes": 68157440,
+      "first_sha256": "a299a53351c037ca9c8ee774a8ec5b86b5c8fe4ef92c05ff3c33cb89db33451a",
+      "repeat_sha256": "a299a53351c037ca9c8ee774a8ec5b86b5c8fe4ef92c05ff3c33cb89db33451a",
+      "archive_bytes": 13832035,
+      "archive_sha256": "5f945fdae3b6cda54cab3e6d361b013e7b0b5aaacbb9138185e43b3d5f1d945a",
+      "groups": 163840
+    }
+  },
+  "compressed_roundtrip_compared": true,
+  "prior_smoke_groups_per_input": 1,
+  "prior_smoke_inputs": [
+    "shape-a",
+    "familiar-a"
+  ],
+  "public_group_replay": {
+    "groups": 50,
+    "centers": 3200,
+    "cases": 19200,
+    "standalone_runs": 96000,
+    "public_objective_calls": 24576000
+  },
+  "reference_focused_tests": 14,
+  "macos_full_pytest": 723,
+  "macos_pytest_subtests": 304,
+  "registration_passed": {
+    "confirm-a": false,
+    "confirm-b": false
+  },
+  "literal_passed": {
+    "confirm-a": false,
+    "confirm-b": false
+  },
+  "source_sha256": {
+    "experiments/bilateral_finish/PROTOCOL.md": "41b28e7341815ccbfb8938679828a152b75083d89598562a9fece0f15601f068",
+    "experiments/bilateral_finish/__init__.py": "00d0b0f17d991fe974ebe47f8b6cfb795763c467a899356e4d0f58295e90f28c",
+    "experiments/bilateral_finish/analysis.py": "7f349b5b7d106fea8802a875fc8f02dc7f9bc8cdffccd214faa7e2c899f20e47",
+    "experiments/bilateral_finish/audit.py": "3f051259b266765ec35bb5b61949f812aa506525766c4757d507a011ebd84fe9",
+    "experiments/bilateral_finish/audit_training.py": "1fa2930b0e6dcbad26cb37e964623e435ea1b2614969391a28c4d8da13261e00",
+    "experiments/bilateral_finish/build.py": "fa135a9a8c03289d0972052c9626518cdf1766dc2b1c0840261f37f0251444d5",
+    "experiments/bilateral_finish/design.py": "4a781d9ebb12c0bb25c9ada23da45648de85640d31781e8fbc90a55e8443ba89",
+    "experiments/bilateral_finish/geometry.py": "30554e2d59b65cc6f368c6a884cae32d1c426dd7beef4bdf4db5b8be710d757a",
+    "experiments/bilateral_finish/lock.py": "a3678bcbe037a6c074d25ff74c519269f2f8b77335ea5dec4b25162c82b8be79",
+    "experiments/bilateral_finish/measure.cpp": "f4e95eede24f8dd78345f1074f0539b338e5d78c528b4ff2993b1bdba7ce9d3e",
+    "experiments/bilateral_finish/plot.py": "baec23e7f38d6bc5d7e549ee916063410def976ca5ecc4e6236b8f8a72141671",
+    "experiments/bilateral_finish/prepare.py": "ad30ef80d2a9c0fb2a5bfad0358948a9ffbf482090e31ebd74100a01e023cb2d",
+    "experiments/bilateral_finish/replay.py": "06e5a6ce591feff36d80317da6b63bd83196709d17b4757110b3fdc144fa2a66",
+    "experiments/bilateral_finish/test_bilateral.py": "a8c0853e55a8a9b6dd7457c5b2aa16dcce19ec863839ad28ca6ccc363c11660b",
+    "experiments/bilateral_finish/training.py": "57290d29dc7d20c659d353d2a6099ad3aab02acc7ca2e5f38b2906e7325d41b4",
+    "experiments/local_ripple/measure.cpp": "70788ba3ea58d5e7220045c7feef14b18568b800fc215c4bd9bec9bcb18487ef",
+    "experiments/three_valleys/cases.hpp": "983164c9854a9ce1e113c57fc5987ac0328904f075ae9af40e230031ec811efb",
+    "experiments/three_valleys/measure.cpp": "c6775cecf7574d4fa4a2d02098fc438ba1f5c9b107260e37200e99f8d99c5ad4",
+    "experiments/three_valleys/solver.hpp": "5562501012862d2875cbc3d6941b4262e34f4673e8909ee58e5f8b852f6aed2c",
+    "experiments/veto_finish/measure.cpp": "081ea6a56d58ba7eee470b09223502f7913eaae27c99bc32edd33e0156cb08f4"
+  },
+  "result_sha256": {
+    "parameters.json": "2e0eee7b1b5210639d11caf70e92b850e62b4ccda0c5e8a4784507974c1581bc",
+    "confirm-a.json": "06e9cd8190c2491594fc197419a8d1c0f00aa788d9a14b213800df3a4e6b6b6e",
+    "confirm-b.json": "03731ddb5f08b0cf4f32cd9669c91b6db1162d06f077d1dd75d1969586c2af52",
+    "training-audit.json": "99103a430b9f8bb1160a7a198844b8343a44228af05433ae413e1924b3fe329f",
+    "audit.json": "62a8e1a5945fb800c3134cf953507d1acec081d70637464e47f1f788a093ff15",
+    "audit-groups.json": "e31d7a8d22292901743d644c5e3dec8429c79db83c51f254f8f5e9db1c335272",
+    "example-ids.json": "e4e664bc0233d06dfc515f7c43ac1d426bd7bcc5dccf8802ee7b116f54889eeb",
+    "examples.json": "31ead037ba36631b53c8bdc27fa38bf0b4eb4318b2776fa1df784982d475bfe1",
+    "replay.json": "b15ef8a482a0bc6307e81ca98ea7454453eb1913f3cd643623e9bf994c1bf5dd",
+    "illustrations.json": "7a2bf6b9f58dd5423601610ca2726f972fb7827bbebe138fdf02e0b0b1ebe604",
+    "linear-examples.png": "0ce678d429e52fdd4737fbc909bcdaf5e87e81c2b22661df10310ca4a6d6cf56",
+    "SHA256SUMS": "98622aa4fbb817896b19b5ba79bbd314e453e9ea66c00685c87560c98653efe7"
+  }
+}
