@@ -1,0 +1,102 @@
+{
+  "id": "d2-exact-r12-t0-g00",
+  "rule": {
+    "depth": 2,
+    "mode": "exact",
+    "units": "half",
+    "reach": 10.0,
+    "tolerance": 0.0,
+    "guard": "none",
+    "drift": 0.0
+  },
+  "rules": 46081,
+  "qualified": 801,
+  "cases": 251658240,
+  "disagreements": 56393,
+  "historical_residuals": [
+    11275,
+    11457
+  ],
+  "old_cumulative_recovery": [
+    20103,
+    20058
+  ],
+  "effects": {
+    "linear_well/a": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "linear_well/b": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "quadratic_well/a": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "quadratic_well/b": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "ripple_decoy/a": {
+      "strict_saved": 7,
+      "strict_lost": 0,
+      "coarse_saved": 24,
+      "coarse_lost": 0
+    },
+    "ripple_decoy/b": {
+      "strict_saved": 6,
+      "strict_lost": 0,
+      "coarse_saved": 16,
+      "coarse_lost": 0
+    }
+  },
+  "worst_fraction": "0",
+  "unrestricted_worst_fraction": "10454/11457",
+  "anchor_counts": {
+    "confirm-a": {
+      "missing": 0,
+      "equal_extents": 0,
+      "long_below_four": 0,
+      "long_not_flat": 952,
+      "eligible": 10323
+    },
+    "confirm-b": {
+      "missing": 0,
+      "equal_extents": 0,
+      "long_below_four": 0,
+      "long_not_flat": 1003,
+      "eligible": 10454
+    }
+  },
+  "best_qualified_by_max_depth": {
+    "2": {
+      "id": "d2-exact-r12-t0-g00",
+      "recovered": [
+        0,
+        0
+      ]
+    }
+  },
+  "features_sha256": "75d3e278367ad754cf624638967f7b7dd1083f9707ba3468c0284158750a80e4",
+  "files": {
+    "scores.csv.gz": "90c8bc69a8ec4afc522dda35a427831d541a86dca0e8a1abe8cf75a3f27fb184",
+    "historical-residuals.csv.gz": "5566d7ca4a355ac08b207c429d2742632a0f564215d400483fc79d01a438dd75",
+    "extraction.json": "c3a9bd0bff16c315bc58c952fe36f23bb622a7ecf0d71704b594dc6e687dc342"
+  },
+  "sources": {
+    "PROTOCOL.md": "a6f823d242a5e930dd603e73af652ca2fbc5e8abdb13557944fba74616bcc6fb",
+    "design.py": "7a6d00e1a2f82a7a7b926c51c225fe027340a72709688f4f5b77e49fb79769c6",
+    "geometry.py": "4382f039dca12cff523e715cc0b1f45e83541ed28e684cde8541efe5c0fe36af",
+    "extract.py": "15f55199aa1f9a09ee52208f314cde31b09d11e306389b7a9a4e9787bbeb3a75",
+    "training.py": "e9ced41cc0d5092f55f75cffb70b657a0c45fabef2465a490b83ec7f682c2de8"
+  }
+}
