@@ -1,0 +1,133 @@
+{
+  "historical_base_commit": "f2e22c3d5766429050c7e9bcf6f553401a574cd0",
+  "preregistered_commit": "6183412703f2170c229ecbf5bf32c022cea8db3f",
+  "selected_before_fresh_draws_commit": "10dfedadb5f34eea850683e660d9c923350204d5",
+  "selected_rule": "r1-peak_curvature-64",
+  "selection_sha256": "2e089e8a9aa25522cfc63055a1657ebe8b1a30f40db3c7a349b42fc69ebba925",
+  "reference_platform": {
+    "architecture": "x86_64",
+    "cpu": "Intel(R) Core(TM) Ultra 9 285K",
+    "python": "3.13.5",
+    "libc": "glibc 2.43",
+    "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+    "statistics": [
+      "3.14.4",
+      "2.5.2",
+      "1.18.0"
+    ],
+    "zstandard": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+  },
+  "source_sha256": {
+    "experiments/budget_three_valleys/__init__.py": "28c80257a4b81b1353778defca28bd0dfcb9a48550b5d61cc1117dc296b4d363",
+    "experiments/budget_three_valleys/design.py": "d934ebaa4829f5bd12d15fe93d74fc97d8c3c19afddd88c95cfcdfb271ff0f4d",
+    "experiments/budget_three_valleys/PROTOCOL.md": "8f50adfffe20d17a6cce0f5ace7eb69782c49b5242376ac126cb1fca508037c9",
+    "experiments/budget_three_valleys/prepare.py": "a787167a65fcf2f88533ea8b9e03ab04db51b337153b0a62d77488823b98cff2",
+    "experiments/budget_three_valleys/analysis.py": "23244f0154e7e8bf00909a1083f90a05926997c9011350aba20041704d98991e",
+    "experiments/budget_three_valleys/audit.py": "0b2621060481c4655578ed15930763afcbe1d496952afadd98075829b0d4eb26",
+    "experiments/budget_three_valleys/replay.py": "dd1bc273aa367fb4bc4e80e03978bce4df9a9861ef1ee61e328df1810a82fae1",
+    "experiments/budget_three_valleys/test_budget.py": "8cf9125420ca0c2071610123c2205400c03854cc491d355b58bd6c17d86c88e9",
+    "experiments/three_valleys/cases.hpp": "983164c9854a9ce1e113c57fc5987ac0328904f075ae9af40e230031ec811efb",
+    "experiments/three_valleys/solver.hpp": "5562501012862d2875cbc3d6941b4262e34f4673e8909ee58e5f8b852f6aed2c",
+    "experiments/three_valleys/measure.cpp": "c6775cecf7574d4fa4a2d02098fc438ba1f5c9b107260e37200e99f8d99c5ad4",
+    "experiments/three_valleys/prepare.py": "47918c70f1eb2f5fd8f2c30a52dbb431acbd8e5a61a9ae0a42136e3407741e9c",
+    "experiments/three_valleys/__init__.py": "933f74784baf3b7c2b2562f557e9338c633fd2982109923f43408df769414cd5",
+    "experiments/three_valleys/design.py": "6c36c48ab7e1e6066f5276c416ea0ec83f3d7d90aff267d4594e368b6bcecb7b",
+    "experiments/three_valleys/replay.py": "10928d33df1b7e88f69a36f8ede1599d3402fcf4a9e6f81b6c124270b0a66c53",
+    "experiments/three_valleys/audit_counts.py": "4171c17fb978ce7ccd6f713f1cec1f6b6d9ccfd76a4649ed1fc7a0044bd39a19",
+    "experiments/three_valleys/analysis.py": "c18f3b07c6a0b116676f86cff64e03b9ea54cb3c75540d42aff49f2136d1f708",
+    "experiments/local_ripple/PROTOCOL.md": "a9c3165481922278ea6f6788b10bc58d5fa767c112b930716f6e6c0eeb6f4f8d",
+    "experiments/local_ripple/__init__.py": "c0954a8ef6f122905914e212ad7bb4e3732d4fdac2781f1e6dbb8f3a26d52ac3",
+    "experiments/local_ripple/analysis.py": "9935285f1ede59f3faee38bc7881b1055d143be13ce948806bd30ce16dd344ba",
+    "experiments/local_ripple/audit.py": "ae494f00ed6a53c69202c087bf381d1b0478444b7ba8782791068dd0f344afbb",
+    "experiments/local_ripple/audit_selection.py": "8a4619cb841c19af36facac49d836aa177acbaef24fa244b0fb1e096272c8ed0",
+    "experiments/local_ripple/build.py": "accd09bf14b6fa7328eda1ae76adc46550b5363b7448b2ddeee89b3aa11ca827",
+    "experiments/local_ripple/design.py": "5984f93805707c74162ab9a318f82b4399f8d89b0104a41f42d98a24ec393319",
+    "experiments/local_ripple/geometry.py": "4e6db6cdac105cb085429bc3fa84d226103e19af36a8f0195f211a57a3c1f18e",
+    "experiments/local_ripple/lock.py": "f243ec17ad6365de4e0c90cb7586f97fba57531015f28db5c5de7d41a4499838",
+    "experiments/local_ripple/measure.cpp": "70788ba3ea58d5e7220045c7feef14b18568b800fc215c4bd9bec9bcb18487ef",
+    "experiments/local_ripple/plot.py": "15878d874bba7050cfe93ddc7b2d5b3db9ce2ef21a2552464d6440b9f8f00917",
+    "experiments/local_ripple/prepare.py": "770f1db47e06f87107602d789adaf0ab1f965a6071d5f8ade2fb0f3b6eb2f26f",
+    "experiments/local_ripple/replay.py": "edec8b113f8cfd8620855022c5a7f55aa950ab13261a4ebead3790a68cd48a09",
+    "experiments/local_ripple/test_local.py": "3558f7b091c1f6de0edab5647aae4475a7817e4cca37bf1e220ccaefe9257d17",
+    "experiments/local_ripple/training.py": "6d090a0981f000acec6ca953bf4a862987c7e5624e6f9bf14805f71badf2df8f"
+  },
+  "native_binary_sha256": "dd466543ce92c711dcfbd5d26182faa8012c8d567f17fd142d55d22f2e511c4c",
+  "development": {
+    "cases": 78643200,
+    "disagreements": 5071,
+    "panels": 12,
+    "rules": 2020,
+    "eligible": 1174,
+    "winner": "r1-peak_curvature-64",
+    "verified_order_and_counts": true
+  },
+  "historical_parameter_centers": 7374784,
+  "history_and_new_unique_centers": 14714816,
+  "first_workers": 18,
+  "repeat_workers": 15,
+  "registered_centers": 7340032,
+  "matched_cases": 104857600,
+  "calls_per_strategy": 40265318400,
+  "eight_arm_calls_without_sharing": 322122547200,
+  "physical_fork_calls_per_complete_run": 40773704958,
+  "full_repeat_raw_sha256": {
+    "familiar-a": "83ffb511d5f46791ffbd6410d6ee7859e52c86abf72c9e8c76fb8927aebfb3bf",
+    "familiar-b": "59e83c35df3d0c9e260bfe7e2cf924811700985e43c9637f93d61e07cc4e3591",
+    "affine-a": "9db721887872515b80184e9b5392663fd93382271168e3206286be2dbe764b6b",
+    "affine-b": "d71bd43a79118df32bbe7fceddf91fddec68599afbdc26b1676d39ad4e2acaae",
+    "smooth-a": "782def7494a08b5df81f4235ee18e75f70aa559f66de297166d0578627706535",
+    "smooth-b": "858e69a45070318ef7baa0ab560e52aa79c6396dcf28adb984f2693a5ba55849"
+  },
+  "public_callback_replay": {
+    "centers": 466,
+    "cases": 5872,
+    "public_arm_runs": 46976,
+    "public_objective_calls": 18038784
+  },
+  "additional_historical_public_replay": {
+    "centers": 27,
+    "cases": 324
+  },
+  "independent_full_ledger_example": {
+    "panel": "familiar-a",
+    "center": 808,
+    "ledger_bytes": 99930,
+    "sha256": "a3dbb3d5e324676ecfd12ba436cf81c3e33d7abbdaa33f376f94bfa1a6471e9f"
+  },
+  "primary_pass_by_panel": {
+    "familiar-a": true,
+    "familiar-b": true,
+    "affine-a": true,
+    "affine-b": true,
+    "smooth-a": true,
+    "smooth-b": true
+  },
+  "familiar_90pct_net_recovery_pass": {
+    "familiar-a": true,
+    "familiar-b": true
+  },
+  "reference_python_focused_tests_passed": 22,
+  "repository_tests_on_macos": {
+    "pytest_passed": 714,
+    "subtests_passed": 293,
+    "import_mode": "importlib"
+  },
+  "results_sha256": {
+    "affine-a.json": "d4f4700d2289ce0ec104efe2c341d46612e244f0c5a7eeca8703e5537d762c6b",
+    "affine-b.json": "e7fdd02b9b8b84b5cf10b477ad6f42b7dbf7eb23bfd5381a3416de7a8d8d0458",
+    "audit-blocks.json": "c348de71279a9b1c908f9b06ae816e64e46229b3ecbebfe5ce82a5ccce09d41e",
+    "audit.json": "8c0130f29783b621382a1a2548dd8d9d7cf542a3dfb58d3ba3dfade5b8274f7e",
+    "example-ids.json": "3e47316c267f2af0c04a8158fef47cfacd1b758cd08234e6e7335489def23b54",
+    "examples.json": "608a045ad82d1109ee2d7db18a82d8c0f3d76b5fc1ba783644e1fd9df20abaf2",
+    "familiar-a.json": "8a69ba0d00e505ac99355725d3017d522a830fa7b357eacb97b6ce090ae2e02e",
+    "familiar-b.json": "499ab7a3812a0a1abd9bb08a8bd9e779f78348ed81e1e4759cb2fa2c057ec128",
+    "historical-replay.json": "3c07ad693b4e4fa1c9a7ac15915968c8a9df60639523b9c0b45c2fd81cc9eff5",
+    "parameters.json": "8f13f6957a60e3bd69615974b718a5f513e5e57647ba4544c12ad766b8f933b4",
+    "replay.json": "a4fec06751761b844d72100b90b155e7c67ef2495cd1df11fa2989dde5d4adb3",
+    "selection-audit.json": "1b13e1f367b7c89e7ad7170f0187c70ac9303b0e66236434454c2a089f812592",
+    "smooth-a.json": "02b1706c3a52591a026226aa4a1b65b2bfdfcbeebeef79399aaf19b79a88cfa3",
+    "smooth-b.json": "bdf51b365733e90178d4e6afac9ad4bcfd002782fcf86554b68f7281dd87bc2c"
+  },
+  "release_tag": "local-ripple-256-20261204",
+  "release_checksums_sha256": "5ed371f0a8d87035d49c7db621b623e93b65a2815bbaadfa76f3aa9decce8166"
+}

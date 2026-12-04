@@ -1,0 +1,96 @@
+{
+  "familiar-a": {
+    "centers": 2621440,
+    "cases": 41943040,
+    "physical_fork_calls": 16308415400,
+    "checks": {
+      "coarse_net_vs_t2": true,
+      "coarse_vs_budget_within_margin": true,
+      "strict_256_vs_budget": true,
+      "ripple_strict_256_vs_budget": true,
+      "strict_vs_height": true,
+      "strict_vs_unconditional_v": true,
+      "strict_vs_native": true
+    },
+    "primary_pass": true,
+    "recovery90_pass": true
+  },
+  "familiar-b": {
+    "centers": 2621440,
+    "cases": 41943040,
+    "physical_fork_calls": 16308417710,
+    "checks": {
+      "coarse_net_vs_t2": true,
+      "coarse_vs_budget_within_margin": true,
+      "strict_256_vs_budget": true,
+      "ripple_strict_256_vs_budget": true,
+      "strict_vs_height": true,
+      "strict_vs_unconditional_v": true,
+      "strict_vs_native": true
+    },
+    "primary_pass": true,
+    "recovery90_pass": true
+  },
+  "affine-a": {
+    "centers": 524288,
+    "cases": 8388608,
+    "physical_fork_calls": 3262644060,
+    "checks": {
+      "coarse_net_vs_t2": true,
+      "coarse_vs_budget_within_margin": true,
+      "cusp_strict_vs_native": true,
+      "cusp_strict_vs_t4": true,
+      "cusp_retains_99pct_v": true,
+      "strict_vs_t4": true,
+      "coarse_vs_v_within_margin": true
+    },
+    "primary_pass": true,
+    "recovery90_pass": null
+  },
+  "affine-b": {
+    "centers": 524288,
+    "cases": 8388608,
+    "physical_fork_calls": 3262643568,
+    "checks": {
+      "coarse_net_vs_t2": true,
+      "coarse_vs_budget_within_margin": true,
+      "cusp_strict_vs_native": true,
+      "cusp_strict_vs_t4": true,
+      "cusp_retains_99pct_v": true,
+      "strict_vs_t4": true,
+      "coarse_vs_v_within_margin": true
+    },
+    "primary_pass": true,
+    "recovery90_pass": null
+  },
+  "smooth-a": {
+    "centers": 524288,
+    "cases": 2097152,
+    "physical_fork_calls": 815792110,
+    "checks": {
+      "strict_vs_three": true,
+      "retain_99pct_budget_advantage": true,
+      "strict_256_nonnegative_vs_budget": true,
+      "strict_256_harm_below_margin": true,
+      "coarse_256_nonnegative_vs_budget": true,
+      "coarse_256_harm_below_margin": true
+    },
+    "primary_pass": true,
+    "recovery90_pass": null
+  },
+  "smooth-b": {
+    "centers": 524288,
+    "cases": 2097152,
+    "physical_fork_calls": 815792110,
+    "checks": {
+      "strict_vs_three": true,
+      "retain_99pct_budget_advantage": true,
+      "strict_256_nonnegative_vs_budget": true,
+      "strict_256_harm_below_margin": true,
+      "coarse_256_nonnegative_vs_budget": true,
+      "coarse_256_harm_below_margin": true
+    },
+    "primary_pass": true,
+    "recovery90_pass": null
+  }
+}
