@@ -65,3 +65,13 @@ python3 -B "$s/plot.py" /tmp/flank-comparison.png
 ```
 
 Only the optional tree screen uses NumPy and scikit-learn (2.2.3 and 1.7.2 in the exploratory run). Only the figure uses Matplotlib. Its two confidence-interval panels read the published block-level statistics.
+
+## Inspect individual decisions
+
+The illustrated records use the first strict native-only and V-only successes of the height gate in familiar A, and the first V-only success on a cusp in affine A, in the published case order. Each example replays the public gate and the two controls and records the five neighboring observations, the two final offers and the selected features.
+
+```sh
+s=experiments/flank_height
+python3 -S -B "$s/examples.py" "$s/results" /tmp/flank-choice-examples.json
+cmp /tmp/flank-choice-examples.json "$s/results/example-choices.json"
+```
