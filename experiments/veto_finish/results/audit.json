@@ -1,0 +1,90 @@
+{
+  "familiar-a": {
+    "centers": 5242880,
+    "cases": 83886080,
+    "distinct_center_patterns": 26043,
+    "checks": {
+      "strict_256_vs_curvature": true,
+      "ripple_strict_256_vs_curvature": true,
+      "coarse_256_within_margin": true,
+      "strict_vs_budget": true,
+      "strict_vs_native": true,
+      "coarse_net_vs_t2": true
+    },
+    "primary_pass": true,
+    "recovery20_pass": false
+  },
+  "familiar-b": {
+    "centers": 5242880,
+    "cases": 83886080,
+    "distinct_center_patterns": 26092,
+    "checks": {
+      "strict_256_vs_curvature": true,
+      "ripple_strict_256_vs_curvature": true,
+      "coarse_256_within_margin": true,
+      "strict_vs_budget": true,
+      "strict_vs_native": true,
+      "coarse_net_vs_t2": true
+    },
+    "primary_pass": true,
+    "recovery20_pass": false
+  },
+  "affine-a": {
+    "centers": 1048576,
+    "cases": 16777216,
+    "distinct_center_patterns": 175824,
+    "checks": {
+      "coarse_256_nonnegative": true,
+      "coarse_256_harm_below_limit": true,
+      "strict_256_nonnegative": true,
+      "strict_256_harm_below_limit": true,
+      "cusp_strict_vs_native": true,
+      "coarse_net_vs_t2": true
+    },
+    "primary_pass": true,
+    "recovery20_pass": null
+  },
+  "affine-b": {
+    "centers": 1048576,
+    "cases": 16777216,
+    "distinct_center_patterns": 175017,
+    "checks": {
+      "coarse_256_nonnegative": true,
+      "coarse_256_harm_below_limit": true,
+      "strict_256_nonnegative": true,
+      "strict_256_harm_below_limit": true,
+      "cusp_strict_vs_native": true,
+      "coarse_net_vs_t2": true
+    },
+    "primary_pass": true,
+    "recovery20_pass": null
+  },
+  "smooth-a": {
+    "centers": 1048576,
+    "cases": 4194304,
+    "distinct_center_patterns": 26,
+    "checks": {
+      "coarse_256_nonnegative": true,
+      "coarse_256_harm_below_limit": true,
+      "strict_256_nonnegative": true,
+      "strict_256_harm_below_limit": true,
+      "strict_vs_three": true
+    },
+    "primary_pass": true,
+    "recovery20_pass": null
+  },
+  "smooth-b": {
+    "centers": 1048576,
+    "cases": 4194304,
+    "distinct_center_patterns": 26,
+    "checks": {
+      "coarse_256_nonnegative": true,
+      "coarse_256_harm_below_limit": true,
+      "strict_256_nonnegative": true,
+      "strict_256_harm_below_limit": true,
+      "strict_vs_three": true
+    },
+    "primary_pass": true,
+    "recovery20_pass": null
+  }
+}

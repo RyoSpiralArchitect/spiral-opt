@@ -1,0 +1,87 @@
+{
+  "panel": "shape-a",
+  "centers": 16384,
+  "cases": 65536,
+  "public_calls": 67108864,
+  "raw_sha256": "fc867f2b97abb833aa7d19b2efcc8d5d2964da75ee6a36653c2089738b0ff431",
+  "groups": {
+    "linear_well": {
+      "cases": 32768,
+      "eligible": 40,
+      "vetoes": 24,
+      "strict": {
+        "saved": 0,
+        "lost": 24,
+        "squares": 24,
+        "hits": {
+          "native": 23481,
+          "v": 23843,
+          "curvature": 23828,
+          "veto": 23804
+        },
+        "net": -24,
+        "gain": -0.000732421875,
+        "ci99": [
+          -0.001117250792849165,
+          -0.00034759295715083496
+        ]
+      },
+      "coarse": {
+        "saved": 0,
+        "lost": 22,
+        "squares": 22,
+        "hits": {
+          "native": 23737,
+          "v": 23843,
+          "curvature": 23829,
+          "veto": 23807
+        },
+        "net": -22,
+        "gain": -0.00067138671875,
+        "ci99": [
+          -0.0010398548769860758,
+          -0.00030291856051392423
+        ]
+      }
+    },
+    "quadratic_well": {
+      "cases": 32768,
+      "eligible": 5381,
+      "vetoes": 17,
+      "strict": {
+        "saved": 8,
+        "lost": 0,
+        "squares": 8,
+        "hits": {
+          "native": 21766,
+          "v": 21752,
+          "curvature": 21754,
+          "veto": 21762
+        },
+        "net": 8,
+        "gain": 0.000244140625,
+        "ci99": [
+          2.1850926234112157e-05,
+          0.00046643032376588784
+        ]
+      },
+      "coarse": {
+        "saved": 4,
+        "lost": 0,
+        "squares": 4,
+        "hits": {
+          "native": 21769,
+          "v": 21763,
+          "curvature": 21764,
+          "veto": 21768
+        },
+        "net": 4,
+        "gain": 0.0001220703125,
+        "ci99": [
+          -3.5131436409969997e-05,
+          0.00027927206140997
+        ]
+      }
+    }
+  }
+}
