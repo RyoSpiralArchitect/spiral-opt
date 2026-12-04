@@ -1,0 +1,348 @@
+{
+  "candidates": 40321,
+  "qualified": 10175,
+  "distinct_historical_decision_masks": 3357,
+  "selected": "s2-n1-t0-x4-both-flat",
+  "full_recovery_qualifiers": 0,
+  "all_strict_residual_ids_verified": 18368,
+  "linear_residual_reasons": {
+    "confirm-a": {
+      "unavailable": 0,
+      "nonflat": 465,
+      "both_flat_short": 5101,
+      "rescued": 3521
+    },
+    "confirm-b": {
+      "unavailable": 0,
+      "nonflat": 477,
+      "both_flat_short": 5235,
+      "rescued": 3569
+    }
+  },
+  "historical_span_limits_with_other_predicates_fixed": {
+    "confirm-a": {
+      "largest_span_losing_any_incumbent_hit": 2.3296648936651345,
+      "largest_flat_span_among_unrescued_linear": 1.5923581030593335,
+      "smallest_span_among_rescued_linear": 5.152979066022446,
+      "largest_span_among_rescued_linear": 5.15297906602251
+    },
+    "confirm-b": {
+      "largest_span_losing_any_incumbent_hit": 2.3708192942630646,
+      "largest_flat_span_among_unrescued_linear": 1.5923581030593335,
+      "smallest_span_among_rescued_linear": 5.152979066022446,
+      "largest_span_among_rescued_linear": 5.15297906602251
+    }
+  },
+  "best_qualified_by_run_length": {
+    "1": {
+      "rule": "s2-n1-t0-x4-both-flat",
+      "strict_gains": [
+        3521,
+        3569
+      ]
+    },
+    "2": {
+      "rule": "s2-n2-t1-x5-away-pair-advantage",
+      "strict_gains": [
+        0,
+        0
+      ]
+    },
+    "3": {
+      "rule": "s2-n3-t5-x5-away-pair-clear",
+      "strict_gains": [
+        0,
+        0
+      ]
+    },
+    "4": {
+      "rule": "s2-n4-t5-x5-away-pair-clear",
+      "strict_gains": [
+        0,
+        0
+      ]
+    },
+    "6": {
+      "rule": "s2-n6-t5-x6-away-pair-clear",
+      "strict_gains": [
+        0,
+        0
+      ]
+    },
+    "8": {
+      "rule": "s2-n8-t5-x6-away-pair-clear",
+      "strict_gains": [
+        0,
+        0
+      ]
+    }
+  },
+  "two_flat_flanks_extent_sweep": {
+    "0.0": {
+      "linear_well/a": {
+        "strict_saved": 8622,
+        "strict_lost": 0,
+        "coarse_saved": 8453,
+        "coarse_lost": 0
+      },
+      "linear_well/b": {
+        "strict_saved": 8804,
+        "strict_lost": 0,
+        "coarse_saved": 8619,
+        "coarse_lost": 0
+      },
+      "quadratic_well/a": {
+        "strict_saved": 0,
+        "strict_lost": 3790,
+        "coarse_saved": 0,
+        "coarse_lost": 2956
+      },
+      "quadratic_well/b": {
+        "strict_saved": 0,
+        "strict_lost": 3863,
+        "coarse_saved": 0,
+        "coarse_lost": 2983
+      },
+      "ripple_decoy/a": {
+        "strict_saved": 359,
+        "strict_lost": 484,
+        "coarse_saved": 341,
+        "coarse_lost": 779
+      },
+      "ripple_decoy/b": {
+        "strict_saved": 337,
+        "strict_lost": 461,
+        "coarse_saved": 349,
+        "coarse_lost": 738
+      }
+    },
+    "0.5": {
+      "linear_well/a": {
+        "strict_saved": 8622,
+        "strict_lost": 0,
+        "coarse_saved": 8453,
+        "coarse_lost": 0
+      },
+      "linear_well/b": {
+        "strict_saved": 8804,
+        "strict_lost": 0,
+        "coarse_saved": 8619,
+        "coarse_lost": 0
+      },
+      "quadratic_well/a": {
+        "strict_saved": 0,
+        "strict_lost": 3790,
+        "coarse_saved": 0,
+        "coarse_lost": 2956
+      },
+      "quadratic_well/b": {
+        "strict_saved": 0,
+        "strict_lost": 3863,
+        "coarse_saved": 0,
+        "coarse_lost": 2983
+      },
+      "ripple_decoy/a": {
+        "strict_saved": 359,
+        "strict_lost": 484,
+        "coarse_saved": 341,
+        "coarse_lost": 779
+      },
+      "ripple_decoy/b": {
+        "strict_saved": 337,
+        "strict_lost": 461,
+        "coarse_saved": 349,
+        "coarse_lost": 738
+      }
+    },
+    "1.0": {
+      "linear_well/a": {
+        "strict_saved": 8622,
+        "strict_lost": 0,
+        "coarse_saved": 8453,
+        "coarse_lost": 0
+      },
+      "linear_well/b": {
+        "strict_saved": 8804,
+        "strict_lost": 0,
+        "coarse_saved": 8619,
+        "coarse_lost": 0
+      },
+      "quadratic_well/a": {
+        "strict_saved": 0,
+        "strict_lost": 3790,
+        "coarse_saved": 0,
+        "coarse_lost": 2956
+      },
+      "quadratic_well/b": {
+        "strict_saved": 0,
+        "strict_lost": 3863,
+        "coarse_saved": 0,
+        "coarse_lost": 2983
+      },
+      "ripple_decoy/a": {
+        "strict_saved": 359,
+        "strict_lost": 484,
+        "coarse_saved": 341,
+        "coarse_lost": 779
+      },
+      "ripple_decoy/b": {
+        "strict_saved": 337,
+        "strict_lost": 461,
+        "coarse_saved": 349,
+        "coarse_lost": 738
+      }
+    },
+    "2.0": {
+      "linear_well/a": {
+        "strict_saved": 3521,
+        "strict_lost": 0,
+        "coarse_saved": 3430,
+        "coarse_lost": 0
+      },
+      "linear_well/b": {
+        "strict_saved": 3569,
+        "strict_lost": 0,
+        "coarse_saved": 3485,
+        "coarse_lost": 0
+      },
+      "quadratic_well/a": {
+        "strict_saved": 0,
+        "strict_lost": 749,
+        "coarse_saved": 0,
+        "coarse_lost": 95
+      },
+      "quadratic_well/b": {
+        "strict_saved": 0,
+        "strict_lost": 746,
+        "coarse_saved": 0,
+        "coarse_lost": 108
+      },
+      "ripple_decoy/a": {
+        "strict_saved": 207,
+        "strict_lost": 274,
+        "coarse_saved": 199,
+        "coarse_lost": 335
+      },
+      "ripple_decoy/b": {
+        "strict_saved": 190,
+        "strict_lost": 275,
+        "coarse_saved": 207,
+        "coarse_lost": 309
+      }
+    },
+    "4.0": {
+      "linear_well/a": {
+        "strict_saved": 3521,
+        "strict_lost": 0,
+        "coarse_saved": 3430,
+        "coarse_lost": 0
+      },
+      "linear_well/b": {
+        "strict_saved": 3569,
+        "strict_lost": 0,
+        "coarse_saved": 3485,
+        "coarse_lost": 0
+      },
+      "quadratic_well/a": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "quadratic_well/b": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "ripple_decoy/a": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "ripple_decoy/b": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      }
+    },
+    "8.0": {
+      "linear_well/a": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "linear_well/b": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "quadratic_well/a": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "quadratic_well/b": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "ripple_decoy/a": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "ripple_decoy/b": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      }
+    },
+    "16.0": {
+      "linear_well/a": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "linear_well/b": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "quadratic_well/a": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "quadratic_well/b": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "ripple_decoy/a": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      },
+      "ripple_decoy/b": {
+        "strict_saved": 0,
+        "strict_lost": 0,
+        "coarse_saved": 0,
+        "coarse_lost": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,1533 @@
+{
+  "panel": "confirm-a",
+  "seed": 202612051201,
+  "centers": 20971520,
+  "cases": 125829120,
+  "groups": {
+    "linear_well": {
+      "cases": 41943040,
+      "bilateral_protected": 13401,
+      "plateau_protected": 6857,
+      "coarse": {
+        "hits": {
+          "native": 30366076,
+          "v": 30484426,
+          "curvature": 30475551,
+          "veto": 30447071,
+          "bilateral": 30457813,
+          "plateau": 30464504
+        },
+        "new_vs_bilateral": {
+          "saved": 6691,
+          "lost": 0,
+          "net": 6691,
+          "sum_squared_center_differences": 6691,
+          "nonzero_centers": 6691,
+          "gain": 0.00015952587127685547,
+          "ci99": [
+            0.00015450321558322638,
+            0.00016454852697048457
+          ]
+        },
+        "new_vs_curvature": {
+          "saved": 0,
+          "lost": 11047,
+          "net": -11047,
+          "sum_squared_center_differences": 11047,
+          "nonzero_centers": 11047,
+          "gain": -0.0002633810043334961,
+          "ci99": [
+            -0.00026983405310205844,
+            -0.00025692795556493377
+          ]
+        },
+        "bilateral_vs_veto": {
+          "saved": 10742,
+          "lost": 0,
+          "net": 10742,
+          "sum_squared_center_differences": 10742,
+          "nonzero_centers": 10742,
+          "gain": 0.00025610923767089845,
+          "ci99": [
+            0.0002497458482146222,
+            0.0002624726271271747
+          ]
+        },
+        "prior_veto_vs_curvature": {
+          "saved": 0,
+          "lost": 28480,
+          "net": -28480,
+          "sum_squared_center_differences": 28480,
+          "nonzero_centers": 28480,
+          "gain": -0.00067901611328125,
+          "ci99": [
+            -0.0006893730681657566,
+            -0.0006686591583967434
+          ]
+        },
+        "remaining_before": 17738,
+        "additional_recovered": 6691,
+        "still_missed": 11047,
+        "additional_recovery_fraction": 0.37721276355846206,
+        "original_veto_losses": 28480,
+        "previous_bilateral_rescues": 10742,
+        "previous_rescues_kept": 10742,
+        "cumulative_recovered": 17433,
+        "cumulative_fraction": 0.6121137640449438,
+        "original_veto_wins": 0,
+        "original_veto_wins_kept": 0,
+        "veto_wins_given_back": 0,
+        "residual95_margin": {
+          "net": -1016010,
+          "sum_squared_center_differences": 99866450,
+          "nonzero_centers": 17738,
+          "gain": -0.0002422356605529785,
+          "ci99": [
+            -0.0002483713014865631,
+            -0.00023610001961939394
+          ]
+        }
+      },
+      "strict": {
+        "hits": {
+          "native": 30062027,
+          "v": 30483930,
+          "curvature": 30474178,
+          "veto": 30442800,
+          "bilateral": 30456067,
+          "plateau": 30462903
+        },
+        "new_vs_bilateral": {
+          "saved": 6836,
+          "lost": 0,
+          "net": 6836,
+          "sum_squared_center_differences": 6836,
+          "nonzero_centers": 6836,
+          "gain": 0.00016298294067382813,
+          "ci99": [
+            0.00015790617149422271,
+            0.00016805970985343355
+          ]
+        },
+        "new_vs_curvature": {
+          "saved": 0,
+          "lost": 11275,
+          "net": -11275,
+          "sum_squared_center_differences": 11275,
+          "nonzero_centers": 11275,
+          "gain": -0.0002688169479370117,
+          "ci99": [
+            -0.00027533621366596924,
+            -0.0002622976822080542
+          ]
+        },
+        "bilateral_vs_veto": {
+          "saved": 13267,
+          "lost": 0,
+          "net": 13267,
+          "sum_squared_center_differences": 13267,
+          "nonzero_centers": 13267,
+          "gain": 0.000316309928894043,
+          "ci99": [
+            0.00030923851699839796,
+            0.000323381340789688
+          ]
+        },
+        "prior_veto_vs_curvature": {
+          "saved": 0,
+          "lost": 31378,
+          "net": -31378,
+          "sum_squared_center_differences": 31378,
+          "nonzero_centers": 31378,
+          "gain": -0.0007481098175048829,
+          "ci99": [
+            -0.0007589801961343192,
+            -0.0007372394388754465
+          ]
+        },
+        "remaining_before": 18111,
+        "additional_recovered": 6836,
+        "still_missed": 11275,
+        "additional_recovery_fraction": 0.37745016840594114,
+        "original_veto_losses": 31378,
+        "previous_bilateral_rescues": 13267,
+        "previous_rescues_kept": 13267,
+        "cumulative_recovered": 20103,
+        "cumulative_fraction": 0.6406718082733125,
+        "original_veto_wins": 0,
+        "original_veto_wins_kept": 0,
+        "veto_wins_given_back": 0,
+        "residual95_margin": {
+          "net": -1036945,
+          "sum_squared_center_differences": 101927775,
+          "nonzero_centers": 18111,
+          "gain": -0.0002472269535064697,
+          "ci99": [
+            -0.00025342556189290893,
+            -0.00024102834512003052
+          ]
+        }
+      },
+      "widths": {
+        "0.015": {
+          "cases": 20971520,
+          "bilateral_protected": 13401,
+          "plateau_protected": 6857,
+          "coarse": {
+            "hits": {
+              "native": 9394556,
+              "v": 9512906,
+              "curvature": 9504031,
+              "veto": 9475551,
+              "bilateral": 9486293,
+              "plateau": 9492984
+            },
+            "new_vs_bilateral": {
+              "saved": 6691,
+              "lost": 0,
+              "net": 6691,
+              "sum_squared_center_differences": 6691,
+              "nonzero_centers": 6691,
+              "gain": 0.00031905174255371095,
+              "ci99": [
+                0.00030900643116645276,
+                0.00032909705394096913
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 0,
+              "lost": 11047,
+              "net": -11047,
+              "sum_squared_center_differences": 11047,
+              "nonzero_centers": 11047,
+              "gain": -0.0005267620086669922,
+              "ci99": [
+                -0.0005396681062041169,
+                -0.0005138559111298675
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 10742,
+              "lost": 0,
+              "net": 10742,
+              "sum_squared_center_differences": 10742,
+              "nonzero_centers": 10742,
+              "gain": 0.0005122184753417969,
+              "ci99": [
+                0.0004994916964292444,
+                0.0005249452542543494
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 0,
+              "lost": 28480,
+              "net": -28480,
+              "sum_squared_center_differences": 28480,
+              "nonzero_centers": 28480,
+              "gain": -0.0013580322265625,
+              "ci99": [
+                -0.0013787461363315133,
+                -0.0013373183167934867
+              ]
+            },
+            "remaining_before": 17738,
+            "additional_recovered": 6691,
+            "still_missed": 11047,
+            "additional_recovery_fraction": 0.37721276355846206,
+            "original_veto_losses": 28480,
+            "previous_bilateral_rescues": 10742,
+            "previous_rescues_kept": 10742,
+            "cumulative_recovered": 17433,
+            "cumulative_fraction": 0.6121137640449438,
+            "original_veto_wins": 0,
+            "original_veto_wins_kept": 0,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": -1016010,
+              "sum_squared_center_differences": 99866450,
+              "nonzero_centers": 17738,
+              "gain": -0.000484471321105957,
+              "ci99": [
+                -0.0004967426029731262,
+                -0.0004722000392387879
+              ]
+            }
+          },
+          "strict": {
+            "hits": {
+              "native": 9090507,
+              "v": 9512410,
+              "curvature": 9502658,
+              "veto": 9471280,
+              "bilateral": 9484547,
+              "plateau": 9491383
+            },
+            "new_vs_bilateral": {
+              "saved": 6836,
+              "lost": 0,
+              "net": 6836,
+              "sum_squared_center_differences": 6836,
+              "nonzero_centers": 6836,
+              "gain": 0.00032596588134765626,
+              "ci99": [
+                0.00031581234298844543,
+                0.0003361194197068671
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 0,
+              "lost": 11275,
+              "net": -11275,
+              "sum_squared_center_differences": 11275,
+              "nonzero_centers": 11275,
+              "gain": -0.0005376338958740234,
+              "ci99": [
+                -0.0005506724273319385,
+                -0.0005245953644161084
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 13267,
+              "lost": 0,
+              "net": 13267,
+              "sum_squared_center_differences": 13267,
+              "nonzero_centers": 13267,
+              "gain": 0.000632619857788086,
+              "ci99": [
+                0.0006184770339967959,
+                0.000646762681579376
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 0,
+              "lost": 31378,
+              "net": -31378,
+              "sum_squared_center_differences": 31378,
+              "nonzero_centers": 31378,
+              "gain": -0.0014962196350097657,
+              "ci99": [
+                -0.0015179603922686384,
+                -0.001474478877750893
+              ]
+            },
+            "remaining_before": 18111,
+            "additional_recovered": 6836,
+            "still_missed": 11275,
+            "additional_recovery_fraction": 0.37745016840594114,
+            "original_veto_losses": 31378,
+            "previous_bilateral_rescues": 13267,
+            "previous_rescues_kept": 13267,
+            "cumulative_recovered": 20103,
+            "cumulative_fraction": 0.6406718082733125,
+            "original_veto_wins": 0,
+            "original_veto_wins_kept": 0,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": -1036945,
+              "sum_squared_center_differences": 101927775,
+              "nonzero_centers": 18111,
+              "gain": -0.0004944539070129394,
+              "ci99": [
+                -0.0005068511237858179,
+                -0.00048205669024006104
+              ]
+            }
+          }
+        },
+        "0.06": {
+          "cases": 20971520,
+          "bilateral_protected": 0,
+          "plateau_protected": 0,
+          "coarse": {
+            "hits": {
+              "native": 20971520,
+              "v": 20971520,
+              "curvature": 20971520,
+              "veto": 20971520,
+              "bilateral": 20971520,
+              "plateau": 20971520
+            },
+            "new_vs_bilateral": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "remaining_before": 0,
+            "additional_recovered": 0,
+            "still_missed": 0,
+            "additional_recovery_fraction": null,
+            "original_veto_losses": 0,
+            "previous_bilateral_rescues": 0,
+            "previous_rescues_kept": 0,
+            "cumulative_recovered": 0,
+            "cumulative_fraction": null,
+            "original_veto_wins": 0,
+            "original_veto_wins_kept": 0,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "strict": {
+            "hits": {
+              "native": 20971520,
+              "v": 20971520,
+              "curvature": 20971520,
+              "veto": 20971520,
+              "bilateral": 20971520,
+              "plateau": 20971520
+            },
+            "new_vs_bilateral": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "remaining_before": 0,
+            "additional_recovered": 0,
+            "still_missed": 0,
+            "additional_recovery_fraction": null,
+            "original_veto_losses": 0,
+            "previous_bilateral_rescues": 0,
+            "previous_rescues_kept": 0,
+            "cumulative_recovered": 0,
+            "cumulative_fraction": null,
+            "original_veto_wins": 0,
+            "original_veto_wins_kept": 0,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "quadratic_well": {
+      "cases": 41943040,
+      "bilateral_protected": 0,
+      "plateau_protected": 2904,
+      "coarse": {
+        "hits": {
+          "native": 27807920,
+          "v": 27797900,
+          "curvature": 27799048,
+          "veto": 27805568,
+          "bilateral": 27805568,
+          "plateau": 27805568
+        },
+        "new_vs_bilateral": {
+          "saved": 0,
+          "lost": 0,
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "new_vs_curvature": {
+          "saved": 6520,
+          "lost": 0,
+          "net": 6520,
+          "sum_squared_center_differences": 6520,
+          "nonzero_centers": 6520,
+          "gain": 0.00015544891357421875,
+          "ci99": [
+            0.00015049083434894045,
+            0.00016040699279949705
+          ]
+        },
+        "bilateral_vs_veto": {
+          "saved": 0,
+          "lost": 0,
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "prior_veto_vs_curvature": {
+          "saved": 6520,
+          "lost": 0,
+          "net": 6520,
+          "sum_squared_center_differences": 6520,
+          "nonzero_centers": 6520,
+          "gain": 0.00015544891357421875,
+          "ci99": [
+            0.00015049083434894045,
+            0.00016040699279949705
+          ]
+        },
+        "remaining_before": 0,
+        "additional_recovered": 0,
+        "still_missed": 0,
+        "additional_recovery_fraction": null,
+        "original_veto_losses": 0,
+        "previous_bilateral_rescues": 0,
+        "previous_rescues_kept": 0,
+        "cumulative_recovered": 0,
+        "cumulative_fraction": null,
+        "original_veto_wins": 6520,
+        "original_veto_wins_kept": 6520,
+        "veto_wins_given_back": 0,
+        "residual95_margin": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "strict": {
+        "hits": {
+          "native": 27799725,
+          "v": 27785039,
+          "curvature": 27787289,
+          "veto": 27795668,
+          "bilateral": 27795668,
+          "plateau": 27795668
+        },
+        "new_vs_bilateral": {
+          "saved": 0,
+          "lost": 0,
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "new_vs_curvature": {
+          "saved": 8379,
+          "lost": 0,
+          "net": 8379,
+          "sum_squared_center_differences": 8379,
+          "nonzero_centers": 8379,
+          "gain": 0.0001997709274291992,
+          "ci99": [
+            0.0001941505367641157,
+            0.00020539131809428274
+          ]
+        },
+        "bilateral_vs_veto": {
+          "saved": 0,
+          "lost": 0,
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "prior_veto_vs_curvature": {
+          "saved": 8379,
+          "lost": 0,
+          "net": 8379,
+          "sum_squared_center_differences": 8379,
+          "nonzero_centers": 8379,
+          "gain": 0.0001997709274291992,
+          "ci99": [
+            0.0001941505367641157,
+            0.00020539131809428274
+          ]
+        },
+        "remaining_before": 0,
+        "additional_recovered": 0,
+        "still_missed": 0,
+        "additional_recovery_fraction": null,
+        "original_veto_losses": 0,
+        "previous_bilateral_rescues": 0,
+        "previous_rescues_kept": 0,
+        "cumulative_recovered": 0,
+        "cumulative_fraction": null,
+        "original_veto_wins": 8379,
+        "original_veto_wins_kept": 8379,
+        "veto_wins_given_back": 0,
+        "residual95_margin": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "widths": {
+        "0.015": {
+          "cases": 20971520,
+          "bilateral_protected": 0,
+          "plateau_protected": 2904,
+          "coarse": {
+            "hits": {
+              "native": 6843484,
+              "v": 6833464,
+              "curvature": 6834612,
+              "veto": 6841132,
+              "bilateral": 6841132,
+              "plateau": 6841132
+            },
+            "new_vs_bilateral": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 6520,
+              "lost": 0,
+              "net": 6520,
+              "sum_squared_center_differences": 6520,
+              "nonzero_centers": 6520,
+              "gain": 0.0003108978271484375,
+              "ci99": [
+                0.0003009816686978809,
+                0.0003208139855989941
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 6520,
+              "lost": 0,
+              "net": 6520,
+              "sum_squared_center_differences": 6520,
+              "nonzero_centers": 6520,
+              "gain": 0.0003108978271484375,
+              "ci99": [
+                0.0003009816686978809,
+                0.0003208139855989941
+              ]
+            },
+            "remaining_before": 0,
+            "additional_recovered": 0,
+            "still_missed": 0,
+            "additional_recovery_fraction": null,
+            "original_veto_losses": 0,
+            "previous_bilateral_rescues": 0,
+            "previous_rescues_kept": 0,
+            "cumulative_recovered": 0,
+            "cumulative_fraction": null,
+            "original_veto_wins": 6520,
+            "original_veto_wins_kept": 6520,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "strict": {
+            "hits": {
+              "native": 6835289,
+              "v": 6820603,
+              "curvature": 6822853,
+              "veto": 6831232,
+              "bilateral": 6831232,
+              "plateau": 6831232
+            },
+            "new_vs_bilateral": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 8379,
+              "lost": 0,
+              "net": 8379,
+              "sum_squared_center_differences": 8379,
+              "nonzero_centers": 8379,
+              "gain": 0.0003995418548583984,
+              "ci99": [
+                0.0003883010735282314,
+                0.0004107826361885655
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 8379,
+              "lost": 0,
+              "net": 8379,
+              "sum_squared_center_differences": 8379,
+              "nonzero_centers": 8379,
+              "gain": 0.0003995418548583984,
+              "ci99": [
+                0.0003883010735282314,
+                0.0004107826361885655
+              ]
+            },
+            "remaining_before": 0,
+            "additional_recovered": 0,
+            "still_missed": 0,
+            "additional_recovery_fraction": null,
+            "original_veto_losses": 0,
+            "previous_bilateral_rescues": 0,
+            "previous_rescues_kept": 0,
+            "cumulative_recovered": 0,
+            "cumulative_fraction": null,
+            "original_veto_wins": 8379,
+            "original_veto_wins_kept": 8379,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "0.06": {
+          "cases": 20971520,
+          "bilateral_protected": 0,
+          "plateau_protected": 0,
+          "coarse": {
+            "hits": {
+              "native": 20964436,
+              "v": 20964436,
+              "curvature": 20964436,
+              "veto": 20964436,
+              "bilateral": 20964436,
+              "plateau": 20964436
+            },
+            "new_vs_bilateral": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "remaining_before": 0,
+            "additional_recovered": 0,
+            "still_missed": 0,
+            "additional_recovery_fraction": null,
+            "original_veto_losses": 0,
+            "previous_bilateral_rescues": 0,
+            "previous_rescues_kept": 0,
+            "cumulative_recovered": 0,
+            "cumulative_fraction": null,
+            "original_veto_wins": 0,
+            "original_veto_wins_kept": 0,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "strict": {
+            "hits": {
+              "native": 20964436,
+              "v": 20964436,
+              "curvature": 20964436,
+              "veto": 20964436,
+              "bilateral": 20964436,
+              "plateau": 20964436
+            },
+            "new_vs_bilateral": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "remaining_before": 0,
+            "additional_recovered": 0,
+            "still_missed": 0,
+            "additional_recovery_fraction": null,
+            "original_veto_losses": 0,
+            "previous_bilateral_rescues": 0,
+            "previous_rescues_kept": 0,
+            "cumulative_recovered": 0,
+            "cumulative_fraction": null,
+            "original_veto_wins": 0,
+            "original_veto_wins_kept": 0,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "ripple_decoy": {
+      "cases": 41943040,
+      "bilateral_protected": 0,
+      "plateau_protected": 2330,
+      "coarse": {
+        "hits": {
+          "native": 26647452,
+          "v": 26649707,
+          "curvature": 26649838,
+          "veto": 26650445,
+          "bilateral": 26650445,
+          "plateau": 26650445
+        },
+        "new_vs_bilateral": {
+          "saved": 0,
+          "lost": 0,
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "new_vs_curvature": {
+          "saved": 2030,
+          "lost": 1423,
+          "net": 607,
+          "sum_squared_center_differences": 3453,
+          "nonzero_centers": 3453,
+          "gain": 1.4472007751464844e-05,
+          "ci99": [
+            1.0863277920492596e-05,
+            1.8080737582437092e-05
+          ]
+        },
+        "bilateral_vs_veto": {
+          "saved": 0,
+          "lost": 0,
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "prior_veto_vs_curvature": {
+          "saved": 2030,
+          "lost": 1423,
+          "net": 607,
+          "sum_squared_center_differences": 3453,
+          "nonzero_centers": 3453,
+          "gain": 1.4472007751464844e-05,
+          "ci99": [
+            1.0863277920492596e-05,
+            1.8080737582437092e-05
+          ]
+        },
+        "remaining_before": 1423,
+        "additional_recovered": 0,
+        "still_missed": 1423,
+        "additional_recovery_fraction": 0.0,
+        "original_veto_losses": 1423,
+        "previous_bilateral_rescues": 0,
+        "previous_rescues_kept": 0,
+        "cumulative_recovered": 0,
+        "cumulative_fraction": 0.0,
+        "original_veto_wins": 2030,
+        "original_veto_wins_kept": 2030,
+        "veto_wins_given_back": 0,
+        "residual95_margin": {
+          "net": -135185,
+          "sum_squared_center_differences": 12842575,
+          "nonzero_centers": 1423,
+          "gain": -3.223061561584473e-05,
+          "ci99": [
+            -3.443135444392671e-05,
+            -3.0029876787762738e-05
+          ]
+        }
+      },
+      "strict": {
+        "hits": {
+          "native": 26617956,
+          "v": 26623743,
+          "curvature": 26623802,
+          "veto": 26624748,
+          "bilateral": 26624748,
+          "plateau": 26624748
+        },
+        "new_vs_bilateral": {
+          "saved": 0,
+          "lost": 0,
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "new_vs_curvature": {
+          "saved": 2969,
+          "lost": 2023,
+          "net": 946,
+          "sum_squared_center_differences": 4992,
+          "nonzero_centers": 4992,
+          "gain": 2.255439758300781e-05,
+          "ci99": [
+            1.8215367936909985e-05,
+            2.6893427229105637e-05
+          ]
+        },
+        "bilateral_vs_veto": {
+          "saved": 0,
+          "lost": 0,
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "prior_veto_vs_curvature": {
+          "saved": 2969,
+          "lost": 2023,
+          "net": 946,
+          "sum_squared_center_differences": 4992,
+          "nonzero_centers": 4992,
+          "gain": 2.255439758300781e-05,
+          "ci99": [
+            1.8215367936909985e-05,
+            2.6893427229105637e-05
+          ]
+        },
+        "remaining_before": 2023,
+        "additional_recovered": 0,
+        "still_missed": 2023,
+        "additional_recovery_fraction": 0.0,
+        "original_veto_losses": 2023,
+        "previous_bilateral_rescues": 0,
+        "previous_rescues_kept": 0,
+        "cumulative_recovered": 0,
+        "cumulative_fraction": 0.0,
+        "original_veto_wins": 2969,
+        "original_veto_wins_kept": 2969,
+        "veto_wins_given_back": 0,
+        "residual95_margin": {
+          "net": -192185,
+          "sum_squared_center_differences": 18257575,
+          "nonzero_centers": 2023,
+          "gain": -4.582047462463379e-05,
+          "ci99": [
+            -4.84444380911959e-05,
+            -4.319651115807168e-05
+          ]
+        }
+      },
+      "widths": {
+        "0.015": {
+          "cases": 20971520,
+          "bilateral_protected": 0,
+          "plateau_protected": 2330,
+          "coarse": {
+            "hits": {
+              "native": 6573657,
+              "v": 6575912,
+              "curvature": 6576043,
+              "veto": 6576650,
+              "bilateral": 6576650,
+              "plateau": 6576650
+            },
+            "new_vs_bilateral": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 2030,
+              "lost": 1423,
+              "net": 607,
+              "sum_squared_center_differences": 3453,
+              "nonzero_centers": 3453,
+              "gain": 2.894401550292969e-05,
+              "ci99": [
+                2.1726555840985193e-05,
+                3.6161475164874185e-05
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 2030,
+              "lost": 1423,
+              "net": 607,
+              "sum_squared_center_differences": 3453,
+              "nonzero_centers": 3453,
+              "gain": 2.894401550292969e-05,
+              "ci99": [
+                2.1726555840985193e-05,
+                3.6161475164874185e-05
+              ]
+            },
+            "remaining_before": 1423,
+            "additional_recovered": 0,
+            "still_missed": 1423,
+            "additional_recovery_fraction": 0.0,
+            "original_veto_losses": 1423,
+            "previous_bilateral_rescues": 0,
+            "previous_rescues_kept": 0,
+            "cumulative_recovered": 0,
+            "cumulative_fraction": 0.0,
+            "original_veto_wins": 2030,
+            "original_veto_wins_kept": 2030,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": -135185,
+              "sum_squared_center_differences": 12842575,
+              "nonzero_centers": 1423,
+              "gain": -6.446123123168945e-05,
+              "ci99": [
+                -6.886270888785343e-05,
+                -6.0059753575525476e-05
+              ]
+            }
+          },
+          "strict": {
+            "hits": {
+              "native": 6544161,
+              "v": 6549948,
+              "curvature": 6550007,
+              "veto": 6550953,
+              "bilateral": 6550953,
+              "plateau": 6550953
+            },
+            "new_vs_bilateral": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 2969,
+              "lost": 2023,
+              "net": 946,
+              "sum_squared_center_differences": 4992,
+              "nonzero_centers": 4992,
+              "gain": 4.510879516601562e-05,
+              "ci99": [
+                3.643073587381997e-05,
+                5.3786854458211274e-05
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 2969,
+              "lost": 2023,
+              "net": 946,
+              "sum_squared_center_differences": 4992,
+              "nonzero_centers": 4992,
+              "gain": 4.510879516601562e-05,
+              "ci99": [
+                3.643073587381997e-05,
+                5.3786854458211274e-05
+              ]
+            },
+            "remaining_before": 2023,
+            "additional_recovered": 0,
+            "still_missed": 2023,
+            "additional_recovery_fraction": 0.0,
+            "original_veto_losses": 2023,
+            "previous_bilateral_rescues": 0,
+            "previous_rescues_kept": 0,
+            "cumulative_recovered": 0,
+            "cumulative_fraction": 0.0,
+            "original_veto_wins": 2969,
+            "original_veto_wins_kept": 2969,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": -192185,
+              "sum_squared_center_differences": 18257575,
+              "nonzero_centers": 2023,
+              "gain": -9.164094924926758e-05,
+              "ci99": [
+                -9.68888761823918e-05,
+                -8.639302231614336e-05
+              ]
+            }
+          }
+        },
+        "0.06": {
+          "cases": 20971520,
+          "bilateral_protected": 0,
+          "plateau_protected": 0,
+          "coarse": {
+            "hits": {
+              "native": 20073795,
+              "v": 20073795,
+              "curvature": 20073795,
+              "veto": 20073795,
+              "bilateral": 20073795,
+              "plateau": 20073795
+            },
+            "new_vs_bilateral": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "remaining_before": 0,
+            "additional_recovered": 0,
+            "still_missed": 0,
+            "additional_recovery_fraction": null,
+            "original_veto_losses": 0,
+            "previous_bilateral_rescues": 0,
+            "previous_rescues_kept": 0,
+            "cumulative_recovered": 0,
+            "cumulative_fraction": null,
+            "original_veto_wins": 0,
+            "original_veto_wins_kept": 0,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "strict": {
+            "hits": {
+              "native": 20073795,
+              "v": 20073795,
+              "curvature": 20073795,
+              "veto": 20073795,
+              "bilateral": 20073795,
+              "plateau": 20073795
+            },
+            "new_vs_bilateral": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "new_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "bilateral_vs_veto": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "prior_veto_vs_curvature": {
+              "saved": 0,
+              "lost": 0,
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            },
+            "remaining_before": 0,
+            "additional_recovered": 0,
+            "still_missed": 0,
+            "additional_recovery_fraction": null,
+            "original_veto_losses": 0,
+            "previous_bilateral_rescues": 0,
+            "previous_rescues_kept": 0,
+            "cumulative_recovered": 0,
+            "cumulative_fraction": null,
+            "original_veto_wins": 0,
+            "original_veto_wins_kept": 0,
+            "veto_wins_given_back": 0,
+            "residual95_margin": {
+              "net": 0,
+              "sum_squared_center_differences": 0,
+              "nonzero_centers": 0,
+              "gain": 0.0,
+              "ci99": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "criteria": {
+    "linear_well": {
+      "all_incumbent_strict": true,
+      "all_incumbent_coarse": true,
+      "positive_residual": true,
+      "strict_gain": true,
+      "coarse_net": true,
+      "prior_bilateral_rescues": true
+    },
+    "quadratic_well": {
+      "all_incumbent_strict": true,
+      "all_incumbent_coarse": true,
+      "strict_over_curvature": true,
+      "veto_wins": true
+    },
+    "ripple_decoy": {
+      "all_incumbent_strict": true,
+      "all_incumbent_coarse": true,
+      "strict_over_curvature": true,
+      "veto_wins": true
+    }
+  },
+  "stretch": {
+    "residual95": false,
+    "complete_residual": false
+  },
+  "passed": true,
+  "paid_per_solver": 32212254720,
+  "six_logical_calls": 193273528320,
+  "distinct_final_offers": 125773955,
+  "physical_fork_calls": 32338028675,
+  "raw_sha256": "f94656ffe6d0b78c83b4b602abb07600b8c134d94bbc6049f51896e34cc89709",
+  "parameter_sha256": "2601da20e703a98b6de3b3eeeaf9187c1bd5e5a577e02ee2ccd14f41fb64b8a3",
+  "selection_sha256": "5ee3fa1e71e92482525d02da4a68da1af43275e3f8699d985d45f35a7bf0a771"
+}

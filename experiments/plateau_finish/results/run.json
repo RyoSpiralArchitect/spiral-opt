@@ -1,0 +1,168 @@
+{
+  "base_commit": "0758b63e9f40bf0f08acb77da47e2181065efc8d",
+  "preregistered_commit": "8b51bd23d646ed7a57a570e1b41a1c9b81b03142",
+  "historical_scoring_commit": "579e6b45a9562da0a6a77391ccac913235864e9d",
+  "selection_commit": "687e0236729152e6c9fb14237106061373c19191",
+  "selection_sha256": "5ee3fa1e71e92482525d02da4a68da1af43275e3f8699d985d45f35a7bf0a771",
+  "rule": "s2-n1-t0-x4-both-flat",
+  "platform": {
+    "architecture": "x86_64",
+    "libc": "glibc 2.43",
+    "python": "3.13.5",
+    "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+    "stats_versions": {
+      "python": "3.14.4",
+      "numpy": "2.5.2",
+      "scipy": "1.18.0",
+      "matplotlib": "3.11.1"
+    },
+    "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***",
+    "kernel_sha256": "938197df71832fabea645d70e1dcc236b2f5eb40ae14b9fadd02b118511242a1"
+  },
+  "historical_screen": {
+    "cases": 125829120,
+    "rules": 40321,
+    "qualified": 10175,
+    "replayed_disagreements": 35029,
+    "previous_rescues": [
+      6584,
+      6766
+    ],
+    "linear_residual_ids": [
+      9087,
+      9281
+    ],
+    "feature_bytes": 29949795,
+    "feature_sha256": "88f0af35af89eb29a37b1a1ee87bcefeab0f386e9eea07f11f1edaa0eed07af0",
+    "feature_archive_sha256": "3c65513789c88d80d1d45374776371e178132b91c149364bb500a57202cbf523",
+    "all_five_fit_artifacts_repeat_identical": true,
+    "all_candidate_scores_independently_recounted": true
+  },
+  "old_unique_centers": 50399168,
+  "new_unique_centers": 41943040,
+  "unique_centers_including_history": 92342208,
+  "fresh_cases": 251658240,
+  "budget": 256,
+  "roles": [
+    "native",
+    "v",
+    "curvature",
+    "veto",
+    "bilateral",
+    "plateau"
+  ],
+  "each_solver_logical": 64424509440,
+  "six_solver_logical": 386547056640,
+  "shared_physical_calls_per_pass": 64676056882,
+  "distinct_final_offers": 251547442,
+  "workers": [
+    16,
+    13
+  ],
+  "raw_repeated_byte_identical": true,
+  "compressed_assets_roundtrip_verified": true,
+  "panels": {
+    "confirm-a": {
+      "centers": 20971520,
+      "cases": 125829120,
+      "groups": 327680,
+      "raw_bytes": 152043520,
+      "first_sha256": "f94656ffe6d0b78c83b4b602abb07600b8c134d94bbc6049f51896e34cc89709",
+      "repeat_sha256": "f94656ffe6d0b78c83b4b602abb07600b8c134d94bbc6049f51896e34cc89709",
+      "archive_sha256": "7077f1f4e872c6b9d92cfcc886f2c9f0b4397ea04ffd93dbe2c7ffd2c83f31f5",
+      "archive_bytes": 28496151
+    },
+    "confirm-b": {
+      "centers": 20971520,
+      "cases": 125829120,
+      "groups": 327680,
+      "raw_bytes": 152043520,
+      "first_sha256": "77af760c4cb9f2cf1e8f892a00a5ff3532e4afe9e39daef3b79d410330651e66",
+      "repeat_sha256": "77af760c4cb9f2cf1e8f892a00a5ff3532e4afe9e39daef3b79d410330651e66",
+      "archive_sha256": "64f1c6171fa9e6bf1d099904c51fd4afb6c087e6b226207ca2a424eba6d0d356",
+      "archive_bytes": 28497579
+    }
+  },
+  "historical_smoke_groups": {
+    "confirm-a": [
+      0,
+      56,
+      130
+    ],
+    "confirm-b": [
+      0,
+      73,
+      99
+    ]
+  },
+  "public_group_replay": {
+    "groups": 52,
+    "centers": 3328,
+    "cases": 19968,
+    "public_runs": 119808,
+    "physical_calls": 30670848
+  },
+  "all_fresh_linear_residual_replay": {
+    "cases": 36396,
+    "public_evaluations": 9317376
+  },
+  "primary": {
+    "confirm-a": true,
+    "confirm-b": true
+  },
+  "stretch": {
+    "confirm-a": {
+      "residual95": false,
+      "complete_residual": false
+    },
+    "confirm-b": {
+      "residual95": false,
+      "complete_residual": false
+    }
+  },
+  "focused_reference_tests": 19,
+  "macos_suite": {
+    "passed": 728,
+    "subtests": 307
+  },
+  "source_sha256": {
+    "experiments/bilateral_finish/measure.cpp": "f4e95eede24f8dd78345f1074f0539b338e5d78c528b4ff2993b1bdba7ce9d3e",
+    "experiments/bilateral_finish/replay.py": "06e5a6ce591feff36d80317da6b63bd83196709d17b4757110b3fdc144fa2a66",
+    "experiments/local_ripple/measure.cpp": "70788ba3ea58d5e7220045c7feef14b18568b800fc215c4bd9bec9bcb18487ef",
+    "experiments/plateau_finish/PROTOCOL.md": "0500f0b74523c842b7e9428367a6d691f8cae978fa195ceca3ac0eac9913b456",
+    "experiments/plateau_finish/__init__.py": "cc9d89dde7a72881c4b5d3759fc3875326e47ef066f81a77a672f5acf32ebdc4",
+    "experiments/plateau_finish/analysis.py": "ca439bd22542e13538360fc1493cb2ea8801f2e45f4d5e78503e865b1a04af0a",
+    "experiments/plateau_finish/audit.py": "9062c4e445423b4e6965cc42a95758bea0364033467cc92ca1a6c475f8276771",
+    "experiments/plateau_finish/audit_training.py": "e9393c5a409de732d255b3e37cf2e7784d178fee7543770b40e4fe119cab62e4",
+    "experiments/plateau_finish/build.py": "3aab3ca0d9d673d102498bc98339535b43b6e5e101bacbe78574d0dbb81a8d53",
+    "experiments/plateau_finish/design.py": "3e0f0f6b4a9d0d579688f86ef3640f01ffed317993940e21567289f2f7d13217",
+    "experiments/plateau_finish/extract.py": "8884b3091045a6c5334402ccd11f9c6fd0489f9a18d4a4d059f8cad0fa150ee2",
+    "experiments/plateau_finish/geometry.py": "7be29b1e391dcc0d5d85eec20130ae542bb74d188b6fffe9744ff1413188389b",
+    "experiments/plateau_finish/lock.py": "ce587d1524967b5e113965525246c2dd96211d994ff95120045ae3edf41139f7",
+    "experiments/plateau_finish/measure.cpp": "5cf6ef0871828f77fbe5218d2dee53f3e37600e59b887c1844036adf87e48a65",
+    "experiments/plateau_finish/plot.py": "55e9ada87f01dcabf8433e76cc57250e483dcef6d9a0b0e4a0cf46a7881fcd0f",
+    "experiments/plateau_finish/prepare.py": "4a4fce9cc05233f38a9b74057b5bb26f2a2ae5a069a38965f49fd681bd1f7d60",
+    "experiments/plateau_finish/replay.py": "a59a41bea7443e2d7fb0cd1f9bde9d5d826229cb77be6b472b2d4fdaa82c1e20",
+    "experiments/plateau_finish/residuals.py": "8c09a165fe91483ba0f569f62cdbf1539b92bdb9407e1088cf089d67e9f3b741",
+    "experiments/plateau_finish/test_plateau.py": "114f8902051ab33a40602c6a84ad609620ccde72a26a26dc0bd29c76a8311a22",
+    "experiments/plateau_finish/training.py": "6f6f3d8ccb66cc704b2662b4b4cebf5ccf57004e321a563fe180faa15d2ae501",
+    "experiments/three_valleys/cases.hpp": "983164c9854a9ce1e113c57fc5987ac0328904f075ae9af40e230031ec811efb",
+    "experiments/three_valleys/measure.cpp": "c6775cecf7574d4fa4a2d02098fc438ba1f5c9b107260e37200e99f8d99c5ad4",
+    "experiments/three_valleys/solver.hpp": "5562501012862d2875cbc3d6941b4262e34f4673e8909ee58e5f8b852f6aed2c",
+    "experiments/veto_finish/measure.cpp": "081ea6a56d58ba7eee470b09223502f7913eaae27c99bc32edd33e0156cb08f4"
+  },
+  "result_sha256": {
+    "parameters.json": "1b78c25356faba716ee9c7e746f41bd2df72ed89239348e692818740e439447a",
+    "confirm-a.json": "df59222fdac2ff586f56d80877b41f946a78d7fa8044ccbdb12468d300992a7b",
+    "confirm-b.json": "a3874c129e112cfafd9401d2b661485bb2e57361cef70db9c4a8e294a24092b7",
+    "training-audit.json": "d8b30d9dd7c8237739bbe0726af9f55cf616ac1b333296f1298c83e2cb2a0a48",
+    "audit.json": "23cc33046f6cbea3e40057ef04efd0efef57e53d3da32787a01ceb6180243903",
+    "replay.json": "e6ea4263610a519943f1b32ea301a4d7b30f91c6ccf5128d1bd9b8db6e4d2dc4",
+    "examples.json": "41c5f928ebd89ee8afc5423825ea1a47075a88e9042f02d5534d5f8d652fd811",
+    "example-ids.json": "d6d71baa073fca3720f9e1417fc5dc5265d2896257cde1e5d74c962d3d0d3f80",
+    "audit-groups.json": "2faa3883ec9e4eedd090ce76050261b91c38ace2d9a8ed2764a6d810246ecad4",
+    "residuals.json": "546fc1005c22738c04945c60c656088951cb39c2acf39140a8bd8792c8e6a39b",
+    "extent-sweep.png": "86aa53724714d0e0f42b073ddb921260a1dfbdaa24c9fe398d4cc27cf8b2734b",
+    "SHA256SUMS": "62e82d35f633a3a6bc79a40fcc642e3f36a25832ac49913ebaebccd9bac71199"
+  }
+}
