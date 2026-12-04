@@ -1,0 +1,1022 @@
+{
+  "stage": "affine-b",
+  "split": "transfer",
+  "domain": "affine",
+  "blocks": 98304,
+  "seed": 202612050302,
+  "winner": "symmetric-f1-none0-rany",
+  "selection_sha256": "c6185afe545f9a8400d176a5a1ad4bb14acbf6b7d37f56f2063f300994912182",
+  "sources": {
+    "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+    "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+    "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+    "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+    "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+    "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b",
+    "experiments/allocation_sweep/relief.py": "bc33a88a9a863db9b54d2deeeadb25d80bad072935bed1b17d1420cf3ba488ab",
+    "experiments/terminal_sweep/solver.py": "08349b5cd14b67b1834c19ee76fd645f8c0f93c3b61b1be35d88965f332a6cf1",
+    "experiments/terminal_sweep/study.py": "e9f640aab729364c860125143543b2685282cd975d7326ff0f8f7a930c3b4fff",
+    "experiments/gate_sweep/solver.py": "bdad7724d6d68fd54a205ab38b00e19d5c5c17c8a4f2fe8ed7a5f06041b687d3",
+    "experiments/gate_sweep/study.py": "f1e76fc155bd6b1689b63bdeb89dae2a12fa450efc3ac1ba133b51e1a41e8015",
+    "experiments/gate_sweep/followup/policy.py": "3e6b53a4da731590604ebcf434fb183c61eb6d828d0d096db8e7277f38c9e953",
+    "experiments/gate_sweep/followup/fit.py": "ab3b3853e20821f5b732881ba2708bf06f5e3d5b57261ae35f9e0823da29bf7e",
+    "experiments/gate_sweep/followup/study.py": "974e7bc10e1cad51dfbdf4db2d4aae51669ace79f3c241c93db6e6a2184cb005",
+    "experiments/gate_sweep/followup/__init__.py": "b253d17335c6602bf8be67f907e271c681a8c006200ef24ea7116843ce58705a",
+    "experiments/gate_correction/solver.py": "12f77b91ba2b013ef1b07b8a8c606c8929cc7f8cef39611688abd749340bf2c7",
+    "experiments/gate_correction/fit.py": "7ec57a1a15e812a6143f9425a9b6393436ee95d13c95ef89766b4f1aaa908f9c",
+    "experiments/gate_correction/__init__.py": "85be41e224f0a9c298ba6931d19d4561832e2137926a85f8daf2d635919bf1b5",
+    "experiments/gate_correction/study.py": "4e4749a40f1d0aa36b5d5d81bb2c9bdd8193ffc7028685542cb7d11648b29a4f",
+    "experiments/affine_finish/solver.py": "1a5796aaf6e9f86bcbbea0c9ab25534eccd2253d10e73e8b9ad74d96f2c09f1a",
+    "experiments/affine_finish/common.py": "97710372260939c46cba6fe270b38612b0487949bdfc056c43330a403215763d",
+    "experiments/affine_finish/develop.py": "17e5c67e11165809ad6238bf57d2b39b7dfe5cdb406544761fffcdb9af556c3a",
+    "experiments/affine_finish/__init__.py": "14245b27c3220e315790cf3dbdba592b9796f1dc1eeea23d8ecf216a0e8fa8d2",
+    "experiments/affine_finish/study.py": "da961fcd8604bdd82456ff3ee0b3b7b47e30c3f8ca4a308163592693b1de1feb"
+  },
+  "matched_cases": 1572864,
+  "physical_runs": 7864320,
+  "paid_objective_calls": 3019898880,
+  "checks": {
+    "strict_vs_parent": true,
+    "strict_vs_t4": true,
+    "strict_vs_t2": true,
+    "coarse_vs_parent": true,
+    "coarse_vs_t4": true,
+    "coarse_vs_legacy": true
+  },
+  "passed": true,
+  "groups": {
+    "cusp": {
+      "cases": 393216,
+      "replacements": 393216,
+      "coarse": {
+        "hits": {
+          "legacy": 278648,
+          "t2": 293917,
+          "t4": 294144,
+          "parent": 294159,
+          "candidate": 294702,
+          "oracle": 294219
+        },
+        "paired": {
+          "legacy": {
+            "net": 16054,
+            "saved": 17390,
+            "lost": 1336,
+            "gain": 0.040827433268229164,
+            "ci99": [
+              0.03993115339105232,
+              0.04172371314540601
+            ],
+            "nonzero_blocks": 17403
+          },
+          "t2": {
+            "net": 785,
+            "saved": 786,
+            "lost": 1,
+            "gain": 0.0019963582356770835,
+            "ci99": [
+              0.0018133212139714446,
+              0.002179395257382722
+            ],
+            "nonzero_blocks": 787
+          },
+          "t4": {
+            "net": 558,
+            "saved": 558,
+            "lost": 0,
+            "gain": 0.0014190673828125,
+            "ci99": [
+              0.001264766251882358,
+              0.001573368513742642
+            ],
+            "nonzero_blocks": 558
+          },
+          "parent": {
+            "net": 543,
+            "saved": 544,
+            "lost": 1,
+            "gain": 0.00138092041015625,
+            "ci99": [
+              0.0012284140318869706,
+              0.0015334267884255294
+            ],
+            "nonzero_blocks": 545
+          },
+          "oracle": {
+            "net": 483,
+            "saved": 484,
+            "lost": 1,
+            "gain": 0.00122833251953125,
+            "ci99": [
+              0.0010844215654537961,
+              0.0013722434736087039
+            ],
+            "nonzero_blocks": 485
+          }
+        }
+      },
+      "strict": {
+        "hits": {
+          "legacy": 257177,
+          "t2": 292536,
+          "t4": 293279,
+          "parent": 293278,
+          "candidate": 294682,
+          "oracle": 293385
+        },
+        "paired": {
+          "legacy": {
+            "net": 37505,
+            "saved": 38432,
+            "lost": 927,
+            "gain": 0.09538014729817708,
+            "ci99": [
+              0.09416347696181972,
+              0.09659681763453444
+            ],
+            "nonzero_blocks": 34305
+          },
+          "t2": {
+            "net": 2146,
+            "saved": 2146,
+            "lost": 0,
+            "gain": 0.005457560221354167,
+            "ci99": [
+              0.00515120335352183,
+              0.005763917089186504
+            ],
+            "nonzero_blocks": 2102
+          },
+          "t4": {
+            "net": 1403,
+            "saved": 1403,
+            "lost": 0,
+            "gain": 0.0035680135091145835,
+            "ci99": [
+              0.0033203850120820852,
+              0.0038156420061470817
+            ],
+            "nonzero_blocks": 1380
+          },
+          "parent": {
+            "net": 1404,
+            "saved": 1404,
+            "lost": 0,
+            "gain": 0.003570556640625,
+            "ci99": [
+              0.0033228439865732344,
+              0.0038182692946767656
+            ],
+            "nonzero_blocks": 1381
+          },
+          "oracle": {
+            "net": 1297,
+            "saved": 1297,
+            "lost": 0,
+            "gain": 0.0032984415690104165,
+            "ci99": [
+              0.003060452726959177,
+              0.003536430411061656
+            ],
+            "nonzero_blocks": 1277
+          }
+        }
+      }
+    },
+    "double_basin": {
+      "cases": 393216,
+      "replacements": 393216,
+      "coarse": {
+        "hits": {
+          "legacy": 393216,
+          "t2": 392831,
+          "t4": 392829,
+          "parent": 392829,
+          "candidate": 392829,
+          "oracle": 392831
+        },
+        "paired": {
+          "legacy": {
+            "net": -387,
+            "saved": 0,
+            "lost": 387,
+            "gain": -0.00098419189453125,
+            "ci99": [
+              -0.0011128055389628456,
+              -0.0008555782500996544
+            ],
+            "nonzero_blocks": 387
+          },
+          "t2": {
+            "net": -2,
+            "saved": 0,
+            "lost": 2,
+            "gain": -5.086263020833333e-06,
+            "ci99": [
+              -1.4350266029614871e-05,
+              4.177739987948204e-06
+            ],
+            "nonzero_blocks": 2
+          },
+          "t4": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "parent": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "oracle": {
+            "net": -2,
+            "saved": 0,
+            "lost": 2,
+            "gain": -5.086263020833333e-06,
+            "ci99": [
+              -1.4350266029614871e-05,
+              4.177739987948204e-06
+            ],
+            "nonzero_blocks": 2
+          }
+        }
+      },
+      "strict": {
+        "hits": {
+          "legacy": 393216,
+          "t2": 392827,
+          "t4": 392827,
+          "parent": 392827,
+          "candidate": 392828,
+          "oracle": 392828
+        },
+        "paired": {
+          "legacy": {
+            "net": -388,
+            "saved": 0,
+            "lost": 388,
+            "gain": -0.0009867350260416667,
+            "ci99": [
+              -0.0011155140731697127,
+              -0.0008579559789136209
+            ],
+            "nonzero_blocks": 388
+          },
+          "t2": {
+            "net": 1,
+            "saved": 2,
+            "lost": 1,
+            "gain": 2.5431315104166665e-06,
+            "ci99": [
+              -8.803004846268227e-06,
+              1.3889267867101559e-05
+            ],
+            "nonzero_blocks": 3
+          },
+          "t4": {
+            "net": 1,
+            "saved": 1,
+            "lost": 0,
+            "gain": 2.5431315104166665e-06,
+            "ci99": [
+              -4.007541156893159e-06,
+              9.093804177726491e-06
+            ],
+            "nonzero_blocks": 1
+          },
+          "parent": {
+            "net": 1,
+            "saved": 1,
+            "lost": 0,
+            "gain": 2.5431315104166665e-06,
+            "ci99": [
+              -4.007541156893159e-06,
+              9.093804177726491e-06
+            ],
+            "nonzero_blocks": 1
+          },
+          "oracle": {
+            "net": 0,
+            "saved": 1,
+            "lost": 1,
+            "gain": 0.0,
+            "ci99": [
+              -9.264097248531381e-06,
+              9.264097248531381e-06
+            ],
+            "nonzero_blocks": 2
+          }
+        }
+      }
+    },
+    "chirp": {
+      "cases": 393216,
+      "replacements": 393216,
+      "coarse": {
+        "hits": {
+          "legacy": 393216,
+          "t2": 393216,
+          "t4": 393216,
+          "parent": 393216,
+          "candidate": 393216,
+          "oracle": 393216
+        },
+        "paired": {
+          "legacy": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "t2": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "t4": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "parent": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "oracle": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          }
+        }
+      },
+      "strict": {
+        "hits": {
+          "legacy": 393216,
+          "t2": 393216,
+          "t4": 393216,
+          "parent": 393216,
+          "candidate": 393216,
+          "oracle": 393216
+        },
+        "paired": {
+          "legacy": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "t2": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "t4": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "parent": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "oracle": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          }
+        }
+      }
+    },
+    "edge_well": {
+      "cases": 393216,
+      "replacements": 295704,
+      "coarse": {
+        "hits": {
+          "legacy": 393216,
+          "t2": 393216,
+          "t4": 393216,
+          "parent": 393216,
+          "candidate": 393216,
+          "oracle": 393216
+        },
+        "paired": {
+          "legacy": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "t2": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "t4": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "parent": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "oracle": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          }
+        }
+      },
+      "strict": {
+        "hits": {
+          "legacy": 393216,
+          "t2": 393216,
+          "t4": 393216,
+          "parent": 393216,
+          "candidate": 393216,
+          "oracle": 393216
+        },
+        "paired": {
+          "legacy": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "t2": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "t4": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "parent": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          },
+          "oracle": {
+            "net": 0,
+            "saved": 0,
+            "lost": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ],
+            "nonzero_blocks": 0
+          }
+        }
+      }
+    },
+    "256": {
+      "cases": 786432,
+      "replacements": 737676,
+      "coarse": {
+        "hits": {
+          "legacy": 713765,
+          "t2": 720003,
+          "t4": 720154,
+          "parent": 720159,
+          "candidate": 720537,
+          "oracle": 720201
+        },
+        "paired": {
+          "legacy": {
+            "net": 6772,
+            "saved": 8116,
+            "lost": 1344,
+            "gain": 0.008611043294270834,
+            "ci99": [
+              0.008295936494031798,
+              0.00892615009450987
+            ],
+            "nonzero_blocks": 9274
+          },
+          "t2": {
+            "net": 534,
+            "saved": 537,
+            "lost": 3,
+            "gain": 0.00067901611328125,
+            "ci99": [
+              0.0006031084920150704,
+              0.0007549237345474296
+            ],
+            "nonzero_blocks": 540
+          },
+          "t4": {
+            "net": 383,
+            "saved": 383,
+            "lost": 0,
+            "gain": 0.0004870096842447917,
+            "ci99": [
+              0.00042303475356363134,
+              0.000550984614925952
+            ],
+            "nonzero_blocks": 383
+          },
+          "parent": {
+            "net": 378,
+            "saved": 379,
+            "lost": 1,
+            "gain": 0.00048065185546875,
+            "ci99": [
+              0.0004169256976961116,
+              0.0005443780132413883
+            ],
+            "nonzero_blocks": 380
+          },
+          "oracle": {
+            "net": 336,
+            "saved": 339,
+            "lost": 3,
+            "gain": 0.00042724609375,
+            "ci99": [
+              0.0003667759840524654,
+              0.0004877162034475346
+            ],
+            "nonzero_blocks": 342
+          }
+        }
+      },
+      "strict": {
+        "hits": {
+          "legacy": 700932,
+          "t2": 718933,
+          "t4": 719601,
+          "parent": 719601,
+          "candidate": 720523,
+          "oracle": 719658
+        },
+        "paired": {
+          "legacy": {
+            "net": 19591,
+            "saved": 20589,
+            "lost": 998,
+            "gain": 0.024911244710286457,
+            "ci99": [
+              0.0244588579817878,
+              0.025363631438785113
+            ],
+            "nonzero_blocks": 20794
+          },
+          "t2": {
+            "net": 1590,
+            "saved": 1591,
+            "lost": 1,
+            "gain": 0.00202178955078125,
+            "ci99": [
+              0.0018887326806686984,
+              0.0021548464208938018
+            ],
+            "nonzero_blocks": 1550
+          },
+          "t4": {
+            "net": 922,
+            "saved": 922,
+            "lost": 0,
+            "gain": 0.0011723836263020833,
+            "ci99": [
+              0.001070934755520723,
+              0.0012738324970834436
+            ],
+            "nonzero_blocks": 899
+          },
+          "parent": {
+            "net": 922,
+            "saved": 922,
+            "lost": 0,
+            "gain": 0.0011723836263020833,
+            "ci99": [
+              0.001070934755520723,
+              0.0012738324970834436
+            ],
+            "nonzero_blocks": 899
+          },
+          "oracle": {
+            "net": 865,
+            "saved": 866,
+            "lost": 1,
+            "gain": 0.0010999043782552083,
+            "ci99": [
+              0.0010016771666129076,
+              0.001198131589897509
+            ],
+            "nonzero_blocks": 847
+          }
+        }
+      }
+    },
+    "512": {
+      "cases": 786432,
+      "replacements": 737676,
+      "coarse": {
+        "hits": {
+          "legacy": 744531,
+          "t2": 753177,
+          "t4": 753251,
+          "parent": 753261,
+          "candidate": 753426,
+          "oracle": 753281
+        },
+        "paired": {
+          "legacy": {
+            "net": 8895,
+            "saved": 9274,
+            "lost": 379,
+            "gain": 0.011310577392578125,
+            "ci99": [
+              0.011002482791621492,
+              0.011618671993534758
+            ],
+            "nonzero_blocks": 9653
+          },
+          "t2": {
+            "net": 249,
+            "saved": 249,
+            "lost": 0,
+            "gain": 0.000316619873046875,
+            "ci99": [
+              0.00026500117307153123,
+              0.00036823857302221877
+            ],
+            "nonzero_blocks": 249
+          },
+          "t4": {
+            "net": 175,
+            "saved": 175,
+            "lost": 0,
+            "gain": 0.00022252400716145834,
+            "ci99": [
+              0.00017923374379862314,
+              0.00026581427052429357
+            ],
+            "nonzero_blocks": 175
+          },
+          "parent": {
+            "net": 165,
+            "saved": 165,
+            "lost": 0,
+            "gain": 0.000209808349609375,
+            "ci99": [
+              0.00016777100225625748,
+              0.0002518456969624925
+            ],
+            "nonzero_blocks": 165
+          },
+          "oracle": {
+            "net": 145,
+            "saved": 145,
+            "lost": 0,
+            "gain": 0.00018437703450520834,
+            "ci99": [
+              0.0001449656600648237,
+              0.00022378840894559298
+            ],
+            "nonzero_blocks": 145
+          }
+        }
+      },
+      "strict": {
+        "hits": {
+          "legacy": 735893,
+          "t2": 752862,
+          "t4": 752937,
+          "parent": 752936,
+          "candidate": 753419,
+          "oracle": 752987
+        },
+        "paired": {
+          "legacy": {
+            "net": 17526,
+            "saved": 17843,
+            "lost": 317,
+            "gain": 0.02228546142578125,
+            "ci99": [
+              0.021883841172716835,
+              0.022687081678845665
+            ],
+            "nonzero_blocks": 18160
+          },
+          "t2": {
+            "net": 557,
+            "saved": 557,
+            "lost": 0,
+            "gain": 0.0007082621256510416,
+            "ci99": [
+              0.0006311803282242324,
+              0.0007853439230778509
+            ],
+            "nonzero_blocks": 557
+          },
+          "t4": {
+            "net": 482,
+            "saved": 482,
+            "lost": 0,
+            "gain": 0.0006128946940104166,
+            "ci99": [
+              0.000541162468512754,
+              0.0006846269195080793
+            ],
+            "nonzero_blocks": 482
+          },
+          "parent": {
+            "net": 483,
+            "saved": 483,
+            "lost": 0,
+            "gain": 0.000614166259765625,
+            "ci99": [
+              0.0005423600288283784,
+              0.0006859724907028716
+            ],
+            "nonzero_blocks": 483
+          },
+          "oracle": {
+            "net": 432,
+            "saved": 432,
+            "lost": 0,
+            "gain": 0.00054931640625,
+            "ci99": [
+              0.00048138922049568983,
+              0.0006172435920043101
+            ],
+            "nonzero_blocks": 432
+          }
+        }
+      }
+    },
+    "all": {
+      "cases": 1572864,
+      "replacements": 1475352,
+      "coarse": {
+        "hits": {
+          "legacy": 1458296,
+          "t2": 1473180,
+          "t4": 1473405,
+          "parent": 1473420,
+          "candidate": 1473963,
+          "oracle": 1473482
+        },
+        "paired": {
+          "legacy": {
+            "net": 15667,
+            "saved": 17390,
+            "lost": 1723,
+            "gain": 0.009960810343424479,
+            "ci99": [
+              0.009734134950820811,
+              0.010187485736028146
+            ],
+            "nonzero_blocks": 17675
+          },
+          "t2": {
+            "net": 783,
+            "saved": 786,
+            "lost": 3,
+            "gain": 0.0004978179931640625,
+            "ci99": [
+              0.0004519992308075024,
+              0.0005436367555206226
+            ],
+            "nonzero_blocks": 789
+          },
+          "t4": {
+            "net": 558,
+            "saved": 558,
+            "lost": 0,
+            "gain": 0.000354766845703125,
+            "ci99": [
+              0.0003161915629705895,
+              0.0003933421284356605
+            ],
+            "nonzero_blocks": 558
+          },
+          "parent": {
+            "net": 543,
+            "saved": 544,
+            "lost": 1,
+            "gain": 0.0003452301025390625,
+            "ci99": [
+              0.00030710350797174266,
+              0.00038335669710638234
+            ],
+            "nonzero_blocks": 545
+          },
+          "oracle": {
+            "net": 481,
+            "saved": 484,
+            "lost": 3,
+            "gain": 0.0003058115641276042,
+            "ci99": [
+              0.0002697586275156093,
+              0.0003418645007395991
+            ],
+            "nonzero_blocks": 487
+          }
+        }
+      },
+      "strict": {
+        "hits": {
+          "legacy": 1436825,
+          "t2": 1471795,
+          "t4": 1472538,
+          "parent": 1472537,
+          "candidate": 1473942,
+          "oracle": 1472645
+        },
+        "paired": {
+          "legacy": {
+            "net": 37117,
+            "saved": 38432,
+            "lost": 1315,
+            "gain": 0.023598353068033855,
+            "ci99": [
+              0.023291837951877482,
+              0.02390486818419023
+            ],
+            "nonzero_blocks": 34520
+          },
+          "t2": {
+            "net": 2147,
+            "saved": 2148,
+            "lost": 1,
+            "gain": 0.0013650258382161458,
+            "ci99": [
+              0.001288384876693181,
+              0.0014416667997391105
+            ],
+            "nonzero_blocks": 2105
+          },
+          "t4": {
+            "net": 1404,
+            "saved": 1404,
+            "lost": 0,
+            "gain": 0.00089263916015625,
+            "ci99": [
+              0.0008307109966433086,
+              0.0009545673236691914
+            ],
+            "nonzero_blocks": 1381
+          },
+          "parent": {
+            "net": 1405,
+            "saved": 1405,
+            "lost": 0,
+            "gain": 0.0008932749430338541,
+            "ci99": [
+              0.0008313257478518728,
+              0.0009552241382158354
+            ],
+            "nonzero_blocks": 1382
+          },
+          "oracle": {
+            "net": 1297,
+            "saved": 1298,
+            "lost": 1,
+            "gain": 0.0008246103922526041,
+            "ci99": [
+              0.0007650681213232886,
+              0.0008841526631819197
+            ],
+            "nonzero_blocks": 1279
+          }
+        }
+      }
+    }
+  },
+  "workers": 8,
+  "shards": 192,
+  "raw_sha256": "bf0565221eb77c77c06e355e2fed85758581f9085965b6929d67bf6b522fafb3",
+  "blocks_sha256": "c10d502c4c9f0474c7334c343b4aae2917e440e778fa368891d955e5f1fa8f1c",
+  "example_sha256": "5720cb24cc1d61360203379f013d875e55b537e3f0c4befed40656bd104a56f5",
+  "python": "3.13.5",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43"
+}

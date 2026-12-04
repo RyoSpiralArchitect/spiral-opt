@@ -51,3 +51,16 @@ python3 -S -B "$s/verify.py" "$out" --write "$out/verification.json"
 ```
 
 The locked selection SHA-256 is `c6185afe545f9a8400d176a5a1ad4bb14acbf6b7d37f56f2063f300994912182`. The selection includes the calibration summary hash, which records the calibration worker count of 16. Fixed seeds and ordered 512-block shards determine the numerical records. A stage interrupted before completion can resume in the same directory with matching configuration and verified shard checksums. The [protocol](PROTOCOL.md) contains the comparisons and the three fresh sample sizes.
+
+## Recreate the illustration
+
+The illustrated bracket is the first cusp in panel A whose fitted point attains 0.001, whose parent and both fixed finishes miss, and whose original last offer falls inside the displayed interval. The curve between accepted samples is evaluated solely to draw the figure. These drawing calls are outside the scored experiment.
+
+```sh
+s=experiments/affine_finish
+python3 -S -B "$s/plot.py" --extract "$s/results/affine-a/cases.csv.gz" --output /tmp/spiral-opt-affine-example.json
+cmp /tmp/spiral-opt-affine-example.json "$s/results/illustrated-case.json"
+python3 "$s/plot.py" --output /tmp/spiral-opt-affine-finish.png
+```
+
+Only the final plotting command uses Matplotlib.
