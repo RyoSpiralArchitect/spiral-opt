@@ -1,0 +1,5025 @@
+{
+  "panel": "affine-b",
+  "centers": 262144,
+  "seed": 202612050804,
+  "cases": 4194304,
+  "per_arm_calls": 1610612736,
+  "seven_arm_calls_without_sharing": 11274289152,
+  "physical_fork_calls": 1631321016,
+  "raw_sha256": "ad1fa035c4680419e9fb29cf07a35b9cfca853017c687c34da8063dd5993dc3e",
+  "parameters_sha256": "1f27cae1548797bde3b4d460c66d803c40ccdc4e53b90508e42a4e70d55f669e",
+  "routes_sha256": "51bcda3d849ba9298e60e07488f8d4311f52b1e8a16984828cc8b6527238ef8e",
+  "groups": {
+    "all": {
+      "cases": 4194304,
+      "distinct_v_offers": 3931064,
+      "budget_coordinate_differs_from_height": 343631,
+      "budget_coordinate_differs_from_three": 396523,
+      "coarse": {
+        "hits": {
+          "t2": 3927698,
+          "t4": 3928293,
+          "parent": 3928343,
+          "v": 3929806,
+          "height": 3929806,
+          "three": 3929806,
+          "budget": 3929806
+        },
+        "against": {
+          "t2": {
+            "saved": 2111,
+            "lost": 3,
+            "net": 2108,
+            "sum_squared_center_differences": 2114,
+            "nonzero_centers": 2114,
+            "gain": 0.0005025863647460938,
+            "ci99": [
+              0.0004744633244978937,
+              0.0005307094049942938
+            ]
+          },
+          "t4": {
+            "saved": 1513,
+            "lost": 0,
+            "net": 1513,
+            "sum_squared_center_differences": 1513,
+            "nonzero_centers": 1513,
+            "gain": 0.00036072731018066406,
+            "ci99": [
+              0.00033690847377715506,
+              0.00038454614658417306
+            ]
+          },
+          "parent": {
+            "saved": 1464,
+            "lost": 1,
+            "net": 1463,
+            "sum_squared_center_differences": 1465,
+            "nonzero_centers": 1465,
+            "gain": 0.00034880638122558594,
+            "ci99": [
+              0.0003253660789647026,
+              0.00037224668348646926
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1463,
+          "sum_squared_center_differences": 1465,
+          "nonzero_centers": 1465,
+          "gain": 3.4880638122558596e-06,
+          "ci99": [
+            3.2536607896470267e-06,
+            3.7224668348646924e-06
+          ],
+          "budget_minus_parent": 1463,
+          "v_minus_parent": 1463
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 3924030,
+          "t4": 3926047,
+          "parent": 3926024,
+          "v": 3929752,
+          "height": 3929752,
+          "three": 3929752,
+          "budget": 3929752
+        },
+        "against": {
+          "t2": {
+            "saved": 5725,
+            "lost": 3,
+            "net": 5722,
+            "sum_squared_center_differences": 5970,
+            "nonzero_centers": 5604,
+            "gain": 0.0013642311096191406,
+            "ci99": [
+              0.0013172791149473559,
+              0.0014111831042909254
+            ]
+          },
+          "t4": {
+            "saved": 3705,
+            "lost": 0,
+            "net": 3705,
+            "sum_squared_center_differences": 3843,
+            "nonzero_centers": 3636,
+            "gain": 0.0008833408355712891,
+            "ci99": [
+              0.0008455301963749306,
+              0.0009211514747676475
+            ]
+          },
+          "parent": {
+            "saved": 3729,
+            "lost": 1,
+            "net": 3728,
+            "sum_squared_center_differences": 3868,
+            "nonzero_centers": 3661,
+            "gain": 0.000888824462890625,
+            "ci99": [
+              0.000850892586249091,
+              0.000926756339532159
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 3728,
+          "sum_squared_center_differences": 3868,
+          "nonzero_centers": 3661,
+          "gain": 8.88824462890625e-06,
+          "ci99": [
+            8.50892586249091e-06,
+            9.26756339532159e-06
+          ],
+          "budget_minus_parent": 3728,
+          "v_minus_parent": 3728
+        }
+      }
+    },
+    "cusp": {
+      "cases": 1048576,
+      "distinct_v_offers": 1048576,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 782987,
+          "t4": 783584,
+          "parent": 783634,
+          "v": 785096,
+          "height": 785096,
+          "three": 785096,
+          "budget": 785096
+        },
+        "against": {
+          "t2": {
+            "saved": 2110,
+            "lost": 1,
+            "net": 2109,
+            "sum_squared_center_differences": 2111,
+            "nonzero_centers": 2111,
+            "gain": 0.0020112991333007812,
+            "ci99": [
+              0.001898887897507453,
+              0.0021237103690941094
+            ]
+          },
+          "t4": {
+            "saved": 1512,
+            "lost": 0,
+            "net": 1512,
+            "sum_squared_center_differences": 1512,
+            "nonzero_centers": 1512,
+            "gain": 0.00144195556640625,
+            "ci99": [
+              0.0013467115288523662,
+              0.0015371996039601338
+            ]
+          },
+          "parent": {
+            "saved": 1463,
+            "lost": 1,
+            "net": 1462,
+            "sum_squared_center_differences": 1464,
+            "nonzero_centers": 1464,
+            "gain": 0.0013942718505859375,
+            "ci99": [
+              0.0013005424676420295,
+              0.0014880012335298455
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1462,
+          "sum_squared_center_differences": 1464,
+          "nonzero_centers": 1464,
+          "gain": 1.3942718505859374e-05,
+          "ci99": [
+            1.3005424676420293e-05,
+            1.4880012335298456e-05
+          ],
+          "budget_minus_parent": 1462,
+          "v_minus_parent": 1462
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 779323,
+          "t4": 781339,
+          "parent": 781316,
+          "v": 785043,
+          "height": 785043,
+          "three": 785043,
+          "budget": 785043
+        },
+        "against": {
+          "t2": {
+            "saved": 5721,
+            "lost": 1,
+            "net": 5720,
+            "sum_squared_center_differences": 5966,
+            "nonzero_centers": 5600,
+            "gain": 0.00545501708984375,
+            "ci99": [
+              0.005267271980901581,
+              0.005642762198785919
+            ]
+          },
+          "t4": {
+            "saved": 3704,
+            "lost": 0,
+            "net": 3704,
+            "sum_squared_center_differences": 3842,
+            "nonzero_centers": 3635,
+            "gain": 0.00353240966796875,
+            "ci99": [
+              0.0033811864980898693,
+              0.0036836328378476307
+            ]
+          },
+          "parent": {
+            "saved": 3728,
+            "lost": 1,
+            "net": 3727,
+            "sum_squared_center_differences": 3867,
+            "nonzero_centers": 3660,
+            "gain": 0.0035543441772460938,
+            "ci99": [
+              0.0034026359921244726,
+              0.003706052362367715
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 3727,
+          "sum_squared_center_differences": 3867,
+          "nonzero_centers": 3660,
+          "gain": 3.554344177246094e-05,
+          "ci99": [
+            3.402635992124473e-05,
+            3.7060523623677154e-05
+          ],
+          "budget_minus_parent": 3727,
+          "v_minus_parent": 3727
+        }
+      }
+    },
+    "0.015": {
+      "cases": 2097152,
+      "distinct_v_offers": 1965532,
+      "budget_coordinate_differs_from_height": 188850,
+      "budget_coordinate_differs_from_three": 149633,
+      "coarse": {
+        "hits": {
+          "t2": 1831620,
+          "t4": 1832215,
+          "parent": 1832265,
+          "v": 1833728,
+          "height": 1833728,
+          "three": 1833728,
+          "budget": 1833728
+        },
+        "against": {
+          "t2": {
+            "saved": 2111,
+            "lost": 3,
+            "net": 2108,
+            "sum_squared_center_differences": 2114,
+            "nonzero_centers": 2114,
+            "gain": 0.0010051727294921875,
+            "ci99": [
+              0.0009489266489957875,
+              0.0010614188099885877
+            ]
+          },
+          "t4": {
+            "saved": 1513,
+            "lost": 0,
+            "net": 1513,
+            "sum_squared_center_differences": 1513,
+            "nonzero_centers": 1513,
+            "gain": 0.0007214546203613281,
+            "ci99": [
+              0.0006738169475543101,
+              0.0007690922931683461
+            ]
+          },
+          "parent": {
+            "saved": 1464,
+            "lost": 1,
+            "net": 1463,
+            "sum_squared_center_differences": 1465,
+            "nonzero_centers": 1465,
+            "gain": 0.0006976127624511719,
+            "ci99": [
+              0.0006507321579294052,
+              0.0007444933669729385
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1463,
+          "sum_squared_center_differences": 1465,
+          "nonzero_centers": 1465,
+          "gain": 6.976127624511719e-06,
+          "ci99": [
+            6.507321579294053e-06,
+            7.444933669729385e-06
+          ],
+          "budget_minus_parent": 1463,
+          "v_minus_parent": 1463
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 1828071,
+          "t4": 1830044,
+          "parent": 1830021,
+          "v": 1833674,
+          "height": 1833674,
+          "three": 1833674,
+          "budget": 1833674
+        },
+        "against": {
+          "t2": {
+            "saved": 5606,
+            "lost": 3,
+            "net": 5603,
+            "sum_squared_center_differences": 5623,
+            "nonzero_centers": 5599,
+            "gain": 0.0026717185974121094,
+            "ci99": [
+              0.002580602032313614,
+              0.0027628351625106047
+            ]
+          },
+          "t4": {
+            "saved": 3630,
+            "lost": 0,
+            "net": 3630,
+            "sum_squared_center_differences": 3630,
+            "nonzero_centers": 3630,
+            "gain": 0.0017309188842773438,
+            "ci99": [
+              0.001657431399316467,
+              0.0018044063692382204
+            ]
+          },
+          "parent": {
+            "saved": 3654,
+            "lost": 1,
+            "net": 3653,
+            "sum_squared_center_differences": 3655,
+            "nonzero_centers": 3655,
+            "gain": 0.0017418861389160156,
+            "ci99": [
+              0.0016681490273869656,
+              0.0018156232504450657
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 3653,
+          "sum_squared_center_differences": 3655,
+          "nonzero_centers": 3655,
+          "gain": 1.7418861389160157e-05,
+          "ci99": [
+            1.6681490273869657e-05,
+            1.8156232504450656e-05
+          ],
+          "budget_minus_parent": 3653,
+          "v_minus_parent": 3653
+        }
+      }
+    },
+    "256": {
+      "cases": 2097152,
+      "distinct_v_offers": 1965532,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 396523,
+      "coarse": {
+        "hits": {
+          "t2": 1920042,
+          "t4": 1920471,
+          "parent": 1920476,
+          "v": 1921542,
+          "height": 1921542,
+          "three": 1921542,
+          "budget": 1921542
+        },
+        "against": {
+          "t2": {
+            "saved": 1503,
+            "lost": 3,
+            "net": 1500,
+            "sum_squared_center_differences": 1506,
+            "nonzero_centers": 1506,
+            "gain": 0.0007152557373046875,
+            "ci99": [
+              0.0006677266616015693,
+              0.0007627848130078057
+            ]
+          },
+          "t4": {
+            "saved": 1071,
+            "lost": 0,
+            "net": 1071,
+            "sum_squared_center_differences": 1071,
+            "nonzero_centers": 1071,
+            "gain": 0.0005106925964355469,
+            "ci99": [
+              0.000470578801200278,
+              0.0005508063916708158
+            ]
+          },
+          "parent": {
+            "saved": 1067,
+            "lost": 1,
+            "net": 1066,
+            "sum_squared_center_differences": 1068,
+            "nonzero_centers": 1068,
+            "gain": 0.0005083084106445312,
+            "ci99": [
+              0.0004682502998640864,
+              0.0005483665214249761
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1066,
+          "sum_squared_center_differences": 1068,
+          "nonzero_centers": 1068,
+          "gain": 5.0830841064453126e-06,
+          "ci99": [
+            4.682502998640864e-06,
+            5.483665214249761e-06
+          ],
+          "budget_minus_parent": 1066,
+          "v_minus_parent": 1066
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 1917224,
+          "t4": 1918969,
+          "parent": 1918945,
+          "v": 1921518,
+          "height": 1921518,
+          "three": 1921518,
+          "budget": 1921518
+        },
+        "against": {
+          "t2": {
+            "saved": 4297,
+            "lost": 3,
+            "net": 4294,
+            "sum_squared_center_differences": 4526,
+            "nonzero_centers": 4184,
+            "gain": 0.0020475387573242188,
+            "ci99": [
+              0.0019655519141843205,
+              0.002129525600464117
+            ]
+          },
+          "t4": {
+            "saved": 2549,
+            "lost": 0,
+            "net": 2549,
+            "sum_squared_center_differences": 2687,
+            "nonzero_centers": 2480,
+            "gain": 0.0012154579162597656,
+            "ci99": [
+              0.0011520841508863165,
+              0.0012788316816332147
+            ]
+          },
+          "parent": {
+            "saved": 2574,
+            "lost": 1,
+            "net": 2573,
+            "sum_squared_center_differences": 2713,
+            "nonzero_centers": 2506,
+            "gain": 0.0012269020080566406,
+            "ci99": [
+              0.001163225085446074,
+              0.0012905789306672073
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 2573,
+          "sum_squared_center_differences": 2713,
+          "nonzero_centers": 2506,
+          "gain": 1.2269020080566406e-05,
+          "ci99": [
+            1.163225085446074e-05,
+            1.2905789306672072e-05
+          ],
+          "budget_minus_parent": 2573,
+          "v_minus_parent": 2573
+        }
+      }
+    },
+    "cusp/0.015/256": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 87125,
+          "t4": 87556,
+          "parent": 87561,
+          "v": 88626,
+          "height": 88626,
+          "three": 88626,
+          "budget": 88626
+        },
+        "against": {
+          "t2": {
+            "saved": 1502,
+            "lost": 1,
+            "net": 1501,
+            "sum_squared_center_differences": 1503,
+            "nonzero_centers": 1503,
+            "gain": 0.005725860595703125,
+            "ci99": [
+              0.005346010524475062,
+              0.006105710666931188
+            ]
+          },
+          "t4": {
+            "saved": 1070,
+            "lost": 0,
+            "net": 1070,
+            "sum_squared_center_differences": 1070,
+            "nonzero_centers": 1070,
+            "gain": 0.00408172607421875,
+            "ci99": [
+              0.0037609649511092702,
+              0.00440248719732823
+            ]
+          },
+          "parent": {
+            "saved": 1066,
+            "lost": 1,
+            "net": 1065,
+            "sum_squared_center_differences": 1067,
+            "nonzero_centers": 1067,
+            "gain": 0.004062652587890625,
+            "ci99": [
+              0.003742337153721278,
+              0.004382968022059972
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1065,
+          "sum_squared_center_differences": 1067,
+          "nonzero_centers": 1067,
+          "gain": 4.062652587890625e-05,
+          "ci99": [
+            3.7423371537212783e-05,
+            4.382968022059972e-05
+          ],
+          "budget_minus_parent": 1065,
+          "v_minus_parent": 1065
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 84430,
+          "t4": 86130,
+          "parent": 86106,
+          "v": 88603,
+          "height": 88603,
+          "three": 88603,
+          "budget": 88603
+        },
+        "against": {
+          "t2": {
+            "saved": 4174,
+            "lost": 1,
+            "net": 4173,
+            "sum_squared_center_differences": 4175,
+            "nonzero_centers": 4175,
+            "gain": 0.015918731689453125,
+            "ci99": [
+              0.015288901619661585,
+              0.016548561759244663
+            ]
+          },
+          "t4": {
+            "saved": 2473,
+            "lost": 0,
+            "net": 2473,
+            "sum_squared_center_differences": 2473,
+            "nonzero_centers": 2473,
+            "gain": 0.009433746337890625,
+            "ci99": [
+              0.008947415500387341,
+              0.009920077175393909
+            ]
+          },
+          "parent": {
+            "saved": 2498,
+            "lost": 1,
+            "net": 2497,
+            "sum_squared_center_differences": 2499,
+            "nonzero_centers": 2499,
+            "gain": 0.009525299072265625,
+            "ci99": [
+              0.009036439099897115,
+              0.010014159044634135
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 2497,
+          "sum_squared_center_differences": 2499,
+          "nonzero_centers": 2499,
+          "gain": 9.525299072265625e-05,
+          "ci99": [
+            9.036439099897115e-05,
+            0.00010014159044634134
+          ],
+          "budget_minus_parent": 2497,
+          "v_minus_parent": 2497
+        }
+      }
+    },
+    "512": {
+      "cases": 2097152,
+      "distinct_v_offers": 1965532,
+      "budget_coordinate_differs_from_height": 343631,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 2007656,
+          "t4": 2007822,
+          "parent": 2007867,
+          "v": 2008264,
+          "height": 2008264,
+          "three": 2008264,
+          "budget": 2008264
+        },
+        "against": {
+          "t2": {
+            "saved": 608,
+            "lost": 0,
+            "net": 608,
+            "sum_squared_center_differences": 608,
+            "nonzero_centers": 608,
+            "gain": 0.0002899169921875,
+            "ci99": [
+              0.00025966628260254947,
+              0.00032016770177245053
+            ]
+          },
+          "t4": {
+            "saved": 442,
+            "lost": 0,
+            "net": 442,
+            "sum_squared_center_differences": 442,
+            "nonzero_centers": 442,
+            "gain": 0.00021076202392578125,
+            "ci99": [
+              0.0001849612523668048,
+              0.0002365627954847577
+            ]
+          },
+          "parent": {
+            "saved": 397,
+            "lost": 0,
+            "net": 397,
+            "sum_squared_center_differences": 397,
+            "nonzero_centers": 397,
+            "gain": 0.00018930435180664062,
+            "ci99": [
+              0.00016485011306815078,
+              0.00021375859054513047
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 397,
+          "sum_squared_center_differences": 397,
+          "nonzero_centers": 397,
+          "gain": 1.8930435180664063e-06,
+          "ci99": [
+            1.6485011306815081e-06,
+            2.1375859054513048e-06
+          ],
+          "budget_minus_parent": 397,
+          "v_minus_parent": 397
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 2006806,
+          "t4": 2007078,
+          "parent": 2007079,
+          "v": 2008234,
+          "height": 2008234,
+          "three": 2008234,
+          "budget": 2008234
+        },
+        "against": {
+          "t2": {
+            "saved": 1428,
+            "lost": 0,
+            "net": 1428,
+            "sum_squared_center_differences": 1428,
+            "nonzero_centers": 1428,
+            "gain": 0.0006809234619140625,
+            "ci99": [
+              0.0006346357211602705,
+              0.0007272112026678545
+            ]
+          },
+          "t4": {
+            "saved": 1156,
+            "lost": 0,
+            "net": 1156,
+            "sum_squared_center_differences": 1156,
+            "nonzero_centers": 1156,
+            "gain": 0.0005512237548828125,
+            "ci99": [
+              0.0005095553164903702,
+              0.0005928921932752548
+            ]
+          },
+          "parent": {
+            "saved": 1155,
+            "lost": 0,
+            "net": 1155,
+            "sum_squared_center_differences": 1155,
+            "nonzero_centers": 1155,
+            "gain": 0.0005507469177246094,
+            "ci99": [
+              0.0005090964261188049,
+              0.0005923974093304139
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1155,
+          "sum_squared_center_differences": 1155,
+          "nonzero_centers": 1155,
+          "gain": 5.507469177246094e-06,
+          "ci99": [
+            5.090964261188048e-06,
+            5.92397409330414e-06
+          ],
+          "budget_minus_parent": 1155,
+          "v_minus_parent": 1155
+        }
+      }
+    },
+    "cusp/0.015/512": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 172648,
+          "t4": 172814,
+          "parent": 172859,
+          "v": 173256,
+          "height": 173256,
+          "three": 173256,
+          "budget": 173256
+        },
+        "against": {
+          "t2": {
+            "saved": 608,
+            "lost": 0,
+            "net": 608,
+            "sum_squared_center_differences": 608,
+            "nonzero_centers": 608,
+            "gain": 0.0023193359375,
+            "ci99": [
+              0.0020773302608203957,
+              0.0025613416141796043
+            ]
+          },
+          "t4": {
+            "saved": 442,
+            "lost": 0,
+            "net": 442,
+            "sum_squared_center_differences": 442,
+            "nonzero_centers": 442,
+            "gain": 0.00168609619140625,
+            "ci99": [
+              0.0014796900189344383,
+              0.0018925023638780617
+            ]
+          },
+          "parent": {
+            "saved": 397,
+            "lost": 0,
+            "net": 397,
+            "sum_squared_center_differences": 397,
+            "nonzero_centers": 397,
+            "gain": 0.001514434814453125,
+            "ci99": [
+              0.0013188009045452063,
+              0.0017100687243610437
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 397,
+          "sum_squared_center_differences": 397,
+          "nonzero_centers": 397,
+          "gain": 1.514434814453125e-05,
+          "ci99": [
+            1.3188009045452065e-05,
+            1.7100687243610438e-05
+          ],
+          "budget_minus_parent": 397,
+          "v_minus_parent": 397
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 171798,
+          "t4": 172070,
+          "parent": 172071,
+          "v": 173226,
+          "height": 173226,
+          "three": 173226,
+          "budget": 173226
+        },
+        "against": {
+          "t2": {
+            "saved": 1428,
+            "lost": 0,
+            "net": 1428,
+            "sum_squared_center_differences": 1428,
+            "nonzero_centers": 1428,
+            "gain": 0.0054473876953125,
+            "ci99": [
+              0.005077085769282164,
+              0.005817689621342836
+            ]
+          },
+          "t4": {
+            "saved": 1156,
+            "lost": 0,
+            "net": 1156,
+            "sum_squared_center_differences": 1156,
+            "nonzero_centers": 1156,
+            "gain": 0.0044097900390625,
+            "ci99": [
+              0.004076442531922962,
+              0.004743137546202038
+            ]
+          },
+          "parent": {
+            "saved": 1155,
+            "lost": 0,
+            "net": 1155,
+            "sum_squared_center_differences": 1155,
+            "nonzero_centers": 1155,
+            "gain": 0.004405975341796875,
+            "ci99": [
+              0.004072771408950439,
+              0.004739179274643311
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1155,
+          "sum_squared_center_differences": 1155,
+          "nonzero_centers": 1155,
+          "gain": 4.405975341796875e-05,
+          "ci99": [
+            4.0727714089504384e-05,
+            4.739179274643312e-05
+          ],
+          "budget_minus_parent": 1155,
+          "v_minus_parent": 1155
+        }
+      }
+    },
+    "0.06": {
+      "cases": 2097152,
+      "distinct_v_offers": 1965532,
+      "budget_coordinate_differs_from_height": 154781,
+      "budget_coordinate_differs_from_three": 246890,
+      "coarse": {
+        "hits": {
+          "t2": 2096078,
+          "t4": 2096078,
+          "parent": 2096078,
+          "v": 2096078,
+          "height": 2096078,
+          "three": 2096078,
+          "budget": 2096078
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 2095959,
+          "t4": 2096003,
+          "parent": 2096003,
+          "v": 2096078,
+          "height": 2096078,
+          "three": 2096078,
+          "budget": 2096078
+        },
+        "against": {
+          "t2": {
+            "saved": 119,
+            "lost": 0,
+            "net": 119,
+            "sum_squared_center_differences": 119,
+            "nonzero_centers": 119,
+            "gain": 5.6743621826171875e-05,
+            "ci99": [
+              4.3347999841792635e-05,
+              7.013924381055111e-05
+            ]
+          },
+          "t4": {
+            "saved": 75,
+            "lost": 0,
+            "net": 75,
+            "sum_squared_center_differences": 75,
+            "nonzero_centers": 75,
+            "gain": 3.5762786865234375e-05,
+            "ci99": [
+              2.5127321553014692e-05,
+              4.639825217745406e-05
+            ]
+          },
+          "parent": {
+            "saved": 75,
+            "lost": 0,
+            "net": 75,
+            "sum_squared_center_differences": 75,
+            "nonzero_centers": 75,
+            "gain": 3.5762786865234375e-05,
+            "ci99": [
+              2.5127321553014692e-05,
+              4.639825217745406e-05
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 75,
+          "sum_squared_center_differences": 75,
+          "nonzero_centers": 75,
+          "gain": 3.5762786865234375e-07,
+          "ci99": [
+            2.512732155301469e-07,
+            4.639825217745406e-07
+          ],
+          "budget_minus_parent": 75,
+          "v_minus_parent": 75
+        }
+      }
+    },
+    "cusp/0.06/256": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 261070,
+          "t4": 261070,
+          "parent": 261070,
+          "v": 261070,
+          "height": 261070,
+          "three": 261070,
+          "budget": 261070
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 260951,
+          "t4": 260995,
+          "parent": 260995,
+          "v": 261070,
+          "height": 261070,
+          "three": 261070,
+          "budget": 261070
+        },
+        "against": {
+          "t2": {
+            "saved": 119,
+            "lost": 0,
+            "net": 119,
+            "sum_squared_center_differences": 119,
+            "nonzero_centers": 119,
+            "gain": 0.000453948974609375,
+            "ci99": [
+              0.0003467839987343411,
+              0.0005611139504844089
+            ]
+          },
+          "t4": {
+            "saved": 75,
+            "lost": 0,
+            "net": 75,
+            "sum_squared_center_differences": 75,
+            "nonzero_centers": 75,
+            "gain": 0.000286102294921875,
+            "ci99": [
+              0.00020101857242411754,
+              0.0003711860174196325
+            ]
+          },
+          "parent": {
+            "saved": 75,
+            "lost": 0,
+            "net": 75,
+            "sum_squared_center_differences": 75,
+            "nonzero_centers": 75,
+            "gain": 0.000286102294921875,
+            "ci99": [
+              0.00020101857242411754,
+              0.0003711860174196325
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 75,
+          "sum_squared_center_differences": 75,
+          "nonzero_centers": 75,
+          "gain": 2.86102294921875e-06,
+          "ci99": [
+            2.0101857242411754e-06,
+            3.7118601741963246e-06
+          ],
+          "budget_minus_parent": 75,
+          "v_minus_parent": 75
+        }
+      }
+    },
+    "cusp/0.06/512": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "double_basin": {
+      "cases": 1048576,
+      "distinct_v_offers": 1048576,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 1047559,
+          "t4": 1047557,
+          "parent": 1047557,
+          "v": 1047558,
+          "height": 1047558,
+          "three": 1047558,
+          "budget": 1047558
+        },
+        "against": {
+          "t2": {
+            "saved": 1,
+            "lost": 2,
+            "net": -1,
+            "sum_squared_center_differences": 3,
+            "nonzero_centers": 3,
+            "gain": -9.5367431640625e-07,
+            "ci99": [
+              -5.208466432989528e-06,
+              3.301117800177028e-06
+            ]
+          },
+          "t4": {
+            "saved": 1,
+            "lost": 0,
+            "net": 1,
+            "sum_squared_center_differences": 1,
+            "nonzero_centers": 1,
+            "gain": 9.5367431640625e-07,
+            "ci99": [
+              -1.5028279338349346e-06,
+              3.4101765666474346e-06
+            ]
+          },
+          "parent": {
+            "saved": 1,
+            "lost": 0,
+            "net": 1,
+            "sum_squared_center_differences": 1,
+            "nonzero_centers": 1,
+            "gain": 9.5367431640625e-07,
+            "ci99": [
+              -1.5028279338349346e-06,
+              3.4101765666474346e-06
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1,
+          "sum_squared_center_differences": 1,
+          "nonzero_centers": 1,
+          "gain": 9.5367431640625e-09,
+          "ci99": [
+            -1.502827933834935e-08,
+            3.4101765666474346e-08
+          ],
+          "budget_minus_parent": 1,
+          "v_minus_parent": 1
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 1047555,
+          "t4": 1047556,
+          "parent": 1047556,
+          "v": 1047557,
+          "height": 1047557,
+          "three": 1047557,
+          "budget": 1047557
+        },
+        "against": {
+          "t2": {
+            "saved": 4,
+            "lost": 2,
+            "net": 2,
+            "sum_squared_center_differences": 6,
+            "nonzero_centers": 6,
+            "gain": 1.9073486328125e-06,
+            "ci99": [
+              -4.109832257908605e-06,
+              7.924529523533605e-06
+            ]
+          },
+          "t4": {
+            "saved": 1,
+            "lost": 0,
+            "net": 1,
+            "sum_squared_center_differences": 1,
+            "nonzero_centers": 1,
+            "gain": 9.5367431640625e-07,
+            "ci99": [
+              -1.5028279338349346e-06,
+              3.4101765666474346e-06
+            ]
+          },
+          "parent": {
+            "saved": 1,
+            "lost": 0,
+            "net": 1,
+            "sum_squared_center_differences": 1,
+            "nonzero_centers": 1,
+            "gain": 9.5367431640625e-07,
+            "ci99": [
+              -1.5028279338349346e-06,
+              3.4101765666474346e-06
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1,
+          "sum_squared_center_differences": 1,
+          "nonzero_centers": 1,
+          "gain": 9.5367431640625e-09,
+          "ci99": [
+            -1.502827933834935e-08,
+            3.4101765666474346e-08
+          ],
+          "budget_minus_parent": 1,
+          "v_minus_parent": 1
+        }
+      }
+    },
+    "double_basin/0.015/256": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 261127,
+          "t4": 261125,
+          "parent": 261125,
+          "v": 261126,
+          "height": 261126,
+          "three": 261126,
+          "budget": 261126
+        },
+        "against": {
+          "t2": {
+            "saved": 1,
+            "lost": 2,
+            "net": -1,
+            "sum_squared_center_differences": 3,
+            "nonzero_centers": 3,
+            "gain": -3.814697265625e-06,
+            "ci99": [
+              -2.0833865731958112e-05,
+              1.3204471200708112e-05
+            ]
+          },
+          "t4": {
+            "saved": 1,
+            "lost": 0,
+            "net": 1,
+            "sum_squared_center_differences": 1,
+            "nonzero_centers": 1,
+            "gain": 3.814697265625e-06,
+            "ci99": [
+              -6.011311735339738e-06,
+              1.3640706266589738e-05
+            ]
+          },
+          "parent": {
+            "saved": 1,
+            "lost": 0,
+            "net": 1,
+            "sum_squared_center_differences": 1,
+            "nonzero_centers": 1,
+            "gain": 3.814697265625e-06,
+            "ci99": [
+              -6.011311735339738e-06,
+              1.3640706266589738e-05
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1,
+          "sum_squared_center_differences": 1,
+          "nonzero_centers": 1,
+          "gain": 3.814697265625e-08,
+          "ci99": [
+            -6.01131173533974e-08,
+            1.3640706266589739e-07
+          ],
+          "budget_minus_parent": 1,
+          "v_minus_parent": 1
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 261123,
+          "t4": 261124,
+          "parent": 261124,
+          "v": 261125,
+          "height": 261125,
+          "three": 261125,
+          "budget": 261125
+        },
+        "against": {
+          "t2": {
+            "saved": 4,
+            "lost": 2,
+            "net": 2,
+            "sum_squared_center_differences": 6,
+            "nonzero_centers": 6,
+            "gain": 7.62939453125e-06,
+            "ci99": [
+              -1.643932903163442e-05,
+              3.169811809413442e-05
+            ]
+          },
+          "t4": {
+            "saved": 1,
+            "lost": 0,
+            "net": 1,
+            "sum_squared_center_differences": 1,
+            "nonzero_centers": 1,
+            "gain": 3.814697265625e-06,
+            "ci99": [
+              -6.011311735339738e-06,
+              1.3640706266589738e-05
+            ]
+          },
+          "parent": {
+            "saved": 1,
+            "lost": 0,
+            "net": 1,
+            "sum_squared_center_differences": 1,
+            "nonzero_centers": 1,
+            "gain": 3.814697265625e-06,
+            "ci99": [
+              -6.011311735339738e-06,
+              1.3640706266589738e-05
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 1,
+          "sum_squared_center_differences": 1,
+          "nonzero_centers": 1,
+          "gain": 3.814697265625e-08,
+          "ci99": [
+            -6.01131173533974e-08,
+            1.3640706266589739e-07
+          ],
+          "budget_minus_parent": 1,
+          "v_minus_parent": 1
+        }
+      }
+    },
+    "double_basin/0.015/512": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "double_basin/0.06/256": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "double_basin/0.06/512": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "chirp": {
+      "cases": 1048576,
+      "distinct_v_offers": 1048576,
+      "budget_coordinate_differs_from_height": 343631,
+      "budget_coordinate_differs_from_three": 396523,
+      "coarse": {
+        "hits": {
+          "t2": 1048576,
+          "t4": 1048576,
+          "parent": 1048576,
+          "v": 1048576,
+          "height": 1048576,
+          "three": 1048576,
+          "budget": 1048576
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 1048576,
+          "t4": 1048576,
+          "parent": 1048576,
+          "v": 1048576,
+          "height": 1048576,
+          "three": 1048576,
+          "budget": 1048576
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "chirp/0.015/256": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 149633,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "chirp/0.015/512": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 188850,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "chirp/0.06/256": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 246890,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "chirp/0.06/512": {
+      "cases": 262144,
+      "distinct_v_offers": 262144,
+      "budget_coordinate_differs_from_height": 154781,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "edge_well": {
+      "cases": 1048576,
+      "distinct_v_offers": 785336,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 1048576,
+          "t4": 1048576,
+          "parent": 1048576,
+          "v": 1048576,
+          "height": 1048576,
+          "three": 1048576,
+          "budget": 1048576
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 1048576,
+          "t4": 1048576,
+          "parent": 1048576,
+          "v": 1048576,
+          "height": 1048576,
+          "three": 1048576,
+          "budget": 1048576
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "edge_well/0.015/256": {
+      "cases": 262144,
+      "distinct_v_offers": 196334,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "edge_well/0.015/512": {
+      "cases": 262144,
+      "distinct_v_offers": 196334,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "edge_well/0.06/256": {
+      "cases": 262144,
+      "distinct_v_offers": 196334,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    },
+    "edge_well/0.06/512": {
+      "cases": 262144,
+      "distinct_v_offers": 196334,
+      "budget_coordinate_differs_from_height": 0,
+      "budget_coordinate_differs_from_three": 0,
+      "coarse": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      },
+      "strict": {
+        "hits": {
+          "t2": 262144,
+          "t4": 262144,
+          "parent": 262144,
+          "v": 262144,
+          "height": 262144,
+          "three": 262144,
+          "budget": 262144
+        },
+        "against": {
+          "t2": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "t4": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "parent": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "v": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "height": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          },
+          "three": {
+            "saved": 0,
+            "lost": 0,
+            "net": 0,
+            "sum_squared_center_differences": 0,
+            "nonzero_centers": 0,
+            "gain": 0.0,
+            "ci99": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "retention": {
+          "net": 0,
+          "sum_squared_center_differences": 0,
+          "nonzero_centers": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ],
+          "budget_minus_parent": 0,
+          "v_minus_parent": 0
+        }
+      }
+    }
+  },
+  "smooth_512_harm": {},
+  "checks": {
+    "coarse_net_vs_t2_positive": true,
+    "coarse_vs_height_within_margin": true,
+    "cusp_strict_vs_parent_positive": true,
+    "cusp_strict_vs_t4_positive": true,
+    "cusp_retains_99pct_v": true,
+    "strict_vs_t4_positive": true,
+    "coarse_vs_v_within_margin": true
+  },
+  "passed": true
+}

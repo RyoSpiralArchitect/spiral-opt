@@ -1,0 +1,66 @@
+{
+  "preregistered_commit": "3b47cd1ba2e456fa27d4d432434b7185fd52c2d2",
+  "runner_base": "57afa0c3d63644a8b15f7d2ef748624b06ede33a",
+  "reference_platform": {
+    "architecture": "x86_64",
+    "python": "3.13.5",
+    "libc": "glibc 2.43",
+    "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+    "statistics": [
+      "3.14.4",
+      "2.5.2",
+      "1.18.0"
+    ]
+  },
+  "source_sha256": {
+    "experiments/budget_three_valleys/__init__.py": "28c80257a4b81b1353778defca28bd0dfcb9a48550b5d61cc1117dc296b4d363",
+    "experiments/budget_three_valleys/design.py": "d934ebaa4829f5bd12d15fe93d74fc97d8c3c19afddd88c95cfcdfb271ff0f4d",
+    "experiments/budget_three_valleys/PROTOCOL.md": "8f50adfffe20d17a6cce0f5ace7eb69782c49b5242376ac126cb1fca508037c9",
+    "experiments/budget_three_valleys/prepare.py": "a787167a65fcf2f88533ea8b9e03ab04db51b337153b0a62d77488823b98cff2",
+    "experiments/budget_three_valleys/analysis.py": "23244f0154e7e8bf00909a1083f90a05926997c9011350aba20041704d98991e",
+    "experiments/budget_three_valleys/audit.py": "0b2621060481c4655578ed15930763afcbe1d496952afadd98075829b0d4eb26",
+    "experiments/budget_three_valleys/replay.py": "dd1bc273aa367fb4bc4e80e03978bce4df9a9861ef1ee61e328df1810a82fae1",
+    "experiments/budget_three_valleys/test_budget.py": "8cf9125420ca0c2071610123c2205400c03854cc491d355b58bd6c17d86c88e9",
+    "experiments/three_valleys/cases.hpp": "983164c9854a9ce1e113c57fc5987ac0328904f075ae9af40e230031ec811efb",
+    "experiments/three_valleys/solver.hpp": "5562501012862d2875cbc3d6941b4262e34f4673e8909ee58e5f8b852f6aed2c",
+    "experiments/three_valleys/measure.cpp": "c6775cecf7574d4fa4a2d02098fc438ba1f5c9b107260e37200e99f8d99c5ad4",
+    "experiments/three_valleys/prepare.py": "47918c70f1eb2f5fd8f2c30a52dbb431acbd8e5a61a9ae0a42136e3407741e9c",
+    "experiments/three_valleys/__init__.py": "933f74784baf3b7c2b2562f557e9338c633fd2982109923f43408df769414cd5",
+    "experiments/three_valleys/design.py": "6c36c48ab7e1e6066f5276c416ea0ec83f3d7d90aff267d4594e368b6bcecb7b",
+    "experiments/three_valleys/replay.py": "10928d33df1b7e88f69a36f8ede1599d3402fcf4a9e6f81b6c124270b0a66c53",
+    "experiments/three_valleys/audit_counts.py": "4171c17fb978ce7ccd6f713f1cec1f6b6d9ccfd76a4649ed1fc7a0044bd39a19",
+    "experiments/three_valleys/analysis.py": "c18f3b07c6a0b116676f86cff64e03b9ea54cb3c75540d42aff49f2136d1f708"
+  },
+  "registered_centers": 3670016,
+  "matched_cases": 52428800,
+  "physical_fork_calls_per_complete_run": 20386852389,
+  "calls_per_strategy": 20132659200,
+  "seven_arm_calls_without_sharing": 140928614400,
+  "first_workers": 18,
+  "repeat_workers": 15,
+  "full_repeat_raw_sha256": {
+    "familiar-a": "07040c8304c51bade95ed92489f8e004a45fa3fa974491c5eb32fa176c527290",
+    "familiar-b": "2927fe9d31b4fb500e9e0eab72064f8430e74b8476dc920740d0a57a5fc7dcb8",
+    "affine-a": "1af7b9be973e0c5d02ee6c4c993529dc25af1f07211183b5926d136487598969",
+    "affine-b": "ad1fa035c4680419e9fb29cf07a35b9cfca853017c687c34da8063dd5993dc3e",
+    "smooth-a": "38173e3e9c029559990170ddc0a11d47916f15eec5d6f47fb96c7fa06becd0cc",
+    "smooth-b": "01e2887054758057138bb178628781d9dc7fbb833270cf1a62c6ce6bfd277350"
+  },
+  "public_callback_replay": {
+    "centers": 638,
+    "cases": 8588,
+    "public_arm_runs": 60116,
+    "public_objective_calls": 23084544
+  },
+  "registered_panel_passes": {
+    "familiar-a": true,
+    "familiar-b": true,
+    "affine-a": true,
+    "affine-b": true,
+    "smooth-a": true,
+    "smooth-b": true
+  },
+  "joint_pass": true,
+  "tests_passed": 17,
+  "release_checksums_sha256": "ced521bb7f8d59333a427a9fe88f16d8d5747ca9b0d75421f8ada1d241dc53bf"
+}

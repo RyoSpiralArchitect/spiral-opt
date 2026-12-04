@@ -1,0 +1,94 @@
+{
+  "familiar-a": {
+    "centers": 1310720,
+    "cases": 20971520,
+    "physical_fork_calls": 8154209452,
+    "route_sha256": "643c63ec3278bb51ccf26ba9a9d69d01e256eab6c69f5b1b4b27f394992827fc",
+    "checks": {
+      "coarse_net_vs_t2_positive": true,
+      "coarse_vs_height_within_margin": true,
+      "strict_vs_height_positive": true,
+      "strict_512_vs_height_positive": true,
+      "strict_vs_v_positive": true,
+      "strict_vs_parent_nonnegative": true,
+      "coarse_vs_parent_within_margin": true
+    },
+    "passed": true
+  },
+  "familiar-b": {
+    "centers": 1310720,
+    "cases": 20971520,
+    "physical_fork_calls": 8154206934,
+    "route_sha256": "55e92fa1a22ae9880808ae171e2695b7ee523004e3c57cad025fcb859e7918df",
+    "checks": {
+      "coarse_net_vs_t2_positive": true,
+      "coarse_vs_height_within_margin": true,
+      "strict_vs_height_positive": true,
+      "strict_512_vs_height_positive": true,
+      "strict_vs_v_positive": true,
+      "strict_vs_parent_nonnegative": true,
+      "coarse_vs_parent_within_margin": true
+    },
+    "passed": true
+  },
+  "affine-a": {
+    "centers": 262144,
+    "cases": 4194304,
+    "physical_fork_calls": 1631322876,
+    "route_sha256": "686a5383c42530ceb9f3e0e97d5738b61685bbbda54709da30016fcc0cca0239",
+    "checks": {
+      "coarse_net_vs_t2_positive": true,
+      "coarse_vs_height_within_margin": true,
+      "cusp_strict_vs_parent_positive": true,
+      "cusp_strict_vs_t4_positive": true,
+      "cusp_retains_99pct_v": true,
+      "strict_vs_t4_positive": true,
+      "coarse_vs_v_within_margin": true
+    },
+    "passed": true
+  },
+  "affine-b": {
+    "centers": 262144,
+    "cases": 4194304,
+    "physical_fork_calls": 1631321016,
+    "route_sha256": "51bcda3d849ba9298e60e07488f8d4311f52b1e8a16984828cc8b6527238ef8e",
+    "checks": {
+      "coarse_net_vs_t2_positive": true,
+      "coarse_vs_height_within_margin": true,
+      "cusp_strict_vs_parent_positive": true,
+      "cusp_strict_vs_t4_positive": true,
+      "cusp_retains_99pct_v": true,
+      "strict_vs_t4_positive": true,
+      "coarse_vs_v_within_margin": true
+    },
+    "passed": true
+  },
+  "smooth-a": {
+    "centers": 262144,
+    "cases": 1048576,
+    "physical_fork_calls": 407896053,
+    "route_sha256": "3e10c8ebb244fbbfc8d4035b741593e6774fa40a2a914a2b4f8cb45ae07f284c",
+    "checks": {
+      "strict_improves_over_all_budget_three": true,
+      "strict_512_harm_upper_below_margin": true,
+      "strict_512_net_vs_height_nonnegative": true,
+      "coarse_512_harm_upper_below_margin": true,
+      "coarse_512_net_vs_height_nonnegative": true
+    },
+    "passed": true
+  },
+  "smooth-b": {
+    "centers": 262144,
+    "cases": 1048576,
+    "physical_fork_calls": 407896058,
+    "route_sha256": "1ed2a9b29bbf6f15058ecbe8bbf26b13ad740e138235dbf94308a527211fd65d",
+    "checks": {
+      "strict_improves_over_all_budget_three": true,
+      "strict_512_harm_upper_below_margin": true,
+      "strict_512_net_vs_height_nonnegative": true,
+      "coarse_512_harm_upper_below_margin": true,
+      "coarse_512_net_vs_height_nonnegative": true
+    },
+    "passed": true
+  }
+}
