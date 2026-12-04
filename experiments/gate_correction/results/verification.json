@@ -1,0 +1,195 @@
+{
+  "historical_centers": 198592,
+  "fresh_centers": 393216,
+  "distinct_centers": 591808,
+  "stages": [
+    {
+      "stage": "confirm",
+      "centers": 327680,
+      "matched_cases": 5242880,
+      "physical_runs": 31457280,
+      "paid_objective_calls": 12079595520,
+      "strict_two_action_outcomes": {
+        "all": {
+          "t2_only": 1870,
+          "t4_only": 1052,
+          "attainable_extra_over_candidate": 415,
+          "candidate_minus_t4": 1455,
+          "candidate_minus_previous": 18
+        },
+        "flat_needle": {
+          "t2_only": 45,
+          "t4_only": 14,
+          "attainable_extra_over_candidate": 29,
+          "candidate_minus_t4": 16,
+          "candidate_minus_previous": 7
+        },
+        "256": {
+          "t2_only": 1082,
+          "t4_only": 586,
+          "attainable_extra_over_candidate": 268,
+          "candidate_minus_t4": 814,
+          "candidate_minus_previous": 21
+        },
+        "512": {
+          "t2_only": 788,
+          "t4_only": 466,
+          "attainable_extra_over_candidate": 147,
+          "candidate_minus_t4": 641,
+          "candidate_minus_previous": -3
+        },
+        "hidden": {
+          "t2_only": 709,
+          "t4_only": 0,
+          "attainable_extra_over_candidate": 9,
+          "candidate_minus_t4": 700,
+          "candidate_minus_previous": 0
+        },
+        "asymmetric": {
+          "t2_only": 824,
+          "t4_only": 296,
+          "attainable_extra_over_candidate": 220,
+          "candidate_minus_t4": 604,
+          "candidate_minus_previous": 26
+        },
+        "ripple_decoy": {
+          "t2_only": 292,
+          "t4_only": 742,
+          "attainable_extra_over_candidate": 157,
+          "candidate_minus_t4": 135,
+          "candidate_minus_previous": -15
+        }
+      },
+      "replayed_blocks": [
+        0,
+        35,
+        125,
+        732,
+        826,
+        840,
+        1736,
+        2048,
+        15082,
+        20479,
+        24337,
+        40959,
+        51837,
+        61439,
+        81919,
+        102399,
+        122879,
+        143359,
+        163839,
+        184319,
+        204799,
+        225279,
+        245759,
+        266239,
+        286719,
+        307199,
+        327679
+      ],
+      "replayed_cases": 432,
+      "replayed_runs": 2592,
+      "raw_sha256": "5630b2ff2c23012893de92ee235f7b1622d7f4d9094e94112deb0eb29072aace",
+      "metadata_sha256": "f13a0dd327ecf9bbdaa7e2908c6e8f1c441b0a4dc037f62cb0dcd692297ced61",
+      "passed": false
+    },
+    {
+      "stage": "transfer",
+      "centers": 65536,
+      "matched_cases": 1048576,
+      "physical_runs": 6291456,
+      "paid_objective_calls": 2415919104,
+      "strict_two_action_outcomes": {
+        "all": {
+          "t2_only": 61,
+          "t4_only": 564,
+          "attainable_extra_over_candidate": 68,
+          "candidate_minus_t4": -7,
+          "candidate_minus_previous": 31
+        },
+        "cusp": {
+          "t2_only": 60,
+          "t4_only": 564,
+          "attainable_extra_over_candidate": 67,
+          "candidate_minus_t4": -7,
+          "candidate_minus_previous": 31
+        },
+        "256": {
+          "t2_only": 26,
+          "t4_only": 457,
+          "attainable_extra_over_candidate": 28,
+          "candidate_minus_t4": -2,
+          "candidate_minus_previous": 13
+        },
+        "512": {
+          "t2_only": 35,
+          "t4_only": 107,
+          "attainable_extra_over_candidate": 40,
+          "candidate_minus_t4": -5,
+          "candidate_minus_previous": 18
+        },
+        "double_basin": {
+          "t2_only": 1,
+          "t4_only": 0,
+          "attainable_extra_over_candidate": 1,
+          "candidate_minus_t4": 0,
+          "candidate_minus_previous": 0
+        },
+        "chirp": {
+          "t2_only": 0,
+          "t4_only": 0,
+          "attainable_extra_over_candidate": 0,
+          "candidate_minus_t4": 0,
+          "candidate_minus_previous": 0
+        },
+        "edge_well": {
+          "t2_only": 0,
+          "t4_only": 0,
+          "attainable_extra_over_candidate": 0,
+          "candidate_minus_t4": 0,
+          "candidate_minus_previous": 0
+        }
+      },
+      "replayed_blocks": [
+        0,
+        4,
+        135,
+        163,
+        914,
+        3048,
+        3130,
+        3780,
+        4095,
+        4229,
+        8191,
+        8416,
+        12287,
+        16383,
+        20479,
+        24575,
+        28671,
+        32767,
+        36863,
+        40959,
+        45055,
+        49151,
+        53247,
+        57343,
+        61439,
+        65535
+      ],
+      "replayed_cases": 416,
+      "replayed_runs": 2496,
+      "raw_sha256": "5b41c9903aa1074e9d793c11da694e62399b833d1dff3ff42074eebdb2830c5a",
+      "metadata_sha256": "cc40f226b3333d1e37ae1c74c1166e08675c19960d7a35cbe752beeec21d81d9",
+      "passed": true
+    }
+  ],
+  "source_sha256": "d3fb58ebcf5a3e5060831bdaeaf9b7a448a6334770f4174b55b671d983d0976a",
+  "selection_sha256": "d33ef86bae11b4331d68af2ff8acac7dd693e06265cbe84d5e57e35c48809ce0",
+  "replay_all": false,
+  "python": "3.13.5",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43"
+}

@@ -73,4 +73,6 @@ python3 -S -B "$s/study.py" transfer "$out/transfer" --workers 5
 python3 -S -B "$s/verify.py" "$out" --write "$out/verification.json"
 ```
 
+With Matplotlib installed, regenerate the [comparison figure](results/comparison.png) with `python3 experiments/gate_correction/plot.py`.
+
 Worker counts affect elapsed time and are recorded in the metadata. The released case tables and block commitments have an order fixed by the seed and the listed cells.
