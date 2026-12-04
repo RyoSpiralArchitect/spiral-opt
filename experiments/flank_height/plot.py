@@ -43,7 +43,7 @@ def plot(output):
         ax.set_ylim(-.65,3.65); ax.margins(x=.13)
         ax.set_title(title,loc="left",pad=15,fontweight="bold");ax.set_xlabel(xlabel)
         ax.xaxis.set_major_locator(MaxNLocator(nbins=4))
-        ax.xaxis.set_major_formatter(FormatStrFormatter("%.3f"))
+        ax.xaxis.set_major_formatter(FormatStrFormatter("%.4f" if domain=="affine" else "%.3f"))
     for ax in axes:
         ax.axvline(0,color="#4b5358",lw=.9,zorder=0)
         ax.spines["left"].set_visible(False);ax.spines["bottom"].set_color("#abb5b7")
