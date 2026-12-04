@@ -1,0 +1,75 @@
+{
+  "rule": "inner_balance-ge-0.5__quadratic_preference-ge-0.375",
+  "terms": [
+    [
+      "inner_balance",
+      "ge",
+      0.5
+    ],
+    [
+      "quadratic_preference",
+      "ge",
+      0.375
+    ]
+  ],
+  "qualified": true,
+  "qualified_rules": 182,
+  "rules": 6241,
+  "development_cases": 104857600,
+  "replayed_disagreements": 4017,
+  "worst_net_fraction": "108/467",
+  "panels": {
+    "familiar-a": {
+      "opportunity": 467,
+      "strict_saved": 334,
+      "strict_lost": 226,
+      "coarse_saved": 241,
+      "coarse_lost": 193
+    },
+    "familiar-b": {
+      "opportunity": 547,
+      "strict_saved": 363,
+      "strict_lost": 236,
+      "coarse_saved": 237,
+      "coarse_lost": 158
+    },
+    "affine-a": {
+      "opportunity": 0,
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "affine-b": {
+      "opportunity": 0,
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "smooth-a": {
+      "opportunity": 0,
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "smooth-b": {
+      "opportunity": 0,
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    }
+  },
+  "files": {
+    "features.csv.gz": "7a29a7822cb51ad787345c262cafe436efbf88ae23651f3871a289d8afd64df9",
+    "scores.csv.gz": "440a7fa01c47d29bd209c69b60db5a2832cd8f198437de78d817c886942b786b"
+  },
+  "sources": {
+    "geometry.py": "35e828961ebd8b9a97be752c3d39b793b271c00ed064d6ad1fe92f04d0d1782e",
+    "design.py": "ae4eeaa1ac9c52c7bc33f864cca30c78698697164c8ae54937d458cbc053a929",
+    "PROTOCOL.md": "b24b1028f25d04a2c270b44c4eb7e38247f32d55324e0c57da8dcfdeaf808d8f",
+    "training.py": "84e041374186593d68064a343ff68f2a3e0ff1628ce99bbbb5794e51813637d0"
+  }
+}
