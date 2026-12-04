@@ -1,0 +1,72 @@
+{
+  "confirm-a": {
+    "centers": 41943040,
+    "cases": 251658240,
+    "raw_sha256": "5bdfeaaa222d154020ece70b1aeff62f4143887797cb974bccfd5630b558f776",
+    "ordered_group_hashes_sha256": "0afc0e5f7e4154ec7ea54454efe93e0f9d108772eb5b975d36a0f262337b5a4b",
+    "unique_signatures": 1711,
+    "groups_checked": 24,
+    "examples": 11,
+    "criteria": {
+      "linear_well": {
+        "all_incumbent_strict": true,
+        "all_incumbent_coarse": true,
+        "positive_residual": true,
+        "strict_gain": false,
+        "coarse_net": true,
+        "all_prior_rescues": true
+      },
+      "quadratic_well": {
+        "all_incumbent_strict": true,
+        "all_incumbent_coarse": true,
+        "strict_over_curvature": true,
+        "all_veto_wins": true
+      },
+      "ripple_decoy": {
+        "all_incumbent_strict": true,
+        "all_incumbent_coarse": true,
+        "strict_over_curvature": true,
+        "all_veto_wins": true
+      }
+    },
+    "stretch": {
+      "residual95": false,
+      "complete_residual": false
+    }
+  },
+  "confirm-b": {
+    "centers": 41943040,
+    "cases": 251658240,
+    "raw_sha256": "a5b094dc5ffc8d72627b0475f276960d27130222fca3f4320d745dd9b2ef19d9",
+    "ordered_group_hashes_sha256": "72d26fb5ab9a0d0a5088c360b46d1446a1c8c490f6bed5656dc722f1702ceb10",
+    "unique_signatures": 1697,
+    "groups_checked": 26,
+    "examples": 11,
+    "criteria": {
+      "linear_well": {
+        "all_incumbent_strict": true,
+        "all_incumbent_coarse": true,
+        "positive_residual": true,
+        "strict_gain": false,
+        "coarse_net": true,
+        "all_prior_rescues": true
+      },
+      "quadratic_well": {
+        "all_incumbent_strict": true,
+        "all_incumbent_coarse": true,
+        "strict_over_curvature": true,
+        "all_veto_wins": true
+      },
+      "ripple_decoy": {
+        "all_incumbent_strict": true,
+        "all_incumbent_coarse": true,
+        "strict_over_curvature": true,
+        "all_veto_wins": true
+      }
+    },
+    "stretch": {
+      "residual95": false,
+      "complete_residual": false
+    }
+  }
+}
