@@ -1,0 +1,188 @@
+{
+  "rule": {
+    "start": 2,
+    "length": 1,
+    "tolerance": 0.0,
+    "extent": 4.0,
+    "support": "both",
+    "model": "flat"
+  },
+  "id": "s2-n1-t0-x4-both-flat",
+  "candidates": 40321,
+  "qualified": 10175,
+  "historical_cases": 125829120,
+  "feature_rows": 35029,
+  "residual_denominators": [
+    9087,
+    9281
+  ],
+  "prior_linear_recovered": [
+    6584,
+    6766
+  ],
+  "worst_residual_fraction": "3569/9281",
+  "unrestricted_worst_residual_fraction": "1",
+  "all_residual_recovered_rules": 17640,
+  "all_residual_recovered_qualifiers": 0,
+  "full_recovery_tradeoffs": {
+    "linear_well/a": {
+      "strict_saved": [
+        9087,
+        9087
+      ],
+      "strict_lost": [
+        0,
+        0
+      ],
+      "coarse_saved": [
+        8908,
+        8908
+      ],
+      "coarse_lost": [
+        0,
+        0
+      ]
+    },
+    "linear_well/b": {
+      "strict_saved": [
+        9281,
+        9281
+      ],
+      "strict_lost": [
+        0,
+        0
+      ],
+      "coarse_saved": [
+        9082,
+        9082
+      ],
+      "coarse_lost": [
+        0,
+        0
+      ]
+    },
+    "quadratic_well/a": {
+      "strict_saved": [
+        0,
+        0
+      ],
+      "strict_lost": [
+        1023,
+        4143
+      ],
+      "coarse_saved": [
+        0,
+        0
+      ],
+      "coarse_lost": [
+        288,
+        3218
+      ]
+    },
+    "quadratic_well/b": {
+      "strict_saved": [
+        0,
+        0
+      ],
+      "strict_lost": [
+        1083,
+        4290
+      ],
+      "coarse_saved": [
+        0,
+        0
+      ],
+      "coarse_lost": [
+        332,
+        3311
+      ]
+    },
+    "ripple_decoy/a": {
+      "strict_saved": [
+        316,
+        998
+      ],
+      "strict_lost": [
+        407,
+        1489
+      ],
+      "coarse_saved": [
+        292,
+        637
+      ],
+      "coarse_lost": [
+        454,
+        1042
+      ]
+    },
+    "ripple_decoy/b": {
+      "strict_saved": [
+        290,
+        952
+      ],
+      "strict_lost": [
+        405,
+        1478
+      ],
+      "coarse_saved": [
+        301,
+        706
+      ],
+      "coarse_lost": [
+        435,
+        986
+      ]
+    }
+  },
+  "effects": {
+    "linear_well/a": {
+      "strict_saved": 3521,
+      "strict_lost": 0,
+      "coarse_saved": 3430,
+      "coarse_lost": 0
+    },
+    "linear_well/b": {
+      "strict_saved": 3569,
+      "strict_lost": 0,
+      "coarse_saved": 3485,
+      "coarse_lost": 0
+    },
+    "quadratic_well/a": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "quadratic_well/b": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "ripple_decoy/a": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "ripple_decoy/b": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    }
+  },
+  "features_sha256": "88f0af35af89eb29a37b1a1ee87bcefeab0f386e9eea07f11f1edaa0eed07af0",
+  "files": {
+    "extraction.json": "c641a90e525dc7c205d4cb7f7aca2229287b385c2a66825313fe0daf328b59c4",
+    "scores.csv.gz": "3dee6f2b23c46fc137d4cef4a12059aa7af6e144f9b3fd0b1548cee34d8a8fa2",
+    "historical-residuals.csv.gz": "60d62c28a62812b83cb889382f1fc136cea03fdd34fda5f51d9161851a396882"
+  },
+  "sources": {
+    "geometry.py": "7be29b1e391dcc0d5d85eec20130ae542bb74d188b6fffe9744ff1413188389b",
+    "design.py": "3e0f0f6b4a9d0d579688f86ef3640f01ffed317993940e21567289f2f7d13217",
+    "PROTOCOL.md": "0500f0b74523c842b7e9428367a6d691f8cae978fa195ceca3ac0eac9913b456",
+    "extract.py": "8884b3091045a6c5334402ccd11f9c6fd0489f9a18d4a4d059f8cad0fa150ee2",
+    "training.py": "6f6f3d8ccb66cc704b2662b4b4cebf5ccf57004e321a563fe180faa15d2ae501"
+  }
+}
