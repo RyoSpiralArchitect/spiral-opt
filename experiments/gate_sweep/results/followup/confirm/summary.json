@@ -1,0 +1,179 @@
+{
+  "stage": "confirm",
+  "domain": "familiar",
+  "blocks": 65536,
+  "seed": 202612049201,
+  "winner": "gain_share4-ge-0.5+shoulder-ge-0.25__or__resolution-le-0.03125+isolation-ge-0.5",
+  "selection_sha256": "99d2c852d43fb8e24d4daf9017be06028ce5c1807abb6a09cd680329fabdf4e1",
+  "errors": 0,
+  "blocks_sha256": "749b54d370a65c5c42652c30be6e9a25bbf08320386662cca95050f758e6ad99",
+  "raw_sha256": "df8dee2650e0fb936535f3ed1b96c2e96b34479262d0b8f7f92d981e63035de6",
+  "examples_sha256": "a668636654eadf20ef5f6e87021102635ab474ab3880336d7a615c6a7c87c42e",
+  "source_sha256": {
+    "experiments/allocation_sweep/study.py": "3d01689c994f86fb7e7afdc0308cd179bdeaeb54a09f1ca68d883a0209356787",
+    "experiments/allocation_sweep/solver.py": "92147cfeacc0ea32ca8a03051eab13e4b61b38b2ef156df13046ca2b1aab77e0",
+    "experiments/refinement_sweep/cases.py": "599633c6b179251a24866fb5cc3f1ffc69e491575e4b13477e9969a89c621f4b",
+    "experiments/strategy_sweep/panel.py": "a94c16f68338011b094a7d7eae4d0c710cdda088c37bd8f5ab5b5753e6fc84f6",
+    "spiral_refine.py": "4845aef27c8226b566d31a98850d53643dfae37f64a957364d743743bd3687df",
+    "spiral_refine_schedule.py": "3241266ad4414231e6a2d960ab6f008342b08c1c1e563efc39bd079480dff55b",
+    "experiments/allocation_sweep/relief.py": "bc33a88a9a863db9b54d2deeeadb25d80bad072935bed1b17d1420cf3ba488ab",
+    "experiments/terminal_sweep/solver.py": "08349b5cd14b67b1834c19ee76fd645f8c0f93c3b61b1be35d88965f332a6cf1",
+    "experiments/terminal_sweep/study.py": "e9f640aab729364c860125143543b2685282cd975d7326ff0f8f7a930c3b4fff",
+    "experiments/gate_sweep/solver.py": "bdad7724d6d68fd54a205ab38b00e19d5c5c17c8a4f2fe8ed7a5f06041b687d3",
+    "experiments/gate_sweep/study.py": "f1e76fc155bd6b1689b63bdeb89dae2a12fa450efc3ac1ba133b51e1a41e8015",
+    "experiments/gate_sweep/followup/policy.py": "3e6b53a4da731590604ebcf434fb183c61eb6d828d0d096db8e7277f38c9e953",
+    "experiments/gate_sweep/followup/fit.py": "ab3b3853e20821f5b732881ba2708bf06f5e3d5b57261ae35f9e0823da29bf7e",
+    "experiments/gate_sweep/followup/study.py": "974e7bc10e1cad51dfbdf4db2d4aae51669ace79f3c241c93db6e6a2184cb005"
+  },
+  "python": "3.13.5",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "workers": 6,
+  "matched_cases": 1048576,
+  "physical_runs": 5242880,
+  "paid_objective_calls": 2013265920,
+  "hits": {
+    "legacy": {
+      "primary": 739211,
+      "strict": 739182
+    },
+    "parent": {
+      "primary": 744132,
+      "strict": 743051
+    },
+    "t2": {
+      "primary": 744369,
+      "strict": 743411
+    },
+    "t4": {
+      "primary": 744031,
+      "strict": 743223
+    },
+    "winner": {
+      "primary": 744403,
+      "strict": 743515
+    }
+  },
+  "paired": {
+    "legacy": {
+      "primary": {
+        "gain": 0.00495147705078125,
+        "ci99": [
+          0.004037853759094362,
+          0.005865100342468138
+        ],
+        "nonzero_blocks": 14037
+      },
+      "strict": {
+        "gain": 0.004132270812988281,
+        "ci99": [
+          0.0032295185063605466,
+          0.005035023119616016
+        ],
+        "nonzero_blocks": 13874
+      }
+    },
+    "parent": {
+      "primary": {
+        "gain": 0.00025844573974609375,
+        "ci99": [
+          0.00017356665160356125,
+          0.00034332482788862625
+        ],
+        "nonzero_blocks": 680
+      },
+      "strict": {
+        "gain": 0.0004425048828125,
+        "ci99": [
+          0.0003590296086586515,
+          0.0005259801569663484
+        ],
+        "nonzero_blocks": 824
+      }
+    },
+    "t2": {
+      "primary": {
+        "gain": 3.24249267578125e-05,
+        "ci99": [
+          -3.002020564136402e-06,
+          6.785187407976141e-05
+        ],
+        "nonzero_blocks": 196
+      },
+      "strict": {
+        "gain": 9.918212890625e-05,
+        "ci99": [
+          6.463022362337962e-05,
+          0.00013373403418912038
+        ],
+        "nonzero_blocks": 177
+      }
+    },
+    "t4": {
+      "primary": {
+        "gain": 0.000354766845703125,
+        "ci99": [
+          0.0002962269439600206,
+          0.0004133067474462294
+        ],
+        "nonzero_blocks": 327
+      },
+      "strict": {
+        "gain": 0.000278472900390625,
+        "ci99": [
+          0.0002276105175951449,
+          0.0003293352831861051
+        ],
+        "nonzero_blocks": 335
+      }
+    }
+  },
+  "routing": {
+    "cases": 1048576,
+    "early": 358889,
+    "rescues": 145,
+    "losses": 41,
+    "t4_only": 182,
+    "t2_only": 370
+  },
+  "families": {
+    "flat_needle": {
+      "cases": 262144,
+      "early": 165403,
+      "rescues": 2,
+      "losses": 10,
+      "t4_only": 2,
+      "t2_only": 14
+    },
+    "hidden": {
+      "cases": 262144,
+      "early": 192471,
+      "rescues": 0,
+      "losses": 0,
+      "t4_only": 0,
+      "t2_only": 125
+    },
+    "asymmetric": {
+      "cases": 262144,
+      "early": 567,
+      "rescues": 26,
+      "losses": 23,
+      "t4_only": 46,
+      "t2_only": 173
+    },
+    "ripple_decoy": {
+      "cases": 262144,
+      "early": 448,
+      "rescues": 117,
+      "losses": 8,
+      "t4_only": 134,
+      "t2_only": 58
+    }
+  },
+  "checks": {
+    "strict_lower_positive_vs_t2": true,
+    "coarse_lower_positive_vs_legacy": true,
+    "coarse_point_at_least_parent": true,
+    "coarse_lower_above_margin_vs_t2": true
+  },
+  "passed": true
+}
