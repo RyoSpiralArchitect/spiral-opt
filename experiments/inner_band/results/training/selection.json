@@ -1,0 +1,128 @@
+{
+  "selected": {
+    "inner": {
+      "id": "bracket_rise_fraction-1088-1216",
+      "windows": [
+        {
+          "field": 9,
+          "low": 1088,
+          "high": 1216
+        }
+      ],
+      "qualified": 42534,
+      "rules": 47302,
+      "distinct_masks_on_disagreements": 10207,
+      "worst_fraction": "3709/5659",
+      "expanded_loss_cases": 0,
+      "effects": {
+        "linear_well/a": {
+          "strict_saved": 14836,
+          "strict_lost": 0,
+          "coarse_saved": 14413,
+          "coarse_lost": 0
+        },
+        "linear_well/b": {
+          "strict_saved": 14812,
+          "strict_lost": 0,
+          "coarse_saved": 14418,
+          "coarse_lost": 0
+        },
+        "quadratic_well/a": {
+          "strict_saved": 0,
+          "strict_lost": 0,
+          "coarse_saved": 0,
+          "coarse_lost": 0
+        },
+        "quadratic_well/b": {
+          "strict_saved": 0,
+          "strict_lost": 0,
+          "coarse_saved": 0,
+          "coarse_lost": 0
+        },
+        "ripple_decoy/a": {
+          "strict_saved": 0,
+          "strict_lost": 0,
+          "coarse_saved": 0,
+          "coarse_lost": 0
+        },
+        "ripple_decoy/b": {
+          "strict_saved": 0,
+          "strict_lost": 0,
+          "coarse_saved": 0,
+          "coarse_lost": 0
+        }
+      }
+    },
+    "exterior": {
+      "id": "exterior_span-1000-1016",
+      "windows": [
+        {
+          "field": 10,
+          "low": 1000,
+          "high": 1016
+        }
+      ],
+      "qualified": 2706,
+      "rules": 4084,
+      "distinct_masks_on_disagreements": 437,
+      "worst_fraction": "20721/22636",
+      "expanded_loss_cases": 0,
+      "effects": {
+        "linear_well/a": {
+          "strict_saved": 20721,
+          "strict_lost": 0,
+          "coarse_saved": 20298,
+          "coarse_lost": 0
+        },
+        "linear_well/b": {
+          "strict_saved": 20666,
+          "strict_lost": 0,
+          "coarse_saved": 20272,
+          "coarse_lost": 0
+        },
+        "quadratic_well/a": {
+          "strict_saved": 0,
+          "strict_lost": 0,
+          "coarse_saved": 0,
+          "coarse_lost": 0
+        },
+        "quadratic_well/b": {
+          "strict_saved": 0,
+          "strict_lost": 0,
+          "coarse_saved": 0,
+          "coarse_lost": 0
+        },
+        "ripple_decoy/a": {
+          "strict_saved": 0,
+          "strict_lost": 0,
+          "coarse_saved": 0,
+          "coarse_lost": 0
+        },
+        "ripple_decoy/b": {
+          "strict_saved": 0,
+          "strict_lost": 0,
+          "coarse_saved": 0,
+          "coarse_lost": 0
+        }
+      }
+    }
+  },
+  "historical_residuals": [
+    22636,
+    22545
+  ],
+  "threshold_disagreements_in_band": 41561,
+  "files": {
+    "inner-scores.csv.gz": "52dc16f467395d599063c1068baf06eca49979f79ee103581d2fb27896f93238",
+    "exterior-scores.csv.gz": "1a9170f6c2d1ba7ee1ace39a8c629e062804176c9a649503b05208bb0bb4d382",
+    "extraction.json": "ad7651e2ced52041ba6019110bc23cd2e4d946369d06310ae37d5c20d07e9562"
+  },
+  "sources": {
+    "PROTOCOL.md": "54266e25de74f84bde9617701db810790a1a88eb0c76cd037827cbac16210046",
+    "geometry.py": "f855e821ea1c35ea7673b5c310f7fd11b86572d48c19ff5a588b900e05e83772",
+    "design.py": "856c9a4cd13c335b49f2df3054c5726a06fd230c6694a0d6e2d9e7c5de7b9955",
+    "training.py": "3b4089424b823f04805d2d71371d8a9ee98c8a0394248fe086c762d96d7daedb",
+    "scan.cpp": "5d8c755d859e124833b5f8e0e13a7fe54194f7db21c1b0b40443e62952d88263",
+    "evidence.py": "4bcb8a508b261508d4a58213da8dc737550e70336d4fe7ccb8711feb1e044607"
+  }
+}
