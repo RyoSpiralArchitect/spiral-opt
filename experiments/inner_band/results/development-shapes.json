@@ -1,0 +1,544 @@
+{
+  "confirm-a": {
+    "groups": {
+      "linear_well/all": {
+        "cases": 20774,
+        "inner_fraction_min_median_max": [
+          0.4432626306668066,
+          0.5396126078816141,
+          0.5572852172273803
+        ],
+        "exterior_span_min_median_max": [
+          6.745337169081808,
+          6.745337169081841,
+          6.7453371690818456
+        ],
+        "both": 14889,
+        "inner_only": 0,
+        "exterior_only": 5885,
+        "neither": 0
+      },
+      "linear_well/strict_gain_for_v": {
+        "cases": 20721,
+        "inner_fraction_min_median_max": [
+          0.4432626306668066,
+          0.5396126078816141,
+          0.5572852172273803
+        ],
+        "exterior_span_min_median_max": [
+          6.745337169081808,
+          6.745337169081841,
+          6.7453371690818456
+        ],
+        "both": 14836,
+        "inner_only": 0,
+        "exterior_only": 5885,
+        "neither": 0
+      },
+      "linear_well/either_loss_for_v": {
+        "cases": 0,
+        "inner_fraction_min_median_max": null,
+        "exterior_span_min_median_max": null,
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 0
+      },
+      "quadratic_well/all": {
+        "cases": 0,
+        "inner_fraction_min_median_max": null,
+        "exterior_span_min_median_max": null,
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 0
+      },
+      "quadratic_well/strict_gain_for_v": {
+        "cases": 0,
+        "inner_fraction_min_median_max": null,
+        "exterior_span_min_median_max": null,
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 0
+      },
+      "quadratic_well/either_loss_for_v": {
+        "cases": 0,
+        "inner_fraction_min_median_max": null,
+        "exterior_span_min_median_max": null,
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 0
+      },
+      "ripple_decoy/all": {
+        "cases": 550,
+        "inner_fraction_min_median_max": [
+          0.4341414477228676,
+          0.4897926580957308,
+          0.4959333599757565
+        ],
+        "exterior_span_min_median_max": [
+          6.500043790108137,
+          6.881582890236658,
+          6.999771547693666
+        ],
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 5,
+        "neither": 545
+      },
+      "ripple_decoy/strict_gain_for_v": {
+        "cases": 0,
+        "inner_fraction_min_median_max": null,
+        "exterior_span_min_median_max": null,
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 0
+      },
+      "ripple_decoy/either_loss_for_v": {
+        "cases": 73,
+        "inner_fraction_min_median_max": [
+          0.4341414477228676,
+          0.4485365824784232,
+          0.4934775979921936
+        ],
+        "exterior_span_min_median_max": [
+          6.500043790108137,
+          6.890870340278703,
+          6.999182601181139
+        ],
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 73
+      }
+    },
+    "first_examples": {
+      "linear_inner_rescue": {
+        "center": 4268,
+        "cell": 0,
+        "code": 120,
+        "prefix": "8c039bcd4a8df5fa4eaf36ae8ee08cdc45111e92fd08567f15d716a128f67043",
+        "points": [
+          [
+            -13.169620561256046,
+            1.0
+          ],
+          [
+            -13.151373761062827,
+            -0.1372979486329815
+          ],
+          [
+            -13.140096618357488,
+            -0.8891074623222389
+          ],
+          [
+            -13.116211246811597,
+            0.4814655653816309
+          ],
+          [
+            -13.06280193236715,
+            1.0
+          ]
+        ],
+        "native": -13.136286553879485,
+        "v": -13.138433230292321,
+        "native_y": -0.8568882391442258,
+        "v_y": -1.0,
+        "native_gap": 0.11089253767776108,
+        "v_gap": 0.0,
+        "initial_short": 1.5923581030593328,
+        "long": 5.152979066022509,
+        "span": 6.745337169081842,
+        "shape": [
+          0.7255135322048085,
+          0.39797075004143717,
+          0.8607190964586374,
+          0.05544626883888054,
+          0.14563033808205209,
+          0.9349293601534503,
+          1.1102230246251565e-16,
+          1.1102230246251565e-16,
+          0.06105013985913033,
+          0.5396126078816266
+        ]
+      },
+      "linear_exterior_only": {
+        "center": 1427,
+        "cell": 0,
+        "code": 120,
+        "prefix": "c229c391ff9b8a5449125983c438e420ae590bf35f37e150186b0474e4dee036",
+        "points": [
+          [
+            -13.169620561256046,
+            1.0
+          ],
+          [
+            -13.140096618357488,
+            -0.45822852088639365
+          ],
+          [
+            -13.136200931360609,
+            -0.7179409873449885
+          ],
+          [
+            -13.116211246811599,
+            0.05058662394566715
+          ],
+          [
+            -13.06280193236715,
+            1.0
+          ]
+        ],
+        "native": -13.130574259953825,
+        "v": -13.131970046170784,
+        "native_y": -0.9069475855360878,
+        "v_y": -1.0,
+        "native_gap": 0.09305241446391221,
+        "v_gap": 0.0,
+        "initial_short": 1.5923581030593323,
+        "long": 5.152979066022507,
+        "span": 6.7453371690818384,
+        "shape": [
+          0.44735390618881815,
+          0.1511765935918267,
+          0.5766931509647388,
+          0.14102950632750577,
+          0.26664264068821086,
+          0.7408708209621908,
+          5.551115123125783e-17,
+          5.551115123125783e-17,
+          0.05843686434921855,
+          0.44326263066680677
+        ]
+      },
+      "ripple_parent_strict_wins": {
+        "center": 2382522,
+        "cell": 4,
+        "code": 114,
+        "prefix": "b183590daaaeb4df67e91840003d24426161908648a0732f927cdfd7995132f9",
+        "points": [
+          [
+            -13.169620561256046,
+            1.0
+          ],
+          [
+            -13.140096618357488,
+            -0.4499922369453582
+          ],
+          [
+            -13.13458758997241,
+            -0.8503953974475799
+          ],
+          [
+            -13.116211246811597,
+            -0.0776810539020927
+          ],
+          [
+            -13.06280193236715,
+            1.0
+          ]
+        ],
+        "native": -13.129776476798773,
+        "v": -13.130715192182112,
+        "native_y": -0.9999693844499425,
+        "v_y": -0.9629246556596754,
+        "native_gap": 3.061555005745564e-05,
+        "v_gap": 0.037075344340324556,
+        "initial_short": 1.628653209282942,
+        "long": 5.270432497012681,
+        "span": 6.899085706295623,
+        "shape": [
+          0.41759417722901976,
+          0.2163878925847602,
+          0.5785453333766595,
+          0.1320220846611467,
+          0.2776200049427488,
+          0.6757232055265138,
+          3.6748382115091325e-14,
+          5.551115123125783e-17,
+          0.03930084912168261,
+          0.44883131987275615
+        ]
+      }
+    },
+    "inner_formula_audit": {
+      "checked": 21324,
+      "missing": 0,
+      "max_absolute_error": 2.220446049250313e-16
+    }
+  },
+  "confirm-b": {
+    "groups": {
+      "linear_well/all": {
+        "cases": 20707,
+        "inner_fraction_min_median_max": [
+          0.44326263066680666,
+          0.5396126078816141,
+          0.5572841376011338
+        ],
+        "exterior_span_min_median_max": [
+          6.745337169081809,
+          6.745337169081841,
+          6.7453371690818456
+        ],
+        "both": 14853,
+        "inner_only": 0,
+        "exterior_only": 5854,
+        "neither": 0
+      },
+      "linear_well/strict_gain_for_v": {
+        "cases": 20666,
+        "inner_fraction_min_median_max": [
+          0.44326263066680666,
+          0.5396126078816141,
+          0.5572841376011338
+        ],
+        "exterior_span_min_median_max": [
+          6.745337169081809,
+          6.745337169081841,
+          6.7453371690818456
+        ],
+        "both": 14812,
+        "inner_only": 0,
+        "exterior_only": 5854,
+        "neither": 0
+      },
+      "linear_well/either_loss_for_v": {
+        "cases": 0,
+        "inner_fraction_min_median_max": null,
+        "exterior_span_min_median_max": null,
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 0
+      },
+      "quadratic_well/all": {
+        "cases": 0,
+        "inner_fraction_min_median_max": null,
+        "exterior_span_min_median_max": null,
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 0
+      },
+      "quadratic_well/strict_gain_for_v": {
+        "cases": 0,
+        "inner_fraction_min_median_max": null,
+        "exterior_span_min_median_max": null,
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 0
+      },
+      "quadratic_well/either_loss_for_v": {
+        "cases": 0,
+        "inner_fraction_min_median_max": null,
+        "exterior_span_min_median_max": null,
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 0
+      },
+      "ripple_decoy/all": {
+        "cases": 587,
+        "inner_fraction_min_median_max": [
+          0.4342771614793604,
+          0.4898246339363097,
+          0.49596785141206295
+        ],
+        "exterior_span_min_median_max": [
+          6.503635532597104,
+          6.890016675351601,
+          6.999679452263102
+        ],
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 4,
+        "neither": 583
+      },
+      "ripple_decoy/strict_gain_for_v": {
+        "cases": 0,
+        "inner_fraction_min_median_max": null,
+        "exterior_span_min_median_max": null,
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 0
+      },
+      "ripple_decoy/either_loss_for_v": {
+        "cases": 87,
+        "inner_fraction_min_median_max": [
+          0.4346715358437043,
+          0.45004616170696443,
+          0.49382810705829217
+        ],
+        "exterior_span_min_median_max": [
+          6.514082663310387,
+          6.921685775384495,
+          6.999264562991855
+        ],
+        "both": 0,
+        "inner_only": 0,
+        "exterior_only": 0,
+        "neither": 87
+      }
+    },
+    "first_examples": {
+      "linear_inner_rescue": {
+        "center": 1338,
+        "cell": 0,
+        "code": 120,
+        "prefix": "5b115b08dd8a75d510cdb733f99650aeb2af5827fc2c793017c491ef93a392d3",
+        "points": [
+          [
+            -13.169620561256046,
+            1.0
+          ],
+          [
+            -13.140096618357488,
+            0.3263096844633302
+          ],
+          [
+            -13.116211246811599,
+            -0.7339515814040567
+          ],
+          [
+            -13.105832146605275,
+            -0.04201156764915004
+          ],
+          [
+            -13.06280193236715,
+            1.0
+          ]
+        ],
+        "native": -13.121306117813255,
+        "v": -13.120201973090538,
+        "native_y": -0.9263903518188575,
+        "v_y": -1.0,
+        "native_gap": 0.07360964818114246,
+        "v_gap": 0.0,
+        "initial_short": 1.5923581030593326,
+        "long": 5.1529790660225085,
+        "span": 6.745337169081842,
+        "shape": [
+          0.6114710913720248,
+          0.3990538266325825,
+          0.6658434832154838,
+          0.13302420929797165,
+          0.34227659793853044,
+          0.3632371762836481,
+          0.0,
+          1.1102230246251565e-16,
+          0.032224186343881064,
+          0.5331790773030503
+        ]
+      },
+      "linear_exterior_only": {
+        "center": 16444,
+        "cell": 0,
+        "code": 120,
+        "prefix": "dd404be1b06076b3b994769d234d1097cc0e1bc70e9b456e41b23659f664437a",
+        "points": [
+          [
+            -13.169620561256046,
+            1.0
+          ],
+          [
+            -13.140096618357488,
+            -0.4451709426318331
+          ],
+          [
+            -13.135957424735562,
+            -0.7211171840935624
+          ],
+          [
+            -13.116211246811599,
+            0.0375290456911066
+          ],
+          [
+            -13.06280193236715,
+            1.0
+          ]
+        ],
+        "native": -13.130450610420432,
+        "v": -13.131774182496965,
+        "native_y": -0.9117618615644668,
+        "v_y": -1.0,
+        "native_gap": 0.08823813843553319,
+        "v_gap": 0.0,
+        "initial_short": 1.5923581030593323,
+        "long": 5.152979066022507,
+        "span": 6.745337169081838,
+        "shape": [
+          0.44078708689682566,
+          0.1603297230496587,
+          0.5762985368910356,
+          0.13944140795321874,
+          0.27030986008347435,
+          0.734236758754058,
+          1.6653345369377346e-16,
+          5.551115123125783e-17,
+          0.05541350169035794,
+          0.44326263066680677
+        ]
+      },
+      "ripple_parent_strict_wins": {
+        "center": 13606012,
+        "cell": 4,
+        "code": 114,
+        "prefix": "f5c73b4f0258eae6fb6c1925f1d2ec0cb946edc5c15e76f1701e3b9a8cded53e",
+        "points": [
+          [
+            -13.169620561256046,
+            1.0
+          ],
+          [
+            -13.140096618357488,
+            -0.45423094781091156
+          ],
+          [
+            -13.134633206248182,
+            -0.851612972577486
+          ],
+          [
+            -13.116211246811597,
+            -0.07733576694206333
+          ],
+          [
+            -13.06280193236715,
+            1.0
+          ]
+        ],
+        "native": -13.129795959037974,
+        "v": -13.130744806814834,
+        "native_y": -0.9995997288429533,
+        "v_y": -0.9707102912933582,
+        "native_gap": 0.00040027115704666105,
+        "v_gap": 0.029289708706641826,
+        "initial_short": 1.627882555080745,
+        "long": 5.267938607627225,
+        "span": 6.89582116270797,
+        "shape": [
+          0.41816363198061407,
+          0.21461397746280098,
+          0.5778516995726439,
+          0.13250490143250643,
+          0.277325508255307,
+          0.6771965994905671,
+          3.291811268013481e-14,
+          2.7755575615628914e-17,
+          0.039725058286650516,
+          0.448714237675907
+        ]
+      }
+    },
+    "inner_formula_audit": {
+      "checked": 21294,
+      "missing": 0,
+      "max_absolute_error": 2.220446049250313e-16
+    }
+  }
+}
