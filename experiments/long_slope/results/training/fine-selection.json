@@ -1,0 +1,60 @@
+{
+  "rule": {
+    "low": 3481,
+    "high": 3587
+  },
+  "candidates": 8390657,
+  "qualified": 163059,
+  "effects": {
+    "linear_well/confirm-a": {
+      "strict_saved": 2284,
+      "strict_lost": 0,
+      "coarse_saved": 2235,
+      "coarse_lost": 0
+    },
+    "linear_well/confirm-b": {
+      "strict_saved": 2344,
+      "strict_lost": 0,
+      "coarse_saved": 2298,
+      "coarse_lost": 0
+    },
+    "quadratic_well/confirm-a": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "quadratic_well/confirm-b": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "ripple_decoy/confirm-a": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 0,
+      "coarse_lost": 0
+    },
+    "ripple_decoy/confirm-b": {
+      "strict_saved": 0,
+      "strict_lost": 0,
+      "coarse_saved": 1,
+      "coarse_lost": 0
+    }
+  },
+  "development_envelope": [
+    6.615966291102901e-15,
+    6.65613609542419e-15
+  ],
+  "coarse_selection_sha256": "2562c1be809fde0abb5aa16c7e7190f01712c2373b4e4c88fab6bdef159fd057",
+  "files": {
+    "fine-bins.csv": "9d8cd83a60ed07c7fd34dc94ac99582ecdd9bc697ad61e0f2e9d9eb179a947df",
+    "fine-frontier.csv": "b2fd81737ae85304002307515460d3ecac0529ff4b8ac7ea3208da24251b9597"
+  },
+  "sources": {
+    "FINE_PROTOCOL.md": "eab1fe81b27755784a64036f1f75473e1e3b705228460448526bdfc64f8230f5",
+    "fine.py": "07fa6fee1ac2b848106788bb1f778afa6964a9701419ce6f072d99df65edf389",
+    "fine_training.py": "a46a30f24669073343418c1405f52abb510a1ecdbd0dc02d888a4ea29b79fdb1"
+  }
+}
