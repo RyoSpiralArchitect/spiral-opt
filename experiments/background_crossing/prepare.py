@@ -26,12 +26,13 @@ def prepare(out, marker=None):
     before = len(seen)
     assert before == 515_442_624
     lock = Path(__file__).with_name("results") / "selection.json"
+    guarded=lock.with_name("guard-selection.json")
     if marker:
         print("Registry verified; waiting for public lock", flush=True)
         while not marker.exists():
             time.sleep(3)
-        assert marker.read_text().split()[1] == sha(lock)
-    assert lock.is_file()
+        assert marker.read_text().split()[1:3] == [sha(lock),sha(guarded)]
+    assert lock.is_file() and guarded.is_file()
     out.mkdir(exist_ok=True, parents=True)
     panels = {}
     for p, (count, seed) in design.PANELS.items():
