@@ -1,8 +1,9 @@
+import json
 import math
 import unittest
 
 from experiments import flank_reopen
-from experiments.measured_v import design, geometry, run
+from experiments.measured_v import HERE, design, geometry, minimize, run
 
 
 # First occurrences in a development prefix, with the six parameters used by the callback.
@@ -76,3 +77,11 @@ class MeasuredVTests(unittest.TestCase):
                 self.assertEqual((rejected["full"], rejected["half"]), (.7, .7))
         with self.assertRaises(ValueError):
             run(576, abs, (-1, 1), budget=255)
+
+    def test_published_adoption_runs_the_recorded_policy(self):
+        rule = json.loads((HERE / "results/adoption.json").read_text())["rule"]
+        objective = lambda x: abs(x - .3)
+        actual = minimize(objective, (-16, 16), capture=True)
+        expected = run(rule, objective, (-16, 16), capture=True)
+        self.assertEqual(actual, expected)
+        self.assertEqual(len(actual["observations"]), 256)
