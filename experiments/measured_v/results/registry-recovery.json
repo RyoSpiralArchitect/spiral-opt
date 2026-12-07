@@ -1,0 +1,20 @@
+{
+  "stage": "Parameter generation before any fresh optimizer solve",
+  "failure": "OSError: [Errno 122] Disk quota exceeded",
+  "original_log_sha256": "dae618c010afc70dc0a257972c1274f20d041cb722cbfbd3e4bd1755f879cac6",
+  "recovery": "Recreated the same parameter stream in a separate storage area using the fixed seeds, registry and selection.",
+  "streams": {
+    "confirm-a": {
+      "preserved_bytes": 1526726656,
+      "preserved_sha256": "1859f4af5486d4eac430dd6ede0fec58855e2e3a04483d230be2bc480cdcd4d0",
+      "reproduced_prefix": true,
+      "complete": true
+    },
+    "confirm-b": {
+      "preserved_bytes": 160555008,
+      "preserved_sha256": "264a7201e05c8c266a517b4021d6267314856bd36a0409422d5f5fad7e361e03",
+      "reproduced_prefix": true,
+      "complete": false
+    }
+  }
+}

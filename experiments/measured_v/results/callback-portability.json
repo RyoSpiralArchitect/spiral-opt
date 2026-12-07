@@ -1,0 +1,162 @@
+{
+  "panel": "previous confirm-a, development group 0",
+  "rules": [
+    576,
+    568,
+    575
+  ],
+  "cases": 13824,
+  "original_mac_check": {
+    "exit_code": 1,
+    "failed_check": "group commitment",
+    "all_case_words_matched_before_failure": true
+  },
+  "mac": {
+    "cases": 13824,
+    "paid_callback_calls": 28311552,
+    "group": "8bff33faf3c4418178c729193a86d016248797603d24356597881f57cb876791",
+    "native_group": "4a60ef7d8fae87345006331f71d903d36ab3b82216fc315386a69b2f7ff1a887",
+    "all_words_match": true,
+    "extra_counts_match": true,
+    "table_sha256": "1632312f8bbad57891f72b6068ce17aef4b5f376a2d97260d084ca1b7074d5d5"
+  },
+  "linux": {
+    "cases": 13824,
+    "paid_callback_calls": 28311552,
+    "group": "4a60ef7d8fae87345006331f71d903d36ab3b82216fc315386a69b2f7ff1a887",
+    "native_group": "4a60ef7d8fae87345006331f71d903d36ab3b82216fc315386a69b2f7ff1a887",
+    "all_words_match": true,
+    "extra_counts_match": true,
+    "table_sha256": "ab301f1b35c8d37f57f403d3200fe16c22ef4ffa9fac9a542873a50eb6439fa8"
+  },
+  "differences": {
+    "differing_cases": {
+      "case_commitment": 291,
+      "diagnostic_x": 2,
+      "diagnostic_y": 289,
+      "diagnostic_decision": 3,
+      "outcome_word": 0,
+      "extra_distinct_old": 0,
+      "extra_old": 0,
+      "extra_probe": 0
+    },
+    "first_case_by_field_and_family": {
+      "x2": [
+        7,
+        23
+      ],
+      "y2": [
+        0,
+        16
+      ],
+      "y0": [
+        44,
+        18
+      ],
+      "y1": [
+        44,
+        20
+      ]
+    }
+  },
+  "examples": {
+    "0-16": {
+      "first_y_difference": {
+        "call": 48,
+        "mac": {
+          "x": "-0x1.16e115062efecp+3",
+          "y": "-0x1.2b23716307ca4p-8",
+          "component": "well",
+          "exponential": "0x1.57f91a003ed6ap-110",
+          "sine": "0x1.eee0104415b54p-2"
+        },
+        "linux": {
+          "x": "-0x1.16e115062efecp+3",
+          "y": "-0x1.2b23716307cacp-8",
+          "component": "well",
+          "exponential": "0x1.57f91a003ed6ap-110",
+          "sine": "0x1.eee0104415b53p-2"
+        },
+        "ulp_difference": 8.0
+      }
+    },
+    "7-23": {
+      "first_x_difference": {
+        "call": 215,
+        "mac": {
+          "x": "0x1.da2717519a399p+0",
+          "y": "-0x1.fbd09ab59fcafp-1",
+          "component": "well",
+          "exponential": "0x1.092ede3d827fbp-5",
+          "sine": "-0x1.b71b3bb7ed672p-3"
+        },
+        "linux": {
+          "x": "0x1.da2717519a39ap+0",
+          "y": "-0x1.fbd09ab59fcccp-1",
+          "component": "well",
+          "exponential": "0x1.092ede3d827f7p-5",
+          "sine": "-0x1.b71b3bb7ed08ep-3"
+        },
+        "ulp_difference": -1.0
+      },
+      "first_y_difference": {
+        "call": 214,
+        "mac": {
+          "x": "0x1.dcb5f30fdd8ebp+0",
+          "y": "-0x1.722d5a0b5510cp-1",
+          "component": "well",
+          "exponential": "0x1.ff0ae8017715fp-6",
+          "sine": "0x1.fad9d48259fd4p-1"
+        },
+        "linux": {
+          "x": "0x1.dcb5f30fdd8ebp+0",
+          "y": "-0x1.722d5a0b5510dp-1",
+          "component": "well",
+          "exponential": "0x1.ff0ae8017715fp-6",
+          "sine": "0x1.fad9d48259fd3p-1"
+        },
+        "ulp_difference": 1.0
+      }
+    },
+    "44-18": {
+      "first_y_difference": {
+        "call": 90,
+        "mac": {
+          "x": "-0x1.177f61b352dc4p+1",
+          "y": "0x1.2fa88500abafep-1",
+          "component": "competitor",
+          "exponential": "0x1.16710ec0b3726p-7",
+          "sine": "0x0.0p+0"
+        },
+        "linux": {
+          "x": "-0x1.177f61b352dc4p+1",
+          "y": "0x1.2fa88500abaffp-1",
+          "component": "competitor",
+          "exponential": "0x1.16710ec0b3726p-7",
+          "sine": "0x0.0p+0"
+        },
+        "ulp_difference": -1.0
+      }
+    },
+    "44-20": {
+      "first_y_difference": {
+        "call": 90,
+        "mac": {
+          "x": "-0x1.177f61b352dc4p+1",
+          "y": "0x1.2fa88500abafep-1",
+          "component": "competitor",
+          "exponential": "0x1.16710ec0b3726p-7",
+          "sine": "0x0.0p+0"
+        },
+        "linux": {
+          "x": "-0x1.177f61b352dc4p+1",
+          "y": "0x1.2fa88500abaffp-1",
+          "component": "competitor",
+          "exponential": "0x1.16710ec0b3726p-7",
+          "sine": "0x0.0p+0"
+        },
+        "ulp_difference": -1.0
+      }
+    }
+  }
+}

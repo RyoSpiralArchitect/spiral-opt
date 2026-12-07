@@ -112,3 +112,18 @@ Each `.codes` stream holds one little-endian 32-bit outcome word per center and 
 Each `.groups` record binds 256 centers. It contains the 32-byte ordered commitment followed by three little-endian unsigned 32-bit counts for distinct old final points, extra previous-study endpoints and extra early-probe or correction endpoints. Each center binds its original parameters, all original paid pairs, early geometry, probe ordinate, candidate positions and distinct counterfactual observations. The comparison shares identical calls across policies and pays separately for each diagnostic endpoint. Every single optimizer run keeps its 256-call budget. [Native comparison](measure.cpp) · [Genuine callback reconstruction](reference.py)
 
 Challenge queries use eight bytes for the little-endian center index, slot, parent grade, old V grade and a zero byte. The corresponding `.cases` record appends the four-byte outcome. The residual diagnostics explicitly evaluate the old candidate to define the missed-success population. The supplemental shared-probe replay uses the value already observed at call 255 when both coordinates coincide. Its reported counterfactual calls are separate from each solver's budget. [Historical extraction](challenge.py) · [Residual replay](residuals.py) · [Shared probe](shared_probe.py)
+
+## Compare the actual callback across operating systems
+
+The development check uses the first 256 centers of preceding panel A. On each machine run the following from the same source revision using that machine's Python. The parameter file may contain the entire preceding A panel or just the first 26,624 bytes. Both scanners require every case word to agree with the released development data. They also write the locally reconstructed commitment and hashes of each diagnostic's actual ordered coordinates, ordinates and decisions.
+
+```sh
+python3 -S -B -m experiments.measured_v.callback_portability scan "$work/dev" "$previous/confirm-a.params" linux.rows linux.json --workers 2
+# On the Mac use its Python and distinct output names.
+python3 -S -B -m experiments.measured_v.callback_portability scan "$work/dev" "$previous/confirm-a.params" mac.rows mac.json --workers 3
+# Place both tables on one machine for comparison.
+python3 -S -B -m experiments.measured_v.callback_portability compare mac.rows linux.rows differences.json
+python3 -S -B -m experiments.measured_v.callback_portability example "$previous/confirm-a.params" 7 23 example.json
+```
+
+The [observed portability check](results/callback-portability.json) includes the first failed Mac group comparison and representative binary64 differences. The compact word and the full trace commitment verify different properties. The canonical native generation and full repeat use the recorded Linux numerical environment.
