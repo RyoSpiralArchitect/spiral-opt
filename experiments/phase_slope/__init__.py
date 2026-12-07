@@ -8,7 +8,7 @@ from experiments.affine_finish import solver as finish
 from experiments.allocation_sweep import relief
 from experiments.gate_correction import solver as gate
 from experiments.long_slope import geometry, lock
-from experiments.phase_slope.design import BUDGET, PHASE_TICKS, accepts_raw
+from experiments.phase_slope.design import BUDGET, PHASE_TICKS, RAW_HIGH, RAW_LOW, accepts_raw
 
 MODES = ("native", "v", "exterior", "fine", "raw")
 
@@ -94,7 +94,9 @@ def run(mode, fun, bounds, budget=BUDGET, phase=0., capture=False):
         if len(paid)==BUDGET-1:
             raise finish._LastOffer(x)
         return pay(x)
-    decision = dict(phase=phase, mode=mode, offer=None)
+    decision = dict(phase=tick/4, mode=mode, budget=budget, bounds=bounds,
+                    previous_selection_sha256=lock.DIGEST,
+                    raw_window_inclusive=(RAW_LOW.hex(), RAW_HIGH.hex()), offer=None)
     try:
         phase_native(tick)(gate_correction.LOCKED_RULE,ask,bounds,budget)
     except finish._LastOffer as last:
