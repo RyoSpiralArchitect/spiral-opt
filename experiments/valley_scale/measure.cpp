@@ -147,4 +147,5 @@ int main(int argc,char** argv) {
         else if(std::string(argv[1])=="fresh" && argc==7) fresh(argv[2],argv[3],argv[4],std::stoul(argv[5]));
         else throw std::invalid_argument("mode or arity");
     } catch(const std::exception& e) {std::cerr<<e.what()<<"\n";return 1;}
+    return 0;
 }

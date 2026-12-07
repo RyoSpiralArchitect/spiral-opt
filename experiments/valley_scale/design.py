@@ -13,7 +13,11 @@ CELLS = tuple((*case, .4) for case in product((2, *NEW_TICKS), range(3), WIDTHS)
 PANELS = {"confirm-a": (8_388_608, 202612072101), "confirm-b": (8_388_608, 202612072102)}
 RADII = tuple(2. ** -i for i in (46, 36, 26, 18, 12, 8, 4))
 
-def objective(p, family, width, depth):
+def panel_cells(panel):
+    return CELLS[-6:] if panel.startswith("challenge-") else CELLS
+
+
+def objective(p, family, width, depth, changed_background=False):
     c, _, d, scale, weight, frequency = p[:6]
     def fun(x):
         u = (x - c) / width
@@ -23,5 +27,10 @@ def objective(p, family, width, depth):
             well = u * u - 1.
         else:
             well = u * u - 1. + weight * math.sin(frequency * u) ** 2
-        return min(1. - math.exp(-x*x), ((x-d) / scale) ** 2 - depth, well)
+        background = 1. - math.exp(-x*x)
+        if changed_background and abs(x) < 1.:
+            z = x*x
+            h = 1.-z
+            background += .05*z*z*h*h*h
+        return min(background, ((x-d) / scale) ** 2 - depth, well)
     return fun

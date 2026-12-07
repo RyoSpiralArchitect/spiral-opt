@@ -37,7 +37,7 @@ def inherited():
     return text[:begin]+body+text[end:]
 
 
-def build(target):
+def build(target, anchors=False):
     target = target.resolve()
     target.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=target.parent) as temp:
@@ -48,8 +48,23 @@ def build(target):
             if other.is_dir() and other.name != "phase_slope":
                 (experiments/other.name).symlink_to(other, target_is_directory=True)
         shutil.copyfile(PREVIOUS/"build.py", folder/"build.py")
-        (folder/"inherited.hpp").write_text(inherited())
-        shutil.copyfile(HERE/"measure.cpp", folder/"measure.cpp")
+        header = inherited()
+        source = (HERE/"measure.cpp").read_text()
+        if anchors:
+            shutil.copyfile(HERE/"shoulder.hpp", folder/"shoulder.hpp")
+            header = header.replace("Result evaluate(", "bool changed_background=false;\nResult evaluate(")
+            original = "return std::min({1.-std::exp(-x*x),std::pow(t,2.)-depth,well});"
+            assert header.count(original) == 1
+            header = header.replace(original, """double bg=1.-std::exp(-x*x);
+        if(changed_background && std::abs(x)<1.) {
+            double z=x*x, h=1.-z;
+            bg+=.05*z*z*h*h*h;
+        }
+        return std::min({bg,std::pow(t,2.)-depth,well});""")
+            source = source.replace("const auto cells=[]", "auto cells=[]")
+            source = '#define main valley_scale_original_main\n' + source + '\n#undef main\n' + (HERE/"anchor_measure.cpp").read_text()
+        (folder/"inherited.hpp").write_text(header)
+        (folder/"measure.cpp").write_text(source)
         spec = importlib.util.spec_from_file_location("valley_scale_native_build", folder/"build.py")
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
@@ -59,4 +74,6 @@ def build(target):
 if __name__ == "__main__":
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("target", type=Path)
-    build(args.parse_args().target)
+    args.add_argument("--anchors", action="store_true")
+    opt=args.parse_args()
+    build(opt.target,opt.anchors)
