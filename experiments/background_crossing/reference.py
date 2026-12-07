@@ -69,7 +69,9 @@ def verify_case(raw,center,slot,historical=False):
             row+=struct.pack("<4B",win,actions,cats,0)
         features=struct.pack("<4d",*d["guard"])
         blob+=row+features+coords
-    blob+=struct.pack("<B",len(extras))+b"".join(PAIR.pack(x,y) for x,y in extras.items())
+    # The original callback stream is big-endian. The native extension appends
+    # each additional diagnostic endpoint as two little-endian binary64 values.
+    blob+=struct.pack("<B",len(extras))+b"".join(struct.pack("<dd",x,y) for x,y in extras.items())
     example=dict(center=center,slot=slot,parent_gap=parent["fun"]+true_depth,old_v_gap=vertex["fun"]+true_depth,
                  crossing_gap=selected["fun"]+true_depth,parent_x=d["incumbent"],selected_x=d["final_point"],
                  trace_sha256=selected["trace_sha256"])

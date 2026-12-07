@@ -1,0 +1,52 @@
+{
+  "first_check": "failed",
+  "original_scoring_commit": "3cf2ef37d79ffd6d8d329deff32ebcf65d4391e7",
+  "panel": "confirm-b",
+  "group": 49151,
+  "checked_cases": 13824,
+  "first_callback_digest": "6b77a976bcfaeb660a50f4245c5f5e35c1f2d3951180db152610aaf30eda30ef",
+  "native_digest": "e0f738ce58c4e17b6baf956413198ace9e357c51f5b58b41f90db30eff45885d",
+  "corrected_callback_digest": "e0f738ce58c4e17b6baf956413198ace9e357c51f5b58b41f90db30eff45885d",
+  "cases_with_different_bytes": [
+    {
+      "center": 12582766,
+      "slot": 20,
+      "identical_prefix_bytes": 4332,
+      "different_bytes": 32,
+      "additional_endpoints": [
+        [
+          -13.079842207055014,
+          -0.9418096759816837
+        ],
+        [
+          -13.079801199891808,
+          -0.9433816374910328
+        ]
+      ],
+      "callback_before_sha256": "4d2ba174be98a55a2c6eca0e284b30fe735c562c7989fa38f7a27352d16541a1",
+      "native_and_corrected_sha256": "42805b111abf68447ce49d897aac700d4b9183c25bd23e63232740ffd9c278f2"
+    },
+    {
+      "center": 12582766,
+      "slot": 23,
+      "identical_prefix_bytes": 4332,
+      "different_bytes": 32,
+      "additional_endpoints": [
+        [
+          -13.07710852981103,
+          -0.9986214369969288
+        ],
+        [
+          -13.077330484365428,
+          -0.9956140393323193
+        ]
+      ],
+      "callback_before_sha256": "3b4c3fa7481cad4ce1954276d9066cbcaaf82027bc79127530191190596245ed",
+      "native_and_corrected_sha256": "9201222935c37190ba6251b6bdb846de0f97aae1aac9bedaf08849313ce793bc"
+    }
+  ],
+  "correction": "Encode separately measured diagnostic (x, y) pairs in the native little-endian binary64 format. The common paid observations keep their original big-endian format.",
+  "measured_values_changed": 0,
+  "optimizer_coordinates_changed": 0,
+  "score_or_adoption_changed": false
+}
