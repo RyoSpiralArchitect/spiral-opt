@@ -1,0 +1,4452 @@
+{
+  "panel": "confirm-b",
+  "centers": 32768000,
+  "phase_specific_cases": 786432000,
+  "logical_evaluations_per_policy": 201326592000,
+  "shared_physical_evaluations": 202112726569,
+  "groups": 512000,
+  "group_hashes_sha256": "94aeb8a17d3bc5ca98691f82c7773902b47267aad41d9e2dba8c1491766f975e",
+  "eligible_rows": 933977,
+  "ledger_sha256": "aec33fdcf4be5509078fa149cbf9396bb4ed3509ce4d70602a57f3907e699111",
+  "slopes_sha256": "84edca60732ed93c6ad1afdbcf5c64516b7e3a461260dfb848eafefe9ecf14b7",
+  "phases": {
+    "0": {
+      "phase": 0.0,
+      "families": {
+        "linear_well": {
+          "cases": 65536000,
+          "eligible": 1466,
+          "distinct": 65525591,
+          "additional_V_offers": {
+            "fine": 1466,
+            "raw": 1466
+          },
+          "strict": {
+            "hits": {
+              "exterior": 47605443,
+              "fine": 47606906,
+              "raw": 47606906,
+              "native": 46964681,
+              "v": 47622150,
+              "curvature": 47606906
+            },
+            "residual": 1463,
+            "residual_eligible": 1463,
+            "recovered": {
+              "raw": 1463,
+              "fine": 1463
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 1463,
+                "lost": 0,
+                "net": 1463,
+                "center_squares": 1463,
+                "gain": 2.23236083984375e-05,
+                "ci99": [
+                  2.0820294670344864e-05,
+                  2.3826922126530138e-05
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 1463,
+                "lost": 0,
+                "net": 1463,
+                "center_squares": 1463,
+                "gain": 2.23236083984375e-05,
+                "ci99": [
+                  2.0820294670344864e-05,
+                  2.3826922126530138e-05
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 47607657,
+              "fine": 47609090,
+              "raw": 47609090,
+              "native": 47437787,
+              "v": 47622909,
+              "curvature": 47609090
+            },
+            "residual": 1433,
+            "residual_eligible": 1433,
+            "recovered": {
+              "raw": 1433,
+              "fine": 1433
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 1433,
+                "lost": 0,
+                "net": 1433,
+                "center_squares": 1433,
+                "gain": 2.18658447265625e-05,
+                "ci99": [
+                  2.0378023486586723e-05,
+                  2.335366596653828e-05
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 1433,
+                "lost": 0,
+                "net": 1433,
+                "center_squares": 1433,
+                "gain": 2.18658447265625e-05,
+                "ci99": [
+                  2.0378023486586723e-05,
+                  2.335366596653828e-05
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 1466,
+              "distinct": 32757591,
+              "additional_V_offers": {
+                "fine": 1466,
+                "raw": 1466
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 14837443,
+                  "fine": 14838906,
+                  "raw": 14838906,
+                  "native": 14196681,
+                  "v": 14854150,
+                  "curvature": 14838906
+                },
+                "residual": 1463,
+                "residual_eligible": 1463,
+                "recovered": {
+                  "raw": 1463,
+                  "fine": 1463
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 1463,
+                    "lost": 0,
+                    "net": 1463,
+                    "center_squares": 1463,
+                    "gain": 4.4647216796875e-05,
+                    "ci99": [
+                      4.164058934068973e-05,
+                      4.7653844253060276e-05
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 1463,
+                    "lost": 0,
+                    "net": 1463,
+                    "center_squares": 1463,
+                    "gain": 4.4647216796875e-05,
+                    "ci99": [
+                      4.164058934068973e-05,
+                      4.7653844253060276e-05
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 14839657,
+                  "fine": 14841090,
+                  "raw": 14841090,
+                  "native": 14669787,
+                  "v": 14854909,
+                  "curvature": 14841090
+                },
+                "residual": 1433,
+                "residual_eligible": 1433,
+                "recovered": {
+                  "raw": 1433,
+                  "fine": 1433
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 1433,
+                    "lost": 0,
+                    "net": 1433,
+                    "center_squares": 1433,
+                    "gain": 4.3731689453125e-05,
+                    "ci99": [
+                      4.0756046973173446e-05,
+                      4.670733193307656e-05
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 1433,
+                    "lost": 0,
+                    "net": 1433,
+                    "center_squares": 1433,
+                    "gain": 4.3731689453125e-05,
+                    "ci99": [
+                      4.0756046973173446e-05,
+                      4.670733193307656e-05
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 0,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 32768000,
+                  "fine": 32768000,
+                  "raw": 32768000,
+                  "native": 32768000,
+                  "v": 32768000,
+                  "curvature": 32768000
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 32768000,
+                  "fine": 32768000,
+                  "raw": 32768000,
+                  "native": 32768000,
+                  "v": 32768000,
+                  "curvature": 32768000
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 1466,
+              "outward_rises": 1466,
+              "min_p10_median_p90_max": [
+                6.635941796062606e-15,
+                6.635941796062609e-15,
+                6.635941796062609e-15,
+                6.63594179606261e-15,
+                6.6359417960626114e-15
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 1463,
+              "outward_rises": 1463,
+              "min_p10_median_p90_max": [
+                6.635941796062606e-15,
+                6.635941796062609e-15,
+                6.635941796062609e-15,
+                6.63594179606261e-15,
+                6.6359417960626114e-15
+              ]
+            },
+            "any_harm": {
+              "count": 0,
+              "outward_rises": 0,
+              "min_p10_median_p90_max": []
+            }
+          }
+        },
+        "quadratic_well": {
+          "cases": 65536000,
+          "eligible": 1622,
+          "distinct": 65498150,
+          "additional_V_offers": {
+            "fine": 0,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 43420859,
+              "fine": 43420859,
+              "raw": 43420859,
+              "native": 43427088,
+              "v": 43404107,
+              "curvature": 43407698
+            },
+            "residual": 0,
+            "residual_eligible": 0,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 43436375,
+              "fine": 43436375,
+              "raw": 43436375,
+              "native": 43439931,
+              "v": 43424168,
+              "curvature": 43426076
+            },
+            "residual": 0,
+            "residual_eligible": 0,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 1622,
+              "distinct": 32730150,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 10663768,
+                  "fine": 10663768,
+                  "raw": 10663768,
+                  "native": 10669997,
+                  "v": 10647016,
+                  "curvature": 10650607
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 10679284,
+                  "fine": 10679284,
+                  "raw": 10679284,
+                  "native": 10682840,
+                  "v": 10667077,
+                  "curvature": 10668985
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 0,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 32757091,
+                  "fine": 32757091,
+                  "raw": 32757091,
+                  "native": 32757091,
+                  "v": 32757091,
+                  "curvature": 32757091
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 32757091,
+                  "fine": 32757091,
+                  "raw": 32757091,
+                  "native": 32757091,
+                  "v": 32757091,
+                  "curvature": 32757091
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 1622,
+              "outward_rises": 1008,
+              "min_p10_median_p90_max": [
+                -1.7802510717248208e-13,
+                -1.7647968404476686e-13,
+                4.457434471729151e-15,
+                8.385179735878694,
+                58.61245526114583
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 0,
+              "outward_rises": 0,
+              "min_p10_median_p90_max": []
+            },
+            "any_harm": {
+              "count": 1198,
+              "outward_rises": 584,
+              "min_p10_median_p90_max": [
+                -1.7802510717248208e-13,
+                -1.7720127749005305e-13,
+                -1.590613138680103e-13,
+                6.876730883736081e-15,
+                7.391728180332229e-15
+              ]
+            }
+          }
+        },
+        "ripple_decoy": {
+          "cases": 65536000,
+          "eligible": 232629,
+          "distinct": 65497713,
+          "additional_V_offers": {
+            "fine": 6,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 41594222,
+              "fine": 41594222,
+              "raw": 41594222,
+              "native": 41583180,
+              "v": 41592764,
+              "curvature": 41592846
+            },
+            "residual": 3253,
+            "residual_eligible": 747,
+            "recovered": {
+              "raw": 0,
+              "fine": 1
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 1,
+                "lost": 1,
+                "net": 0,
+                "center_squares": 2,
+                "gain": 0.0,
+                "ci99": [
+                  -5.55843016208069e-08,
+                  5.55843016208069e-08
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 1,
+                "lost": 1,
+                "net": 0,
+                "center_squares": 2,
+                "gain": 0.0,
+                "ci99": [
+                  -5.55843016208069e-08,
+                  5.55843016208069e-08
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 41634507,
+              "fine": 41634507,
+              "raw": 41634507,
+              "native": 41629750,
+              "v": 41633405,
+              "curvature": 41633613
+            },
+            "residual": 2198,
+            "residual_eligible": 229,
+            "recovered": {
+              "raw": 0,
+              "fine": 1
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 1,
+                "lost": 1,
+                "net": 0,
+                "center_squares": 2,
+                "gain": 0.0,
+                "ci99": [
+                  -5.55843016208069e-08,
+                  5.55843016208069e-08
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 1,
+                "lost": 1,
+                "net": 0,
+                "center_squares": 2,
+                "gain": 0.0,
+                "ci99": [
+                  -5.55843016208069e-08,
+                  5.55843016208069e-08
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 146424,
+              "distinct": 32729713,
+              "additional_V_offers": {
+                "fine": 6,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 10226493,
+                  "fine": 10226493,
+                  "raw": 10226493,
+                  "native": 10215451,
+                  "v": 10225035,
+                  "curvature": 10225117
+                },
+                "residual": 3253,
+                "residual_eligible": 747,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 1
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 1,
+                    "lost": 1,
+                    "net": 0,
+                    "center_squares": 2,
+                    "gain": 0.0,
+                    "ci99": [
+                      -1.111686032416138e-07,
+                      1.111686032416138e-07
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 1,
+                    "lost": 1,
+                    "net": 0,
+                    "center_squares": 2,
+                    "gain": 0.0,
+                    "ci99": [
+                      -1.111686032416138e-07,
+                      1.111686032416138e-07
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 10266778,
+                  "fine": 10266778,
+                  "raw": 10266778,
+                  "native": 10262021,
+                  "v": 10265676,
+                  "curvature": 10265884
+                },
+                "residual": 2198,
+                "residual_eligible": 229,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 1
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 1,
+                    "lost": 1,
+                    "net": 0,
+                    "center_squares": 2,
+                    "gain": 0.0,
+                    "ci99": [
+                      -1.111686032416138e-07,
+                      1.111686032416138e-07
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 1,
+                    "lost": 1,
+                    "net": 0,
+                    "center_squares": 2,
+                    "gain": 0.0,
+                    "ci99": [
+                      -1.111686032416138e-07,
+                      1.111686032416138e-07
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 86205,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 31367729,
+                  "fine": 31367729,
+                  "raw": 31367729,
+                  "native": 31367729,
+                  "v": 31367729,
+                  "curvature": 31367729
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 31367729,
+                  "fine": 31367729,
+                  "raw": 31367729,
+                  "native": 31367729,
+                  "v": 31367729,
+                  "curvature": 31367729
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 232629,
+              "outward_rises": 231832,
+              "min_p10_median_p90_max": [
+                -0.051795940528900526,
+                12.447453900482532,
+                35.220277374786946,
+                67.84479492248056,
+                264.9265174182574
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 747,
+              "outward_rises": 682,
+              "min_p10_median_p90_max": [
+                -0.0009634385125293828,
+                4.4012259480782235e-15,
+                0.8993244643339844,
+                1.2035354851285223,
+                1.7298298176878186
+              ]
+            },
+            "any_harm": {
+              "count": 1368,
+              "outward_rises": 1299,
+              "min_p10_median_p90_max": [
+                -0.0014197708495956992,
+                4.741370925406486e-15,
+                1.2565976002156716,
+                1.8507483812986212,
+                4.711936874802356
+              ]
+            }
+          }
+        }
+      },
+      "criteria": {
+        "strict_linear_ci_above_zero": true,
+        "zero_lost_vs_exterior": true,
+        "retains_fine_strict_linear": true
+      },
+      "passed": true
+    },
+    "-1": {
+      "phase": -0.25,
+      "families": {
+        "linear_well": {
+          "cases": 65536000,
+          "eligible": 1102,
+          "distinct": 65525749,
+          "additional_V_offers": {
+            "fine": 0,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 47569943,
+              "fine": 47569943,
+              "raw": 47569943,
+              "native": 46880228,
+              "v": 47585891,
+              "curvature": 47571044
+            },
+            "residual": 1101,
+            "residual_eligible": 1101,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 47572129,
+              "fine": 47572129,
+              "raw": 47572129,
+              "native": 47389351,
+              "v": 47586694,
+              "curvature": 47573213
+            },
+            "residual": 1084,
+            "residual_eligible": 1084,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 1102,
+              "distinct": 32757749,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 14801943,
+                  "fine": 14801943,
+                  "raw": 14801943,
+                  "native": 14112228,
+                  "v": 14817891,
+                  "curvature": 14803044
+                },
+                "residual": 1101,
+                "residual_eligible": 1101,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 14804129,
+                  "fine": 14804129,
+                  "raw": 14804129,
+                  "native": 14621351,
+                  "v": 14818694,
+                  "curvature": 14805213
+                },
+                "residual": 1084,
+                "residual_eligible": 1084,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 0,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 32768000,
+                  "fine": 32768000,
+                  "raw": 32768000,
+                  "native": 32768000,
+                  "v": 32768000,
+                  "curvature": 32768000
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 32768000,
+                  "fine": 32768000,
+                  "raw": 32768000,
+                  "native": 32768000,
+                  "v": 32768000,
+                  "curvature": 32768000
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 1102,
+              "outward_rises": 231,
+              "min_p10_median_p90_max": [
+                -2.6065462288560816e-13,
+                -2.6065462288560816e-13,
+                -2.606546228856081e-13,
+                1.009395692030952e-14,
+                1.0093956920309524e-14
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 1101,
+              "outward_rises": 231,
+              "min_p10_median_p90_max": [
+                -2.6065462288560816e-13,
+                -2.6065462288560816e-13,
+                -2.606546228856081e-13,
+                1.009395692030952e-14,
+                1.0093956920309524e-14
+              ]
+            },
+            "any_harm": {
+              "count": 0,
+              "outward_rises": 0,
+              "min_p10_median_p90_max": []
+            }
+          }
+        },
+        "quadratic_well": {
+          "cases": 65536000,
+          "eligible": 748,
+          "distinct": 65498156,
+          "additional_V_offers": {
+            "fine": 14,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 43387176,
+              "fine": 43387176,
+              "raw": 43387176,
+              "native": 43393705,
+              "v": 43371393,
+              "curvature": 43374662
+            },
+            "residual": 0,
+            "residual_eligible": 0,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 43402699,
+              "fine": 43402699,
+              "raw": 43402699,
+              "native": 43406245,
+              "v": 43391439,
+              "curvature": 43393056
+            },
+            "residual": 0,
+            "residual_eligible": 0,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 748,
+              "distinct": 32730156,
+              "additional_V_offers": {
+                "fine": 14,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 10630357,
+                  "fine": 10630357,
+                  "raw": 10630357,
+                  "native": 10636886,
+                  "v": 10614574,
+                  "curvature": 10617843
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 10645880,
+                  "fine": 10645880,
+                  "raw": 10645880,
+                  "native": 10649426,
+                  "v": 10634620,
+                  "curvature": 10636237
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 0,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 32756819,
+                  "fine": 32756819,
+                  "raw": 32756819,
+                  "native": 32756819,
+                  "v": 32756819,
+                  "curvature": 32756819
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 32756819,
+                  "fine": 32756819,
+                  "raw": 32756819,
+                  "native": 32756819,
+                  "v": 32756819,
+                  "curvature": 32756819
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 748,
+              "outward_rises": 294,
+              "min_p10_median_p90_max": [
+                -2.644686308521392e-13,
+                -2.450684006404182e-13,
+                -2.2972249329447746e-13,
+                8.425631626643423,
+                68.48464939181837
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 0,
+              "outward_rises": 0,
+              "min_p10_median_p90_max": []
+            },
+            "any_harm": {
+              "count": 205,
+              "outward_rises": 98,
+              "min_p10_median_p90_max": [
+                -2.644686308521392e-13,
+                -2.632895627042748e-13,
+                -2.3652247707446553e-13,
+                1.0579587673479294e-14,
+                1.1258890118255398e-14
+              ]
+            }
+          }
+        },
+        "ripple_decoy": {
+          "cases": 65536000,
+          "eligible": 230890,
+          "distinct": 65497955,
+          "additional_V_offers": {
+            "fine": 2,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 41552794,
+              "fine": 41552794,
+              "raw": 41552794,
+              "native": 41542871,
+              "v": 41550996,
+              "curvature": 41551068
+            },
+            "residual": 3154,
+            "residual_eligible": 609,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 41595892,
+              "fine": 41595892,
+              "raw": 41595892,
+              "native": 41591251,
+              "v": 41594747,
+              "curvature": 41594921
+            },
+            "residual": 2137,
+            "residual_eligible": 155,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 145735,
+              "distinct": 32729955,
+              "additional_V_offers": {
+                "fine": 2,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 10190665,
+                  "fine": 10190665,
+                  "raw": 10190665,
+                  "native": 10180742,
+                  "v": 10188867,
+                  "curvature": 10188939
+                },
+                "residual": 3154,
+                "residual_eligible": 609,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 10233763,
+                  "fine": 10233763,
+                  "raw": 10233763,
+                  "native": 10229122,
+                  "v": 10232618,
+                  "curvature": 10232792
+                },
+                "residual": 2137,
+                "residual_eligible": 155,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 85155,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 31362129,
+                  "fine": 31362129,
+                  "raw": 31362129,
+                  "native": 31362129,
+                  "v": 31362129,
+                  "curvature": 31362129
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 31362129,
+                  "fine": 31362129,
+                  "raw": 31362129,
+                  "native": 31362129,
+                  "v": 31362129,
+                  "curvature": 31362129
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 230890,
+              "outward_rises": 229996,
+              "min_p10_median_p90_max": [
+                -0.04347041384119143,
+                12.365169606479954,
+                35.001476074348695,
+                67.3088120452303,
+                323.3032611015542
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 609,
+              "outward_rises": 572,
+              "min_p10_median_p90_max": [
+                -0.001007001666494786,
+                0.00021592324161845186,
+                0.9285505652321904,
+                1.213314611502823,
+                1.7165850249100623
+              ]
+            },
+            "any_harm": {
+              "count": 1267,
+              "outward_rises": 1234,
+              "min_p10_median_p90_max": [
+                -0.025354907004120093,
+                0.8901634544107971,
+                1.3846359039262466,
+                3.021368736721023,
+                4.606236182754038
+              ]
+            }
+          }
+        }
+      },
+      "criteria": {
+        "strict_linear_ci_above_zero": false,
+        "zero_lost_vs_exterior": true,
+        "retains_fine_strict_linear": true
+      },
+      "passed": false
+    },
+    "1": {
+      "phase": 0.25,
+      "families": {
+        "linear_well": {
+          "cases": 65536000,
+          "eligible": 1099,
+          "distinct": 65526770,
+          "additional_V_offers": {
+            "fine": 0,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 47566367,
+              "fine": 47566367,
+              "raw": 47566367,
+              "native": 46876161,
+              "v": 47582243,
+              "curvature": 47567464
+            },
+            "residual": 1097,
+            "residual_eligible": 1097,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 47568607,
+              "fine": 47568607,
+              "raw": 47568607,
+              "native": 47385947,
+              "v": 47582992,
+              "curvature": 47569671
+            },
+            "residual": 1064,
+            "residual_eligible": 1064,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 1099,
+              "distinct": 32758770,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 14798367,
+                  "fine": 14798367,
+                  "raw": 14798367,
+                  "native": 14108161,
+                  "v": 14814243,
+                  "curvature": 14799464
+                },
+                "residual": 1097,
+                "residual_eligible": 1097,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 14800607,
+                  "fine": 14800607,
+                  "raw": 14800607,
+                  "native": 14617947,
+                  "v": 14814992,
+                  "curvature": 14801671
+                },
+                "residual": 1064,
+                "residual_eligible": 1064,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 0,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 32768000,
+                  "fine": 32768000,
+                  "raw": 32768000,
+                  "native": 32768000,
+                  "v": 32768000,
+                  "curvature": 32768000
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 32768000,
+                  "fine": 32768000,
+                  "raw": 32768000,
+                  "native": 32768000,
+                  "v": 32768000,
+                  "curvature": 32768000
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 1099,
+              "outward_rises": 246,
+              "min_p10_median_p90_max": [
+                -1.1774487634896805e-13,
+                -1.1774487634896805e-13,
+                -1.1774487634896802e-13,
+                4.341371012683817e-15,
+                4.3413710126838196e-15
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 1097,
+              "outward_rises": 246,
+              "min_p10_median_p90_max": [
+                -1.1774487634896805e-13,
+                -1.1774487634896805e-13,
+                -1.1774487634896802e-13,
+                4.341371012683817e-15,
+                4.3413710126838196e-15
+              ]
+            },
+            "any_harm": {
+              "count": 0,
+              "outward_rises": 0,
+              "min_p10_median_p90_max": []
+            }
+          }
+        },
+        "quadratic_well": {
+          "cases": 65536000,
+          "eligible": 753,
+          "distinct": 65499021,
+          "additional_V_offers": {
+            "fine": 0,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 43382708,
+              "fine": 43382708,
+              "raw": 43382708,
+              "native": 43389001,
+              "v": 43366788,
+              "curvature": 43370021
+            },
+            "residual": 0,
+            "residual_eligible": 0,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 43398114,
+              "fine": 43398114,
+              "raw": 43398114,
+              "native": 43401577,
+              "v": 43386807,
+              "curvature": 43388348
+            },
+            "residual": 0,
+            "residual_eligible": 0,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 753,
+              "distinct": 32731021,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 10626518,
+                  "fine": 10626518,
+                  "raw": 10626518,
+                  "native": 10632811,
+                  "v": 10610598,
+                  "curvature": 10613831
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 10641924,
+                  "fine": 10641924,
+                  "raw": 10641924,
+                  "native": 10645387,
+                  "v": 10630617,
+                  "curvature": 10632158
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 0,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 32756190,
+                  "fine": 32756190,
+                  "raw": 32756190,
+                  "native": 32756190,
+                  "v": 32756190,
+                  "curvature": 32756190
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 32756190,
+                  "fine": 32756190,
+                  "raw": 32756190,
+                  "native": 32756190,
+                  "v": 32756190,
+                  "curvature": 32756190
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 753,
+              "outward_rises": 284,
+              "min_p10_median_p90_max": [
+                -1.1946797438139586e-13,
+                -1.1077198099129048e-13,
+                -1.0514510505987052e-13,
+                8.429161261554357,
+                68.04077824110229
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 0,
+              "outward_rises": 0,
+              "min_p10_median_p90_max": []
+            },
+            "any_harm": {
+              "count": 198,
+              "outward_rises": 95,
+              "min_p10_median_p90_max": [
+                -1.1946797438139586e-13,
+                -1.1903419328347117e-13,
+                -1.0726098944135059e-13,
+                4.489762672393695e-15,
+                4.801986851348634e-15
+              ]
+            }
+          }
+        },
+        "ripple_decoy": {
+          "cases": 65536000,
+          "eligible": 230303,
+          "distinct": 65498719,
+          "additional_V_offers": {
+            "fine": 0,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 41548661,
+              "fine": 41548661,
+              "raw": 41548661,
+              "native": 41538712,
+              "v": 41546746,
+              "curvature": 41546832
+            },
+            "residual": 3256,
+            "residual_eligible": 635,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 41591641,
+              "fine": 41591641,
+              "raw": 41591641,
+              "native": 41586818,
+              "v": 41590448,
+              "curvature": 41590641
+            },
+            "residual": 2206,
+            "residual_eligible": 162,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 144945,
+              "distinct": 32730719,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 10186986,
+                  "fine": 10186986,
+                  "raw": 10186986,
+                  "native": 10177037,
+                  "v": 10185071,
+                  "curvature": 10185157
+                },
+                "residual": 3256,
+                "residual_eligible": 635,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 10229966,
+                  "fine": 10229966,
+                  "raw": 10229966,
+                  "native": 10225143,
+                  "v": 10228773,
+                  "curvature": 10228966
+                },
+                "residual": 2206,
+                "residual_eligible": 162,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 85358,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 31361675,
+                  "fine": 31361675,
+                  "raw": 31361675,
+                  "native": 31361675,
+                  "v": 31361675,
+                  "curvature": 31361675
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 31361675,
+                  "fine": 31361675,
+                  "raw": 31361675,
+                  "native": 31361675,
+                  "v": 31361675,
+                  "curvature": 31361675
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 230303,
+              "outward_rises": 229539,
+              "min_p10_median_p90_max": [
+                -0.044098738360954216,
+                12.350763826136145,
+                35.054519224843396,
+                67.45930018739936,
+                286.0880853953078
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 635,
+              "outward_rises": 606,
+              "min_p10_median_p90_max": [
+                -0.0012837027031587188,
+                0.0003521666666355686,
+                0.9287464292873068,
+                1.2157084343467337,
+                1.635970612034427
+              ]
+            },
+            "any_harm": {
+              "count": 1331,
+              "outward_rises": 1301,
+              "min_p10_median_p90_max": [
+                -0.0013387338349524682,
+                0.9132910172504619,
+                1.3999398255267947,
+                3.043212993626115,
+                4.804632563940159
+              ]
+            }
+          }
+        }
+      },
+      "criteria": {
+        "strict_linear_ci_above_zero": false,
+        "zero_lost_vs_exterior": true,
+        "retains_fine_strict_linear": true
+      },
+      "passed": false
+    },
+    "2": {
+      "phase": 0.5,
+      "families": {
+        "linear_well": {
+          "cases": 65536000,
+          "eligible": 1130,
+          "distinct": 65531950,
+          "additional_V_offers": {
+            "fine": 0,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 47566531,
+              "fine": 47566531,
+              "raw": 47566531,
+              "native": 46884432,
+              "v": 47582510,
+              "curvature": 47567660
+            },
+            "residual": 1129,
+            "residual_eligible": 1129,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 47568759,
+              "fine": 47568759,
+              "raw": 47568759,
+              "native": 47387081,
+              "v": 47583304,
+              "curvature": 47569862
+            },
+            "residual": 1103,
+            "residual_eligible": 1103,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 1130,
+              "distinct": 32763950,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 14798531,
+                  "fine": 14798531,
+                  "raw": 14798531,
+                  "native": 14116432,
+                  "v": 14814510,
+                  "curvature": 14799660
+                },
+                "residual": 1129,
+                "residual_eligible": 1129,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 14800759,
+                  "fine": 14800759,
+                  "raw": 14800759,
+                  "native": 14619081,
+                  "v": 14815304,
+                  "curvature": 14801862
+                },
+                "residual": 1103,
+                "residual_eligible": 1103,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 0,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 32768000,
+                  "fine": 32768000,
+                  "raw": 32768000,
+                  "native": 32768000,
+                  "v": 32768000,
+                  "curvature": 32768000
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 32768000,
+                  "fine": 32768000,
+                  "raw": 32768000,
+                  "native": 32768000,
+                  "v": 32768000,
+                  "curvature": 32768000
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 1130,
+              "outward_rises": 247,
+              "min_p10_median_p90_max": [
+                -7.878026356267187e-14,
+                -7.878026356267187e-14,
+                -7.878026356267184e-14,
+                2.833202422669588e-15,
+                2.8332024226695892e-15
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 1129,
+              "outward_rises": 247,
+              "min_p10_median_p90_max": [
+                -7.878026356267187e-14,
+                -7.878026356267187e-14,
+                -7.878026356267184e-14,
+                2.833202422669588e-15,
+                2.8332024226695892e-15
+              ]
+            },
+            "any_harm": {
+              "count": 0,
+              "outward_rises": 0,
+              "min_p10_median_p90_max": []
+            }
+          }
+        },
+        "quadratic_well": {
+          "cases": 65536000,
+          "eligible": 789,
+          "distinct": 65518032,
+          "additional_V_offers": {
+            "fine": 0,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 43370096,
+              "fine": 43370096,
+              "raw": 43370096,
+              "native": 43376561,
+              "v": 43354267,
+              "curvature": 43357524
+            },
+            "residual": 0,
+            "residual_eligible": 0,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 43385569,
+              "fine": 43385569,
+              "raw": 43385569,
+              "native": 43389105,
+              "v": 43374248,
+              "curvature": 43375791
+            },
+            "residual": 0,
+            "residual_eligible": 0,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 789,
+              "distinct": 32750032,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 10624688,
+                  "fine": 10624688,
+                  "raw": 10624688,
+                  "native": 10631153,
+                  "v": 10608859,
+                  "curvature": 10612116
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 10640161,
+                  "fine": 10640161,
+                  "raw": 10640161,
+                  "native": 10643697,
+                  "v": 10628840,
+                  "curvature": 10630383
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 0,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 32745408,
+                  "fine": 32745408,
+                  "raw": 32745408,
+                  "native": 32745408,
+                  "v": 32745408,
+                  "curvature": 32745408
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 32745408,
+                  "fine": 32745408,
+                  "raw": 32745408,
+                  "native": 32745408,
+                  "v": 32745408,
+                  "curvature": 32745408
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 789,
+              "outward_rises": 320,
+              "min_p10_median_p90_max": [
+                -7.99345686872054e-14,
+                -7.406995316534423e-14,
+                -6.793465077735062e-14,
+                8.429291013265532,
+                68.60433312778576
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 0,
+              "outward_rises": 0,
+              "min_p10_median_p90_max": []
+            },
+            "any_harm": {
+              "count": 216,
+              "outward_rises": 102,
+              "min_p10_median_p90_max": [
+                -7.99345686872054e-14,
+                -7.937402849479204e-14,
+                -7.15774902661601e-14,
+                2.9251019610040075e-15,
+                3.1480589772576062e-15
+              ]
+            }
+          }
+        },
+        "ripple_decoy": {
+          "cases": 65536000,
+          "eligible": 231446,
+          "distinct": 65516763,
+          "additional_V_offers": {
+            "fine": 0,
+            "raw": 0
+          },
+          "strict": {
+            "hits": {
+              "exterior": 41540810,
+              "fine": 41540810,
+              "raw": 41540810,
+              "native": 41530758,
+              "v": 41538869,
+              "curvature": 41538947
+            },
+            "residual": 3176,
+            "residual_eligible": 641,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "coarse": {
+            "hits": {
+              "exterior": 41583620,
+              "fine": 41583620,
+              "raw": 41583620,
+              "native": 41578949,
+              "v": 41582411,
+              "curvature": 41582606
+            },
+            "residual": 2101,
+            "residual_eligible": 174,
+            "recovered": {
+              "raw": 0,
+              "fine": 0
+            },
+            "comparisons": {
+              "raw_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "fine_vs_exterior": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "raw_vs_fine": {
+                "saved": 0,
+                "lost": 0,
+                "net": 0,
+                "center_squares": 0,
+                "gain": 0.0,
+                "ci99": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          },
+          "widths": {
+            "0.015": {
+              "cases": 32768000,
+              "eligible": 145105,
+              "distinct": 32748763,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 10186327,
+                  "fine": 10186327,
+                  "raw": 10186327,
+                  "native": 10176275,
+                  "v": 10184386,
+                  "curvature": 10184464
+                },
+                "residual": 3176,
+                "residual_eligible": 641,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 10229137,
+                  "fine": 10229137,
+                  "raw": 10229137,
+                  "native": 10224466,
+                  "v": 10227928,
+                  "curvature": 10228123
+                },
+                "residual": 2101,
+                "residual_eligible": 174,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            },
+            "0.06": {
+              "cases": 32768000,
+              "eligible": 86341,
+              "distinct": 32768000,
+              "additional_V_offers": {
+                "fine": 0,
+                "raw": 0
+              },
+              "strict": {
+                "hits": {
+                  "exterior": 31354483,
+                  "fine": 31354483,
+                  "raw": 31354483,
+                  "native": 31354483,
+                  "v": 31354483,
+                  "curvature": 31354483
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              },
+              "coarse": {
+                "hits": {
+                  "exterior": 31354483,
+                  "fine": 31354483,
+                  "raw": 31354483,
+                  "native": 31354483,
+                  "v": 31354483,
+                  "curvature": 31354483
+                },
+                "residual": 0,
+                "residual_eligible": 0,
+                "recovered": {
+                  "raw": 0,
+                  "fine": 0
+                },
+                "comparisons": {
+                  "raw_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "fine_vs_exterior": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "raw_vs_fine": {
+                    "saved": 0,
+                    "lost": 0,
+                    "net": 0,
+                    "center_squares": 0,
+                    "gain": 0.0,
+                    "ci99": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "raw_ratios": {
+            "all": {
+              "count": 231446,
+              "outward_rises": 230695,
+              "min_p10_median_p90_max": [
+                -0.048249639814396804,
+                12.450827290675974,
+                35.09167655079289,
+                67.65689984604066,
+                248.40316875538014
+              ]
+            },
+            "strict_V_opportunities": {
+              "count": 641,
+              "outward_rises": 611,
+              "min_p10_median_p90_max": [
+                -0.0014972539504714945,
+                0.2720364169905226,
+                0.9155628499381304,
+                1.182007491563402,
+                1.6874600857976043
+              ]
+            },
+            "any_harm": {
+              "count": 1354,
+              "outward_rises": 1313,
+              "min_p10_median_p90_max": [
+                -0.020404016935523375,
+                0.8344983323297457,
+                1.4005109454821802,
+                3.027227154034791,
+                4.73450435843472
+              ]
+            }
+          }
+        }
+      },
+      "criteria": {
+        "strict_linear_ci_above_zero": false,
+        "zero_lost_vs_exterior": true,
+        "retains_fine_strict_linear": true
+      },
+      "passed": false
+    }
+  },
+  "phase_zero_replication": true,
+  "primary_shifted_phases_passed": false
+}
