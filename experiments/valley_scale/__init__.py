@@ -1,6 +1,8 @@
 """Use a frozen valley-scale branch for the last of 256 paid objective calls."""
 import hashlib
+import json
 import math
+from pathlib import Path
 from experiments import phase_slope
 from experiments.affine_finish import solver as finish
 from experiments.gate_correction import LOCKED_RULE
@@ -67,3 +69,9 @@ def run(mode, fun, bounds, budget=256, phase=.125, capture=False):
     if capture:
         result["observations"] = paid
     return result
+
+
+def minimize(fun, bounds, budget=256, phase=.125, capture=False):
+    """Run the policy that passed the two prospectively tested panels at this budget."""
+    outcome = json.loads(Path(__file__).with_name("results").joinpath("adoption.json").read_text())
+    return run(outcome["policy"], fun, bounds, budget, phase, capture)
