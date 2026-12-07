@@ -2,7 +2,7 @@
 from pathlib import Path
 import numpy as np
 
-from experiments.background_crossing import design
+from experiments.background_crossing import design, guards
 
 MODEL=np.dtype([("window","u1"),("actions","u1"),("cats","u1"),("pad","u1")])
 ROW=np.dtype([("center","<u4"),("slot","u1"),("parent","u1"),("vertex","u1"),("pad","u1"),("models",MODEL,6)])
@@ -31,10 +31,30 @@ def choose(rows,rule):
 
 
 def observations(rows,rule,primary):
-    cats,use=choose(rows,rule)
+    return summarize(rows,*choose(rows,rule),primary)
+
+
+def summarize(rows,cats,use,primary):
     pc=rows["parent"]
     witness=primary & (pc<2) & (rows["vertex"]>=2)
     return dict(witness=int(witness.sum()),recovered=int((witness&(cats>=2)).sum()),
                 witness_ultra=int((witness&(cats>=3)).sum()),primary_strict=int((primary&(pc<2)&(cats>=2)).sum()),
                 all_coarse=int(((pc<1)&(cats>=1)).sum()),switches=int(use.sum()),
                 strict_lost=int(((pc>=2)&(cats<2)).sum()),coarse_lost=int(((pc>=1)&(cats<1)).sum()))
+
+def guard_values(path,rows):
+    feature=np.fromfile(path,dtype="<f8").reshape(-1,4)
+    assert len(feature)==len(rows) and np.isfinite(feature).all()
+    return feature
+
+
+def choose_id(rows,feature,idx):
+    if idx<len(design.RULES):
+        return choose(rows,design.RULES[idx])
+    g=guards.RULES[idx-(len(design.RULES)-1)]
+    linear,quad,smooth,span=feature.T
+    ok=(linear>=0)&(linear<=guards.TOLERANCES[g.tolerance])
+    if g.veto: ok &= (quad if g.veto==1 else smooth)>2.**-12
+    if g.span: ok &= span>=0 if g.span==1 else (span>=8)&(span<(9. if g.span==2 else 8.5))
+    cat,use=choose(rows,design.Rule(0,0,g.window,g.point))
+    return np.where(ok,cat,rows["parent"]),ok&use

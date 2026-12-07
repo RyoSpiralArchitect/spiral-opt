@@ -6,13 +6,13 @@ from pathlib import Path
 
 from experiments import flank_reopen as parent
 from experiments.affine_finish import solver as finish
-from experiments.background_crossing import design, geometry
+from experiments.background_crossing import design, geometry, guards
 
 HERE=Path(__file__).resolve().parent
 
 
 def locked():
-    return json.loads((HERE/"results/selection.json").read_text())["winner"]
+    return json.loads((HERE/"results/guard-selection.json").read_text())["candidate"]
 
 
 def describe(points,bounds,native):
@@ -22,12 +22,17 @@ def describe(points,bounds,native):
     incumbent=old["vertex"] if use_v else native
     eligible=previous["status"]==4 and not use_v
     choices=geometry.proposals(points,native,old["vertex"]) if eligible else ()
-    return dict(previous=previous,incumbent=incumbent,incumbent_v=use_v,eligible=eligible,models=choices)
+    proof=guards.features(points,old["vertex"],choices[0],previous["geometry"]) if eligible else ()
+    return dict(guard=proof,previous=previous,incumbent=incumbent,incumbent_v=use_v,eligible=eligible,models=choices)
 
 
 def coordinate(rule,decision):
     if rule and decision["eligible"]:
-        window,points=decision["models"][rule.side*3+rule.ladder]
+        if isinstance(rule,guards.Guard):
+            if not guards.supports(rule,decision["guard"]): return decision["incumbent"]
+            window,points=decision["models"][0]
+        else:
+            window,points=decision["models"][rule.side*3+rule.ladder]
         if window<=rule.window:
             return points[rule.point]
     return decision["incumbent"]
@@ -35,8 +40,9 @@ def coordinate(rule,decision):
 
 def run(rule,fun,bounds,budget=256,phase=.125,capture=False):
     if rule=="selected": rule=locked()
+    if rule=="diagnostic": rule=json.loads((HERE/"results/guard-selection.json").read_text())["diagnostic"]
     if rule=="parent": rule=0
-    if type(rule) is not int or not 0<=rule<len(design.RULES):
+    if type(rule) is not int or not 0<=rule<len(design.RULES)+len(guards.RULES)-1:
         raise ValueError("unknown crossing rule")
     if type(budget) is not int or budget!=256 or phase*8 not in design.parent.previous.TICKS:
         raise ValueError("expected a registered scout phase and 256 evaluations")
@@ -55,7 +61,8 @@ def run(rule,fun,bounds,budget=256,phase=.125,capture=False):
         parent.phase_slope.phase_native(phase*4)(parent.LOCKED_RULE,prefix,bounds,budget)
     except finish._LastOffer as last:
         d=describe(dict(paid),bounds,last.args[0])
-        x=coordinate(design.RULES[rule],d)
+        policy=design.RULES[rule] if rule<len(design.RULES) else guards.RULES[rule-(len(design.RULES)-1)]
+        x=coordinate(policy,d)
         choice.update(d,final_point=x)
         pay(x)
     trace=b"".join(finish.PAIR.pack(x,y) for x,y in paid)

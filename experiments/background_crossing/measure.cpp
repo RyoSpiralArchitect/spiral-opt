@@ -46,7 +46,7 @@ double value(const Params& p,const Cell& c,double x) {
     return std::min({bg,std::pow(t,2.)-c.competitor,well});
 }
 
-struct ResultCase {CrossingRow row{}; Counts counts{}; bool eligible=false; uint8_t source=0;};
+struct ResultCase {CrossingRow row{}; Counts counts{}; GuardFeatures guard{}; bool eligible=false; uint8_t source=0;};
 ResultCase compare(const Params& p,uint32_t id,uint8_t slot,const Cell& c,Bytes& paid,Bytes* stream) {
     landscape=shape(p[0],c.regime);
     auto r=evaluate(p,id,c.phase,2*c.family,paid,c.width,c.competitor,c.central);
@@ -87,8 +87,9 @@ ResultCase compare(const Params& p,uint32_t id,uint8_t slot,const Cell& c,Bytes&
             }
             out.row.models[i]=model;
         }
+        out.guard=guard_features(paid,vertex.x,props[0],r.geometry);
         if (stream) {
-            append_val(*stream,out.row);
+            append_val(*stream,out.row);append_val(*stream,out.guard);
             for (const auto& proposal:props) append(*stream,proposal.coordinates.data(),3*sizeof(double));
         }
     }
@@ -104,11 +105,11 @@ ResultCase compare(const Params& p,uint32_t id,uint8_t slot,const Cell& c,Bytes&
 void history(const char* params,const char* queries,const std::string& out) {
     std::ifstream f(params,std::ios::binary),q(queries,std::ios::binary);
     require(f.good() && q.good() && fs::file_size(queries)%sizeof(Query)==0,"bad historical file");
-    std::ofstream target(out+".rows.pending",std::ios::binary);
+    std::ofstream target(out+".rows.pending",std::ios::binary),guards(out+".guards.pending",std::ios::binary);
     std::vector<Query> batch(1024);
     while (q.read(reinterpret_cast<char*>(batch.data()),batch.size()*sizeof(Query)) || q.gcount()) {
         int n=q.gcount()/sizeof(Query);
-        std::vector<Params> cases(n);std::vector<CrossingRow> rows(n);
+        std::vector<Params> cases(n);std::vector<CrossingRow> rows(n);std::vector<GuardFeatures> features(n);
         for (int i=0;i<n;++i) {
             f.seekg(uint64_t(batch[i].center)*sizeof(Params));
             f.read(reinterpret_cast<char*>(cases[i].data()),sizeof(Params));require(f.good(),"historical parameter read");
@@ -118,14 +119,16 @@ void history(const char* params,const char* queries,const std::string& out) {
             const auto& key=batch[i];Bytes paid;
             auto res=compare(cases[i],key.center,key.slot,old_cells.at(key.slot),paid,nullptr);
             require(res.eligible && key.code==res.source && key.status==4 && key.pad==0,"incumbent replay mismatch");
-            rows[i]=res.row;
+            rows[i]=res.row;features[i]=res.guard;
         }
+        guards.write(reinterpret_cast<const char*>(features.data()),features.size()*sizeof(GuardFeatures));
         target.write(reinterpret_cast<const char*>(rows.data()),rows.size()*sizeof(CrossingRow));
     }
-    target.close();require(target.good(),"historical output");fs::rename(out+".rows.pending",out+".rows");
+    target.close();guards.close();require(target.good() && guards.good(),"historical output");
+    for(const char* e:{".rows",".guards"}) fs::rename(out+e+".pending",out+e);
 }
 
-struct CenterData {Digest digest{}; Totals totals{}; std::vector<CrossingRow> rows;};
+struct CenterData {Digest digest{}; Totals totals{}; std::vector<CrossingRow> rows; std::vector<GuardFeatures> guards;};
 CenterData center(const Params& p,uint32_t id) {
     Bytes paid,trace;trace.reserve(slots*4300);paid.reserve(4500);
     append(trace,center_tag,sizeof(center_tag));append(trace,p.data(),sizeof(p));
@@ -133,7 +136,7 @@ CenterData center(const Params& p,uint32_t id) {
     for (uint8_t slot=0;slot<slots;++slot) {
         auto result=compare(p,id,slot,fresh_cells[slot],paid,&trace);
         out.totals[slot]=result.counts;
-        if (result.eligible) out.rows.push_back(result.row);
+        if (result.eligible) {out.rows.push_back(result.row);out.guards.push_back(result.guard);}
     }
     SHA256(trace.data(),trace.size(),out.digest.data());
     return out;
@@ -141,7 +144,7 @@ CenterData center(const Params& p,uint32_t id) {
 
 void fresh(const std::string& panel,const char* params,const std::string& out,uint32_t count) {
     require(count && count%group_size==0 && uint64_t(count)*sizeof(Params)<=fs::file_size(params),"bad fresh range");
-    std::ifstream f(params,std::ios::binary);std::ofstream groups(out+".groups.pending",std::ios::binary),rows(out+".rows.pending",std::ios::binary);
+    std::ifstream f(params,std::ios::binary);std::ofstream groups(out+".groups.pending",std::ios::binary),rows(out+".rows.pending",std::ios::binary),guards(out+".guards.pending",std::ios::binary);
     std::array<Params,group_size> p;
     for (uint32_t start=0;start<count;start+=group_size) {
         f.read(reinterpret_cast<char*>(p.data()),sizeof(p));require(f.good(),"fresh parameter read");
@@ -154,11 +157,12 @@ void fresh(const std::string& panel,const char* params,const std::string& out,ui
             append(hashes,item.digest.data(),item.digest.size());
             for (int s=0;s<slots;++s) for(int j=0;j<metrics;++j) totals[s][j]+=item.totals[s][j];
             for(const auto& row:item.rows) put(rows,row);
+            for(const auto& g:item.guards) put(guards,g);
         }
         Digest dg;SHA256(hashes.data(),hashes.size(),dg.data());put(groups,dg);put(groups,totals);
     }
-    groups.close();rows.close();require(groups.good() && rows.good(),"fresh output");
-    for (const char* e:{".rows",".groups"}) fs::rename(out+e+".pending",out+e);
+    groups.close();rows.close();guards.close();require(groups.good() && rows.good() && guards.good(),"fresh output");
+    for (const char* e:{".rows",".groups",".guards"}) fs::rename(out+e+".pending",out+e);
 }
 
 int main(int argc,char** argv) {

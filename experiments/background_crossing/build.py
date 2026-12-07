@@ -24,7 +24,7 @@ def build(target):
     target.parent.mkdir(exist_ok=True, parents=True)
     upstream = (parent.HERE/"measure.cpp").read_text()
     helpers = upstream[upstream.index("uint32_t evidence("):upstream.index("struct CenterRecord")]
-    source = '#include "inherited.hpp"\n' + helpers + (HERE/"crossing.hpp").read_text() + (HERE/"measure.cpp").read_text()
+    source = '#include "inherited.hpp"\n' + helpers + (HERE/"crossing.hpp").read_text() + (HERE/"guard.hpp").read_text() + (HERE/"measure.cpp").read_text()
     with TemporaryDirectory(dir=target.parent) as temp:
         experiments = Path(temp)/"experiments"
         here = experiments/"flank_reopen"
