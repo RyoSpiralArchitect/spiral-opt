@@ -1,0 +1,120 @@
+{
+  "policy": "integrated",
+  "scope": "Opt-in 256-evaluation optimizer on the registered synthetic one-dimensional populations.",
+  "generations": {
+    "selected": {
+      "gates": {
+        "confirm-a": {
+          "known+2": true,
+          "new-3": true,
+          "new+1": true,
+          "new+3": true,
+          "shoulder+1": false
+        },
+        "confirm-b": {
+          "known+2": true,
+          "new-3": true,
+          "new+1": true,
+          "new+3": true,
+          "shoulder+1": false
+        },
+        "challenge-a": {
+          "deformed+1": false
+        },
+        "challenge-b": {
+          "deformed+1": false
+        }
+      },
+      "new_grids_and_competitor": false,
+      "deformed_background": false,
+      "passed": false
+    },
+    "anchor": {
+      "gates": {
+        "confirm-a": {
+          "known+2": false,
+          "new-3": true,
+          "new+1": true,
+          "new+3": true,
+          "shoulder+1": true
+        },
+        "confirm-b": {
+          "known+2": false,
+          "new-3": true,
+          "new+1": true,
+          "new+3": true,
+          "shoulder+1": true
+        },
+        "challenge-a": {
+          "deformed+1": false
+        },
+        "challenge-b": {
+          "deformed+1": false
+        }
+      },
+      "new_grids_and_competitor": true,
+      "deformed_background": false,
+      "passed": false
+    },
+    "shoulder": {
+      "gates": {
+        "confirm-a": {
+          "known+2": true,
+          "new-3": true,
+          "new+1": true,
+          "new+3": true,
+          "shoulder+1": true
+        },
+        "confirm-b": {
+          "known+2": true,
+          "new-3": true,
+          "new+1": true,
+          "new+3": true,
+          "shoulder+1": true
+        },
+        "challenge-a": {
+          "deformed+1": true
+        },
+        "challenge-b": {
+          "deformed+1": true
+        }
+      },
+      "new_grids_and_competitor": true,
+      "deformed_background": true,
+      "passed": true
+    },
+    "integrated": {
+      "gates": {
+        "confirm-a": {
+          "known+2": true,
+          "new-3": true,
+          "new+1": true,
+          "new+3": true,
+          "shoulder+1": true
+        },
+        "confirm-b": {
+          "known+2": true,
+          "new-3": true,
+          "new+1": true,
+          "new+3": true,
+          "shoulder+1": true
+        },
+        "challenge-a": {
+          "deformed+1": true
+        },
+        "challenge-b": {
+          "deformed+1": true
+        }
+      },
+      "new_grids_and_competitor": true,
+      "deformed_background": true,
+      "passed": true
+    }
+  },
+  "scores_sha256": {
+    "confirm-a": "c139c2db9b1f8f2333b300406f522018e27a8849423b710e99ceae944ce9177e",
+    "confirm-b": "d4e6432d44e5adb427f59720df05bdb73651c973979481bdc664776614454b81",
+    "challenge-a": "d80ce621f79836c751cf3a49b0113b6ceb8f3634167e6d98b0cb21b704deb46c",
+    "challenge-b": "1e8612935f513212e13161761ed3392358d1c5fa82bd256c1e9f07addf3b1c7f"
+  }
+}

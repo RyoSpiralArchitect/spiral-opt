@@ -1,6 +1,6 @@
 import math
 import unittest
-from experiments.valley_scale import anchors, design, rules, run, shoulder
+from experiments.valley_scale import anchors, design, minimize, rules, run, shoulder
 
 # Previously published straight-V witness, old A center 103953 on the −1/4 grid.
 P=(5.343369630060762,-1.,-11.296408489750213,.8170775450154953,.12212401091286137,6.658546461585764,2.4547858471079915,0.,0.,0.,1.,0.,1.)
@@ -49,3 +49,11 @@ class ValleyScaleTests(unittest.TestCase):
     def test_unknown_grid_and_overbudget(self):
         with self.assertRaises(ValueError): run("integrated",lambda x:x*x,(-1.,1.),phase=.375,budget=257)
         with self.assertRaises(ValueError): run("integrated",lambda x:x*x,(-1.,1.),phase=.3)
+
+    def test_public_entry_runs_the_recorded_policy(self):
+        obj=design.objective(P,0,.0125,.25)
+        result=minimize(obj,(-16.,16.))
+        mode=result["decision"]["mode"]
+        self.assertIn(mode,("exterior","integrated"))
+        self.assertEqual(result["physical"],256)
+        self.assertEqual(result["trace_sha256"],run(mode,obj,(-16.,16.),phase=.125)["trace_sha256"])
