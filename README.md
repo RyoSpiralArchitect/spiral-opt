@@ -181,3 +181,10 @@ repeats and batch results. This is a host-specific implementation experiment.
 No fresh optimizer-quality score is claimed because every compared logical
 trajectory is identical. Tests and source hashes are evidence within their scope,
 not a formal equivalence proof. Do not infer cross-platform wall-time guarantees.
+
+## License
+
+Copyright 2026 Ryo Higa and the Spiral Opt contributors.
+
+Licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE)
+for attribution. Separately installed dependencies retain their own licenses.
