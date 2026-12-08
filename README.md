@@ -1,8 +1,41 @@
-# Spiral Opt v0.18: compact terminal replay
+# Spiral Opt
 
-Single-file bounded 1D research optimizer and explicit experimental local APIs.
-Read REPORT.md and DECISIONS.md for the measured adoption decision. This adds a
-new opt-in API; every v0.17 public API and its old code remains unchanged.
+Bounded one-dimensional optimization with preserved comparisons, paid evaluation
+records and explicit experimental policies. Licensed under [Apache-2.0](LICENSE).
+
+## Choose an entry point
+
+| Purpose | Entry point | Scope and dependencies |
+| --- | --- | --- |
+| Use the currently adopted experimental final-point rule in one file | `spiral_vfinish.minimize` | Frozen flank-reopen rule 119; budget 256 and registered scout phases; Python standard library only |
+| Use the independent grid/bracket solver | `spiral_bracket.minimize_bracket_1d` | Finite bounded 1D objectives, at least 256 requests; Python standard library only |
+| Compare parabolic refinement schedules | `spiral_refine_schedule.run_schedule` | Requires `spiral_refine.py`; Python standard library only |
+| Reproduce v0.18 and compare raw-value/session replay | `spiral_opt.minimize_compact_terminal_1d` | Original monolith; NumPy and SciPy |
+
+### Copy the adopted experimental solver
+
+Copy `spiral_vfinish.py`, `LICENSE` and `NOTICE` into your project. No experiment
+directory, selection JSON, previous project directory or third-party package is
+needed by this entry point.
+
+```python
+from spiral_vfinish import minimize
+
+result = minimize(lambda x: abs(x - 0.7), (-16, 16), budget=256, phase=0.125)
+print(result["x"], result["fun"], result["physical"])
+```
+
+The numerical path is frozen at the adopted **flank-reopen rule 119**. The later
+`background_crossing` and `measured_v` studies retained that incumbent; their
+rejected candidates are available in `experiments/` for comparison. This extraction
+does not establish a new quality result or a global-optimality certificate. Its
+measured adoption scope remains the registered synthetic 1D populations. The
+budget is an upper bound: very narrow floating-point intervals can stop earlier.
+See [the standalone contract and provenance](docs/standalone_vfinish.md) for the
+accepted phases, trace-parity checks and update procedure.
+
+The original v0.18 conclusions remain in [REPORT.md](REPORT.md) and
+[DECISIONS.md](DECISIONS.md). Its numerical APIs and defaults are preserved.
 
 ## Alternating parabolic refinement
 
