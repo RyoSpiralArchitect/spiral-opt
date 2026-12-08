@@ -127,3 +127,16 @@ python3 -S -B -m experiments.measured_v.callback_portability example "$previous/
 ```
 
 The [observed portability check](results/callback-portability.json) includes the first failed Mac group comparison and representative binary64 differences. The compact word and the full trace commitment verify different properties. The canonical native generation and full repeat use the recorded Linux numerical environment.
+
+## Reproduce the historical negative-response controls
+
+After the fresh scores, a single additional rule and its unselected historical controls were fixed in a [separate protocol](COINCIDENT_CONTROL.md). Each previous panel contributes 4,096 consecutive centers immediately after the ordinary development interval. Supply the full previous parameter files so the published source digests can be checked.
+
+```sh
+for p in confirm-a confirm-b; do
+    "$py" -S -B -m "$mod.coincident_control" "$previous" "$p" "$out/$p-controls.json" --workers 4
+    cmp "$out/$p-controls.json" "$study/results/$p-controls.json"
+    "$py" -S -B -m "$mod.control_examples" "$previous" "$p" "$out/$p-controls.json" "$out/$p-control-examples.json" --workers 3
+    cmp "$out/$p-control-examples.json" "$study/results/$p-control-examples.json"
+done
+```

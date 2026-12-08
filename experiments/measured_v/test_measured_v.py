@@ -85,3 +85,21 @@ class MeasuredVTests(unittest.TestCase):
         expected = run(rule, objective, (-16, 16), capture=True)
         self.assertEqual(actual, expected)
         self.assertEqual(len(actual["observations"]), 256)
+
+    def test_coincident_control_needs_a_strictly_lower_observed_height(self):
+        from experiments.measured_v.coincident_control import choose
+
+        p = (-13.116272386975895, -1., 9.266277694829299, 1.0513530169566767,
+             .22543247591547794, 6.287188189460252)
+        tick, family, width, regime = design.CELLS[12]
+        f = design.objective(p, family, width, regime)
+        parent = flank_reopen.run(119, f, (-16, 16), phase=tick/8, capture=True)
+        paid = parent["observations"]
+        pre, probe, last = paid[:254], paid[254], paid[255][0]
+        old = parent["decision"]["offer"]
+        x, flags = choose(pre, probe, old, last)
+        self.assertEqual(flags, (True, True, True))
+        self.assertGreater(1 + parent["fun"], .001)
+        self.assertLessEqual(1 + f(x), .001)
+        prediction = geometry.offer(pre, (-16, 16), math.nan)["predicted"]
+        self.assertEqual(choose(pre, (probe[0], prediction), old, last), (last, (True, False, False)))

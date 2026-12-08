@@ -1,0 +1,39 @@
+{
+  "passed": false,
+  "rule": 0,
+  "development_passed": false,
+  "frozen_diagnostic": 576,
+  "panels": {
+    "confirm-a": {
+      "passed": false,
+      "gates": {
+        "keeps_hits": false,
+        "recovers_90": false,
+        "positive_primary_ci": true,
+        "positive_primary_over_return": true,
+        "positive_transfer_over_return": true,
+        "positive_amplitude": true,
+        "positive_depth": true,
+        "positive_independent": true,
+        "positive_ratio_preserved": true
+      },
+      "score_sha256": "4165bc0f9a626922781a45885705bda9f9cdb6cec48b504dd28315ab0111c274"
+    },
+    "confirm-b": {
+      "passed": false,
+      "gates": {
+        "keeps_hits": false,
+        "recovers_90": false,
+        "positive_primary_ci": true,
+        "positive_primary_over_return": true,
+        "positive_transfer_over_return": true,
+        "positive_amplitude": true,
+        "positive_depth": true,
+        "positive_independent": true,
+        "positive_ratio_preserved": true
+      },
+      "score_sha256": "d8433af44fea681acb644685cf0e0068b6df547d189c5a3cae996911770417e4"
+    }
+  },
+  "fallback": "Previously adopted flank-reopen rule 119 at 256 evaluations."
+}

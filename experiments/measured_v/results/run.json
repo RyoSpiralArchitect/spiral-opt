@@ -1,0 +1,390 @@
+{
+  "study": "Measure the V at call 255 and correct its floor on call 256",
+  "parent_commit": "9c5a19373213bba96d8ef4a57d602f627a4cc9a2",
+  "protocol_commit": "8f1559f61b2932cbed1bd9b601670187ada8d96e",
+  "public_selection_commit": "9cbadc2759b0a2290e239fcf63274b6d962cc6ce",
+  "public_selection_utc": "2026-12-07T23:01:02Z",
+  "selection_sha256": "e685da469e464e4ac7743ef5e87cb1938e90a3b350a575921836960019cf26b1",
+  "scoring_and_adoption_commit": "4a4d2dcd036d9a00e31e102d468e304a51ad7a1c",
+  "supplemental_diagnostic_commit": "324dbe8bc129cebf4b0ca391962b5ce929b09644",
+  "parent_run_sha256": "503d81ae848eb526658ca00eda4ba75758916c359456d74de54d0b42708cad31",
+  "parent_verified_files": [
+    29,
+    26
+  ],
+  "policies": 649,
+  "budget": 256,
+  "development_centers": 2097152,
+  "development_cases": 113246208,
+  "historical_challenge_cases": 45746,
+  "diagnostic": 576,
+  "return_control": 568,
+  "alternative": 575,
+  "adopted_rule": 0,
+  "fresh_centers": 29360128,
+  "fresh_cases": 1585446912,
+  "unique_centers_through_study": 569968576,
+  "panels": {
+    "confirm-a": {
+      "centers": 14680064,
+      "cases": 792723456,
+      "shared_physical_calls": 205696989480,
+      "comparison_extra_calls": {
+        "old_distinct": 792222854,
+        "old_extra": 339933,
+        "probe_extra": 1967221957
+      },
+      "ordered_groups_sha256": "cbfc7b75a61a45be2ec723ef5f0d125bd20ed447f398a5ef6850a67011cb1072",
+      "groups": 57344,
+      "reserved": 136721733,
+      "corrected": 1106137,
+      "callback_cases": 27648,
+      "full_callback_calls": 49545216,
+      "supplemental_residual_cases": 321,
+      "supplemental_residual_calls": 329025,
+      "supplemental_shared_cases": 45,
+      "supplemental_shared_calls": 11565
+    },
+    "confirm-b": {
+      "centers": 14680064,
+      "cases": 792723456,
+      "shared_physical_calls": 205696944052,
+      "comparison_extra_calls": {
+        "old_distinct": 792216844,
+        "old_extra": 335195,
+        "probe_extra": 1967187277
+      },
+      "ordered_groups_sha256": "d78a2a9160d5cd5cbfd593ddd77b256b34069c0c94a86be82c10b05e2d132f71",
+      "groups": 57344,
+      "reserved": 136726176,
+      "corrected": 1100919,
+      "callback_cases": 27648,
+      "full_callback_calls": 49545216,
+      "supplemental_residual_cases": 316,
+      "supplemental_residual_calls": 323900,
+      "supplemental_shared_cases": 39,
+      "supplemental_shared_calls": 10023
+    }
+  },
+  "physical_calls_per_full_paired_pass": 411393933532,
+  "accounting": "Each single policy makes 256 objective calls. The joint comparison counts the original shared prefix and terminals, plus separate previous-study and current diagnostic queries. The full repeat, development and callback replays are additional.",
+  "measurement_runs": {
+    "first": {
+      "confirm-a": {
+        "start_utc": "2026-12-07T23:22:37Z",
+        "workers": 19,
+        "streams_sha256": {
+          "codes": "c3f37721607c934bef3462fac515afda9bd9a81bd0deeccf16f7620cb5f21377",
+          "groups": "f8a94753dd78ab05bdaec40493ce838e5a49b9fe9d783e1051536167fa311c4f"
+        },
+        "wall_seconds": 735.16
+      },
+      "confirm-b": {
+        "start_utc": "2026-12-07T23:34:54Z",
+        "workers": 19,
+        "streams_sha256": {
+          "codes": "fcbf91fe598046f3dbe9f041a0bfd837b040566ed438207efd8735d9d39db32f",
+          "groups": "08ed60c84df004245788bc1e61205099eb19108bde0d8684b9a56b9915a437ca"
+        },
+        "wall_seconds": 738.52
+      }
+    },
+    "repeat": {
+      "confirm-a": {
+        "start_utc": "2026-12-07T23:47:13Z",
+        "workers": 16,
+        "streams_sha256": {
+          "codes": "c3f37721607c934bef3462fac515afda9bd9a81bd0deeccf16f7620cb5f21377",
+          "groups": "f8a94753dd78ab05bdaec40493ce838e5a49b9fe9d783e1051536167fa311c4f"
+        },
+        "wall_seconds": 846.33
+      },
+      "confirm-b": {
+        "start_utc": "2026-12-08T00:01:21Z",
+        "workers": 16,
+        "streams_sha256": {
+          "codes": "fcbf91fe598046f3dbe9f041a0bfd837b040566ed438207efd8735d9d39db32f",
+          "groups": "08ed60c84df004245788bc1e61205099eb19108bde0d8684b9a56b9915a437ca"
+        },
+        "wall_seconds": 844.86
+      }
+    }
+  },
+  "stages": {
+    "adopt": 0,
+    "archives": 0,
+    "audit-confirm-a": 0,
+    "audit-confirm-b": 0,
+    "build": 0,
+    "challenges": 0,
+    "check-smoke": 0,
+    "counter-build": 0,
+    "counter-smoke": 0,
+    "dev": 0,
+    "extract": 0,
+    "figure": 0,
+    "full": 0,
+    "history-residuals": 0,
+    "pack-confirm-a": 0,
+    "pack-confirm-b": 0,
+    "pack-dev": 0,
+    "path-cost": 0,
+    "public": 0,
+    "rank": 0,
+    "ref-confirm-a": 0,
+    "ref-confirm-b": 0,
+    "registry": 0,
+    "registry-recovery": 0,
+    "residual-confirm-a": 0,
+    "residual-confirm-b": 0,
+    "score-confirm-a": 0,
+    "score-confirm-b": 0,
+    "shared-confirm-a": 0,
+    "shared-confirm-b": 0,
+    "shared-old": 0,
+    "smoke": 0,
+    "tests": 0,
+    "dev-reference-final-rules": 0,
+    "portability": 0,
+    "historical-control": 0,
+    "tests-final": 0,
+    "control-examples": 0
+  },
+  "parameter_generation_first_attempt": {
+    "stage": "Parameter generation before any fresh optimizer solve",
+    "failure": "OSError: [Errno 122] Disk quota exceeded",
+    "original_log_sha256": "dae618c010afc70dc0a257972c1274f20d041cb722cbfbd3e4bd1755f879cac6",
+    "recovery": "Recreated the same parameter stream in a separate storage area using the fixed seeds, registry and selection.",
+    "streams": {
+      "confirm-a": {
+        "preserved_bytes": 1526726656,
+        "preserved_sha256": "1859f4af5486d4eac430dd6ede0fec58855e2e3a04483d230be2bc480cdcd4d0",
+        "reproduced_prefix": true,
+        "complete": true
+      },
+      "confirm-b": {
+        "preserved_bytes": 160555008,
+        "preserved_sha256": "264a7201e05c8c266a517b4021d6267314856bd36a0409422d5f5fad7e361e03",
+        "reproduced_prefix": true,
+        "complete": false
+      }
+    }
+  },
+  "counter_smoke": {
+    "matched": true,
+    "log_sha256": "8ad784bc3a64b49b91e3f589851e2b3c2b1d920ecf3ae86ff7b8d40c1f59b6c1",
+    "reference": {
+      "panel": "smoke",
+      "rules": [
+        1,
+        9
+      ],
+      "cases": 13824,
+      "group_checks": [
+        {
+          "group": 0,
+          "sha256": "d370c68790da48ca4f92d193399da181fbe6bac898ac151a04943084a0c09639",
+          "extra": [
+            13817,
+            0,
+            34106
+          ]
+        }
+      ],
+      "full_solver_runs": 82944,
+      "full_solver_callback_calls": 21233664
+    }
+  },
+  "mac_recount_byte_identical": [
+    "development.json",
+    "selection.json",
+    "confirm-a.json",
+    "confirm-b.json",
+    "confirm-a-audit.json",
+    "confirm-b-audit.json",
+    "adoption.json",
+    "path-cost.json"
+  ],
+  "supplemental_historical_controls": {
+    "frozen_commit": "035448b3f08f02dfd5f0c5d3e0c9d22b41b0f2aa",
+    "public_lock_utc": "2026-12-07T23:50:18Z",
+    "cases": 442368,
+    "comparison_calls": 113246220
+  },
+  "callback_portability": {
+    "case_commitment": 291,
+    "diagnostic_x": 2,
+    "diagnostic_y": 289,
+    "diagnostic_decision": 3,
+    "outcome_word": 0,
+    "extra_distinct_old": 0,
+    "extra_old": 0,
+    "extra_probe": 0
+  },
+  "tests": {
+    "mac": {
+      "suite": "767 passed, 352 subtests passed in 2.36s",
+      "environment": {
+        "os": "Darwin",
+        "arch": "arm64",
+        "python": "3.12.6",
+        "numpy": "2.2.3",
+        "scipy": "1.17.1",
+        "pytest": "9.0.2",
+        "zstandard": "0.25.0"
+      }
+    },
+    "linux": {
+      "suite": "767 passed, 352 subtests passed in 2.14s",
+      "environment": {
+        "os": "Linux",
+        "arch": "x86_64",
+        "numeric_python": "3.14.4",
+        "numpy": "2.5.2",
+        "scipy": "1.18.0",
+        "pytest": "9.1.1",
+        "matplotlib": "3.11.1",
+        "generator": "Python 3.13.5",
+        "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+        "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+        "zstd": "*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***"
+      }
+    }
+  },
+  "release_assets": {
+    "development.tar.zst": {
+      "bytes": 44767636,
+      "sha256": "fac2a7c09d1d1171013379cad5e56e9d234c7a384c97bc5a99af852f2a5a4907"
+    },
+    "confirm-a.tar.zst": {
+      "bytes": 311662160,
+      "sha256": "04258aa543637a20613a00f0b4d3fa82d3366a8961746b043acbee965608c376"
+    },
+    "confirm-b.tar.zst": {
+      "bytes": 311629619,
+      "sha256": "a78d7391776de4fbb7f8096c8098063953f4aa777ba25ed4b0906bf71269b296"
+    },
+    "SHA256SUMS": {
+      "bytes": 254,
+      "sha256": "aba9661c7ef5613e8a55900c32c6a1736df4b2fdc87ed5dbeab3bffec3ffed92"
+    }
+  },
+  "uncompressed": {
+    "development.tar.zst": {
+      "dev/confirm-a.codes": {
+        "bytes": 226492416,
+        "sha256": "13047f870d1036514a4f570aee832cf6a9bf589109cc4ed1776d8cbead5ac665"
+      },
+      "dev/confirm-b.codes": {
+        "bytes": 226492416,
+        "sha256": "6449201418a7a4b7306a0e8046e95e5594eefdc414f89e8e828bd0b814a0c8e8"
+      },
+      "dev/confirm-a.groups": {
+        "bytes": 180224,
+        "sha256": "7dc316939a7a009f194939a701cb48e9bd14cb1e04bab7521afbb8a273afca3d"
+      },
+      "dev/confirm-b.groups": {
+        "bytes": 180224,
+        "sha256": "1537ea4425f5e60854ba7258abe12b1c35bc2dc32c76abe83862159e64724fa6"
+      },
+      "challenge/confirm-a.cases": {
+        "bytes": 273384,
+        "sha256": "6e3f2cdd985a573f9219e760c12641eb072b2fc65243459b7aacc5069ae34fcb"
+      },
+      "challenge/confirm-b.cases": {
+        "bytes": 275568,
+        "sha256": "c1d12f46d7bcbeaa538ab29c8f4f1e3a70f88d796cdeb3f70b2a5e41d720823f"
+      },
+      "challenge/confirm-a.queries": {
+        "bytes": 182256,
+        "sha256": "e6048ec8857c38476f2ec0c3fd2af606be208e41d08939e9581872dc005271da"
+      },
+      "challenge/confirm-b.queries": {
+        "bytes": 183712,
+        "sha256": "1031ec604133bd6d766c561a7015c63cc8f70efdde8fa7b80baa001f5e38a027"
+      }
+    },
+    "confirm-a.tar.zst": {
+      "first/confirm-a.codes": {
+        "bytes": 3170893824,
+        "sha256": "c3f37721607c934bef3462fac515afda9bd9a81bd0deeccf16f7620cb5f21377"
+      },
+      "first/confirm-a.groups": {
+        "bytes": 2523136,
+        "sha256": "f8a94753dd78ab05bdaec40493ce838e5a49b9fe9d783e1051536167fa311c4f"
+      }
+    },
+    "confirm-b.tar.zst": {
+      "first/confirm-b.codes": {
+        "bytes": 3170893824,
+        "sha256": "fcbf91fe598046f3dbe9f041a0bfd837b040566ed438207efd8735d9d39db32f"
+      },
+      "first/confirm-b.groups": {
+        "bytes": 2523136,
+        "sha256": "08ed60c84df004245788bc1e61205099eb19108bde0d8684b9a56b9915a437ca"
+      }
+    }
+  },
+  "source_sha256": {
+    "COINCIDENT_CONTROL.md": "8809889fe14c2a503a564ba623ab83fe3d56eefac0afdfea5172eccb71d1c311",
+    "PROTOCOL.md": "1350b69b74400019d15f3bfd4f61a4a85495d5d515db45c97952c1c68d430fb3",
+    "REPORT.ja.md": "f05689c8898b8aec56cca61db0b68cc47bf0d2c78fe83eb9aa10bc99990d90be",
+    "REPRODUCE.md": "f7e4edeb196cf89760815e24c09d18efcd3c1f1a51e9d0b1a2be067ef9266c02",
+    "__init__.py": "954ae3f43f2996730539e5be191e98a98fe6930386f8258a9fd0bdc01d57ca89",
+    "adoption.py": "ecdf9de24909a3527c90e66cfeef883550d3a3618202312eaf41fdc25f7992cc",
+    "archives.py": "183873c096b5094feec113713a29b7958d748355abb662e6b4c82da33d4ccd3f",
+    "audit.py": "655a3af931206c4ce3732d21266761208c9efafaa138eac9bf25396b684b98bb",
+    "build.py": "8f5c558fb4c4e7c11c3d6af2a0315425be3d249d239744ac0a55fd1b7d064f1f",
+    "callback_portability.py": "a7584134465db80131354e13a87396d0e3ace57222200a6a53bf0c86c3a83b9c",
+    "challenge.py": "1c8bb8f9f0c9991029d789fc7c53c952a2c9450de172c9e82c8b4c298b21ec15",
+    "coincident_control.py": "f68834cb0c04f2b6ec7ab131dd6cf60653c0d7b8851d76376e16bec4750aa4d2",
+    "control_examples.py": "94091c4b8d31dd4efb295eb8aef9903de9f3517717184e19e7c6da78d8fa3fe7",
+    "data.py": "c39489d9cf1659e3e9efb48d34de380daf31d789fa4f01b7f9772fb6b46ed607",
+    "design.py": "06b94cd0f86558f2cfd9b6fc9ae7e52e67b340f336c480525de986b3578b402d",
+    "develop.py": "ec1e892d93801b2b7cd63e1b428a8929b5b6255ebb709ee8d6b93cf90c7c78f7",
+    "geometry.py": "6b0968413044e4746250edf5d0594668f2483e342273ab11f5a05576434b6375",
+    "measure.cpp": "98653ad3e660a7121cbc09f71a93bb04d4b52f3be402bf7b267685d0688d595e",
+    "path_cost.py": "64eaacee5aa375a4d97b259ab4bcbff9a2abcd222a81c81f22d573a8a1d01941",
+    "plot.py": "fffc95d05b295c5e056d5f725de3ee49cc603b60f7ccdae66916522c01f30e77",
+    "prepare.py": "8024f368791c8751010f3964671949272497975bc6ad0918a7c5d0ec58d3b4b3",
+    "recount.cpp": "6b85ab30ff0ac4ebc8aed1b4d0c0a2095f27efb57d3250b014133e285fb97f42",
+    "reference.py": "2ac966e2c5aeb33481a21ae7cc509f72cecbd177f00d3adf5e79c4222486af20",
+    "residuals.py": "103aee9b534aba7195b3c3aed7460f823d7ce5af144f0e2261807ddddd988cf0",
+    "score.py": "5502c3875b8c5cca35b4545e2715d243d5da8550b67ff73f858ce490d0854c90",
+    "shared_probe.py": "070f1cc26e564f90f24789edb0266af82a572f9a3795d06cd9e3f238ce1b429f",
+    "test_measured_v.py": "e1ecb15d695153bd762c6e798f5063975a078b00a7c531de00c6ba1ab8b7753a",
+    "verify.py": "1e85b90243e32638114d555b530cfc2a22439d82548e10e008028d0b1253c464"
+  },
+  "result_sha256": {
+    "SHA256SUMS": "aba9661c7ef5613e8a55900c32c6a1736df4b2fdc87ed5dbeab3bffec3ffed92",
+    "adoption.json": "af5165b78a109dbb887f46f68f6bf3def0ad5275d167097bdf601f14f15f290c",
+    "callback-portability.json": "6fa8570b2e77ce6ad6a1018abeac2e745e9b60dae827f4cfb422d71c716c5cf2",
+    "challenge.json": "4358bed630c70ed441c28e65fa2b9b0dcea28d4cf281d3eb96854eb830b92b02",
+    "confirm-a-audit.json": "7a7ca408738ce6d70b90eec6a28ddc78455e416e8ed43ef57bb1c341e86b3275",
+    "confirm-a-control-examples.json": "4a22d279c9b73c9d3d1f337940266618eee5fed0500548706d174d1aad8006f0",
+    "confirm-a-controls.json": "88d0bc66d781336b256c4fe9e8d5f7eefcabaaf645e8ac50a5973570ce39b72d",
+    "confirm-a-historical-residuals.json": "a6998790de090edb4e03a65c48495bfa4f2423fdac36ee4b647d7b1383e265dc",
+    "confirm-a-historical-shared.json": "23d75698b2157ba4b8d73f43faad7ab704c1a517302888d4c7fa5aab99b9692c",
+    "confirm-a-reference.json": "28657b57b141900488f8844dbff98954b45ce3ea7a5ae6e62cd331d1bb3158f9",
+    "confirm-a-residuals.json": "a7dd287990d960346c2975e017e20c56b575526cb088f5183eb5c6f37e36f114",
+    "confirm-a-shared.json": "4bdca29d282459a57e9dfb2052571e8a93c886a45f241c7b7d5074c154a0829e",
+    "confirm-a.json": "4165bc0f9a626922781a45885705bda9f9cdb6cec48b504dd28315ab0111c274",
+    "confirm-b-audit.json": "c800670723d8c72c0e525bf662740145cd7ed2530ab7e814da328d41e2b38643",
+    "confirm-b-control-examples.json": "5e4e5e98d9d139b64dfde0dde981e58bbadafc3c320e10770151bdd19805a9c1",
+    "confirm-b-controls.json": "239094239b4f36365af16bf177bba364e9be00098671032132bcded0197184f0",
+    "confirm-b-historical-residuals.json": "6f4152df2998cd569b4ac25d222b89af6366429da02d558cfc5bce893cee2646",
+    "confirm-b-historical-shared.json": "881e73e4be89c85488c277e656c6f19930d1713bc8d40f16093ae7e31e880595",
+    "confirm-b-reference.json": "eb0dffae9769a793a04cfe5a8f3845a0717c4cb3f42d6e55b03564d044852782",
+    "confirm-b-residuals.json": "2e5368ed6dbe96393f809f641bcb7efab9481d264c4ef46b3465af4e71a8d927",
+    "confirm-b-shared.json": "3cccfab9836d7538aaf4394decd92a86c35fbb8857383c231a4c555a3b547acf",
+    "confirm-b.json": "d8433af44fea681acb644685cf0e0068b6df547d189c5a3cae996911770417e4",
+    "development-reference.json": "43fbea0656601ef6fb6484b01af4af34c0647b9993643ab994b414204257a404",
+    "development.json": "b9428bcac5fea30ffc3fd470406e2b733c6028ce219457dcf8fbcd017971045c",
+    "measured-v.png": "73399e2f2d83e0c0a3fa156bedb6ce64fe6fe10918d702d49eaa35f37a14f380",
+    "parameters.json": "1e80ee82d6c5e363ee0a74e0847b163655ba91a0ce75e5f1071c5e8c1ad38937",
+    "path-cost.json": "a7609bc013f234352aac23020f93b4f3a51a0ca2cc5820a0787d61f6554aed95",
+    "registry-recovery.json": "67a77c18d3b1e37ec388f5309e09d48863d248052a950b2878bb86771f85cbc4",
+    "selection.json": "e685da469e464e4ac7743ef5e87cb1938e90a3b350a575921836960019cf26b1",
+    "smoke-reference.json": "161aafb71efb25b3b5ef23980e09d15befe65caebc651c2542c42b4b26c16b20"
+  }
+}

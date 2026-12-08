@@ -57,7 +57,7 @@ def figure(folder, out):
         gross.set_ylim(2.6, -.6)
         gross.set_xlabel("Strict hits gained (+) and lost (−) per 100,000", labelpad=6)
         gross.legend(frameon=False, ncols=2, fontsize=8, loc="upper left", bbox_to_anchor=(0,-.18))
-        fig.suptitle("A paid V probe at 255 and a height correction at 256", x=.02, ha="left",
+        fig.suptitle("Strict hits (gap ≤ 0.001) at 256 calls relative to parent rule 119", x=.02, ha="left",
                      y=.985, fontsize=17, fontweight="bold")
         fig.savefig(out, dpi=150, facecolor="white", metadata={"Software": "spiral-opt"})
         plt.close(fig)
