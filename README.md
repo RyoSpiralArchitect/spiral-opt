@@ -182,6 +182,26 @@ No fresh optimizer-quality score is claimed because every compared logical
 trajectory is identical. Tests and source hashes are evidence within their scope,
 not a formal equivalence proof. Do not infer cross-platform wall-time guarantees.
 
+## Development checks
+
+Run the complete test suite, including the experiment modules, from the repository
+root. The import mode allows historical studies to retain their original test
+filenames.
+
+```bash
+python -m pip install -r requirements-dev.txt
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+    python -m pytest -q --import-mode=importlib
+python -S -B -m experiments.measured_v.verify
+```
+
+[GitHub Actions](.github/workflows/check.yml) runs these checks on Python 3.12 and
+3.13 for pull requests and pushes to `main`. The final command checks the recorded
+source/result hashes and adoption records through `valley_scale`, `flank_reopen`,
+`background_crossing` and `measured_v`. It does not download the large release
+archives or regenerate the population experiments. Use each study's `REPRODUCE.md`
+for those operations. Keep recorded studies intact when starting a new iteration.
+
 ## License
 
 Copyright 2026 Ryo Higa and the Spiral Opt contributors.
