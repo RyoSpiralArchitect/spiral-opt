@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "reference_commit": "ba6eaa66a9015b9558fe4938674e2a1d71899679",
+  "note": "Published witness parameters copied for regression testing only. No new benchmark score or independent sample is claimed. Comparator is flank_reopen.run(119), including for witnesses of rejected later candidates.",
+  "source_sha256": {
+    "experiments/flank_reopen/test_flank_reopen.py": "e6fbbcb9009927a32672ee22f2a89528d59688cbc38a60d9a898ef3bc69ba442",
+    "experiments/background_crossing/test_background_crossing.py": "880c35ae4879d4abdf2552d89493b3743d484a35a538560274f7d70113c939c5",
+    "experiments/measured_v/test_measured_v.py": "e1ecb15d695153bd762c6e798f5063975a078b00a7c531de00c6ba1ab8b7753a",
+    "experiments/valley_scale/test_valley_scale.py": "5bb2a0cc369424f6de4477d4fe0f55d50064ac6d42a3305adc29bb0735dae00f"
+  },
+  "cases": [
+    {
+      "name": "flank-0",
+      "source": "experiments/flank_reopen/test_flank_reopen.py",
+      "generator": "valley",
+      "parameters": [
+        -13.197877225378065,
+        -1.0,
+        11.971101394190216,
+        1.1461356312502136,
+        0.13321237772349043,
+        5.060989543271722,
+        2.748574502731463
+      ],
+      "phase": -0.375,
+      "family": 0,
+      "width": 0.0125,
+      "competitor_depth": 0.4,
+      "central": false,
+      "expected_status": 4,
+      "expected_extra": true
+    },
+    {
+      "name": "flank-1",
+      "source": "experiments/flank_reopen/test_flank_reopen.py",
+      "generator": "valley",
+      "parameters": [
+        -13.176461980173656,
+        -1.0,
+        8.552009376581655,
+        1.1602448543781771,
+        0.24617087009176788,
+        6.045235089669887,
+        2.415591906143038
+      ],
+      "phase": -0.375,
+      "family": 0,
+      "width": 0.0225,
+      "competitor_depth": 0.4,
+      "central": false,
+      "expected_status": 2,
+      "expected_extra": true
+    },
+    {
+      "name": "flank-2",
+      "source": "experiments/flank_reopen/test_flank_reopen.py",
+      "generator": "valley",
+      "parameters": [
+        11.226689115193196,
+        -1.0,
+        -8.608321113856748,
+        1.3607631795998243,
+        0.18504947084903184,
+        5.158503555349304,
+        2.055303291736637
+      ],
+      "phase": -0.375,
+      "family": 2,
+      "width": 0.0125,
+      "competitor_depth": 0.4,
+      "central": false,
+      "expected_status": 2,
+      "expected_extra": false
+    },
+    {
+      "name": "crossing-protection-0",
+      "source": "experiments/background_crossing/test_background_crossing.py",
+      "generator": "valley",
+      "parameters": [
+        -13.116253788702785,
+        1.0,
+        3.5693741868946227,
+        1.316252964249079,
+        0.17822579058766397,
+        5.668591885608251
+      ],
+      "phase": 0.125,
+      "family": 0,
+      "width": 0.0125,
+      "competitor_depth": 0.4,
+      "central": false
+    },
+    {
+      "name": "crossing-protection-1",
+      "source": "experiments/background_crossing/test_background_crossing.py",
+      "generator": "valley",
+      "parameters": [
+        -13.107290073832901,
+        -1.0,
+        9.876277143544282,
+        1.1436927303390916,
+        0.1407855240430107,
+        6.007735612464544
+      ],
+      "phase": 0.25,
+      "family": 1,
+      "width": 0.0125,
+      "competitor_depth": 0.4,
+      "central": false
+    },
+    {
+      "name": "crossing-protection-2",
+      "source": "experiments/background_crossing/test_background_crossing.py",
+      "generator": "valley",
+      "parameters": [
+        -13.132278815651242,
+        1.0,
+        10.931370093056929,
+        0.886426638186592,
+        0.23640385296159405,
+        4.090169051711821
+      ],
+      "phase": 0.125,
+      "family": 2,
+      "width": 0.015,
+      "competitor_depth": 0.4,
+      "central": false
+    },
+    {
+      "name": "measured-gain",
+      "source": "experiments/measured_v/test_measured_v.py",
+      "generator": "crossing",
+      "parameters": [
+        6.589469676332818,
+        -1.0,
+        -5.546706429976394,
+        1.301806233807811,
+        0.13891196675131956,
+        5.535463200574046
+      ],
+      "phase": -0.375,
+      "family": 0,
+      "width": 0.0225,
+      "regime": 0
+    },
+    {
+      "name": "measured-loss",
+      "source": "experiments/measured_v/test_measured_v.py",
+      "generator": "crossing",
+      "parameters": [
+        -13.100595234462295,
+        1.0,
+        9.856540659756302,
+        1.278563802069891,
+        0.16394222985892545,
+        4.604313510994871
+      ],
+      "phase": 0.25,
+      "family": 1,
+      "width": 0.0225,
+      "regime": 0
+    },
+    {
+      "name": "measured-unreserved",
+      "source": "experiments/measured_v/test_measured_v.py",
+      "generator": "crossing",
+      "parameters": [
+        -8.702685158421229,
+        -1.0,
+        5.869784735422893,
+        1.1123506003566543,
+        0.12264793155897172,
+        5.877205799523825
+      ],
+      "phase": 0.25,
+      "family": 1,
+      "width": 0.0125,
+      "regime": 0
+    },
+    {
+      "name": "valley-original-rescue",
+      "source": "experiments/valley_scale/test_valley_scale.py",
+      "generator": "valley",
+      "parameters": [
+        5.343369630060762,
+        -1.0,
+        -11.296408489750213,
+        0.8170775450154953,
+        0.12212401091286137,
+        6.658546461585764,
+        2.4547858471079915,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "phase": -0.25,
+      "family": 0,
+      "width": 0.015,
+      "competitor_depth": 0.4,
+      "central": false
+    }
+  ]
+}
