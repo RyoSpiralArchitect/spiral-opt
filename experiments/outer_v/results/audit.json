@@ -1,0 +1,129 @@
+{
+  "ranking": {
+    "panels": [
+      "stress-a",
+      "stress-b",
+      "confirm-a",
+      "confirm-b"
+    ],
+    "matched_counts": 987872,
+    "sweep": {
+      "rule": 2,
+      "tested": 30870,
+      "positive": 20580,
+      "qualified": 18004,
+      "qualified_at_90": 6960
+    },
+    "geometry": {
+      "rule": 8821,
+      "tested": 6174,
+      "positive": 4116,
+      "qualified": 1540,
+      "qualified_at_90": 240
+    },
+    "calibration": {
+      "rule": 2,
+      "tested": 4,
+      "positive": 4,
+      "qualified": 4,
+      "qualified_at_90": 4
+    }
+  },
+  "development": {
+    "stress-a": {
+      "policies": 18,
+      "slots": 18,
+      "observations": 739,
+      "gates": {
+        "coarse_preserved": true,
+        "strict_preserved": true,
+        "ultra_preserved": true
+      }
+    },
+    "stress-b": {
+      "policies": 18,
+      "slots": 18,
+      "observations": 751,
+      "gates": {
+        "coarse_preserved": true,
+        "strict_preserved": true,
+        "ultra_preserved": true
+      }
+    },
+    "confirm-a": {
+      "policies": 18,
+      "slots": 54,
+      "observations": 63179,
+      "gates": {
+        "coarse_preserved": true,
+        "strict_preserved": true,
+        "ultra_preserved": true,
+        "nonempty": true,
+        "recovery": true,
+        "positive": true
+      }
+    },
+    "confirm-b": {
+      "policies": 18,
+      "slots": 54,
+      "observations": 62853,
+      "gates": {
+        "coarse_preserved": true,
+        "strict_preserved": true,
+        "ultra_preserved": true,
+        "nonempty": true,
+        "recovery": true,
+        "positive": true
+      }
+    }
+  },
+  "fresh": {
+    "stress-a": {
+      "policies": 18,
+      "slots": 18,
+      "observations": 1516,
+      "gates": {
+        "coarse_preserved": true,
+        "strict_preserved": true,
+        "ultra_preserved": true
+      }
+    },
+    "stress-b": {
+      "policies": 18,
+      "slots": 18,
+      "observations": 1475,
+      "gates": {
+        "coarse_preserved": true,
+        "strict_preserved": true,
+        "ultra_preserved": true
+      }
+    },
+    "confirm-a": {
+      "policies": 18,
+      "slots": 54,
+      "observations": 70094,
+      "gates": {
+        "coarse_preserved": true,
+        "strict_preserved": true,
+        "ultra_preserved": true,
+        "nonempty": true,
+        "recovery": true,
+        "positive": true
+      }
+    },
+    "confirm-b": {
+      "policies": 18,
+      "slots": 54,
+      "observations": 70173,
+      "gates": {
+        "coarse_preserved": true,
+        "strict_preserved": true,
+        "ultra_preserved": true,
+        "nonempty": true,
+        "recovery": true,
+        "positive": true
+      }
+    }
+  },
+  "adopted": 2
+}

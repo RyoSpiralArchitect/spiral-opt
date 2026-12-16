@@ -105,8 +105,10 @@ def run(rule,fun,bounds,budget=256,phase=.125,capture=False):
     obs = parent.observe(paid,bounds) if valley and valley.use_v and vertex!=planned else None
     f = features(paid,bounds,obs)
     changed = design.accept(rule,f)
-    decision = dict(rule=rule,parent=2007,policy=vars(design.RULES[rule]) if rule else None,
-                    levels=_levels() if f else None,bounds=bounds,budget=budget,phase=phase,
+    # A caller editing a receipt must not change a frozen rule or the shared calibration.
+    decision = dict(rule=rule,parent=2007,policy=vars(design.RULES[rule]).copy() if rule else None,
+                    levels={k:v.copy() for k,v in _levels().items()} if f else None,
+                    bounds=bounds,budget=budget,phase=phase,
                     planned=planned,vertex=vertex,offset=obs,features=f,changed=changed,
                     final_point=vertex if changed else planned)
     pay(decision["final_point"])

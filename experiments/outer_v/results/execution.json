@@ -1,0 +1,105 @@
+{
+  "os": "Linux",
+  "machine": "x86_64",
+  "python": "3.14.4",
+  "reference": "Python 3.13.5",
+  "numpy": "2.5.2",
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "binary_sha256": "544c0bcfa4be7f4f70df3174a5adaf8625a6e96c9001dd523c5f232956bf2729",
+  "full": {
+    "first": {
+      "stress-a": {
+        "started_utc": "2026-12-16T22:06:50Z",
+        "wall_seconds": 18.63,
+        "workers": 19,
+        "streams": {
+          "rows": "c8f3ea13c155fa8abe258f202e9e634d27a8e0082ee1a898897fbf8fce45ad7f",
+          "groups": "f3251b286d177a7c5ec25a1b6ae5011af47570c47dae0db8012cd323e87d0191"
+        }
+      },
+      "stress-b": {
+        "started_utc": "2026-12-16T22:07:08Z",
+        "wall_seconds": 18.69,
+        "workers": 19,
+        "streams": {
+          "rows": "811a8092550ab009791ff140c11b4d603a4b015e23de87b9dcd9ff0a8a311c76",
+          "groups": "ce55183d236a1d8819faa0b1236449127eb9d9b1ab30433ff2b1df451000fbd3"
+        }
+      },
+      "confirm-a": {
+        "started_utc": "2026-12-16T22:07:27Z",
+        "wall_seconds": 1038.13,
+        "workers": 19,
+        "streams": {
+          "rows": "23920072f4d2a51227a0b5f6eff919c75e8f530311867f1dd009600dc6086d78",
+          "groups": "ce5b53ead80b959f82029b0814aa38eb09d71273ab924e3cdb09ce7b7669366e"
+        }
+      },
+      "confirm-b": {
+        "started_utc": "2026-12-16T22:24:46Z",
+        "wall_seconds": 1093.05,
+        "workers": 19,
+        "streams": {
+          "rows": "efff39231ccee6db31c708bfddf5a3f9fafb7eea2b034880a7068d359dc0c130",
+          "groups": "e180ccb40a11825696820ec081aea31faf3e505d29304b8ef5e8e68c138b1493"
+        }
+      }
+    },
+    "repeat": {
+      "stress-a": {
+        "started_utc": "2026-12-16T22:42:59Z",
+        "wall_seconds": 22.46,
+        "workers": 16,
+        "streams": {
+          "rows": "c8f3ea13c155fa8abe258f202e9e634d27a8e0082ee1a898897fbf8fce45ad7f",
+          "groups": "f3251b286d177a7c5ec25a1b6ae5011af47570c47dae0db8012cd323e87d0191"
+        }
+      },
+      "stress-b": {
+        "started_utc": "2026-12-16T22:43:22Z",
+        "wall_seconds": 23.51,
+        "workers": 16,
+        "streams": {
+          "rows": "811a8092550ab009791ff140c11b4d603a4b015e23de87b9dcd9ff0a8a311c76",
+          "groups": "ce55183d236a1d8819faa0b1236449127eb9d9b1ab30433ff2b1df451000fbd3"
+        }
+      },
+      "confirm-a": {
+        "started_utc": "2026-12-16T22:43:45Z",
+        "wall_seconds": 1190.4,
+        "workers": 16,
+        "streams": {
+          "rows": "23920072f4d2a51227a0b5f6eff919c75e8f530311867f1dd009600dc6086d78",
+          "groups": "ce5b53ead80b959f82029b0814aa38eb09d71273ab924e3cdb09ce7b7669366e"
+        }
+      },
+      "confirm-b": {
+        "started_utc": "2026-12-16T23:03:36Z",
+        "wall_seconds": 1171.05,
+        "workers": 16,
+        "streams": {
+          "rows": "efff39231ccee6db31c708bfddf5a3f9fafb7eea2b034880a7068d359dc0c130",
+          "groups": "e180ccb40a11825696820ec081aea31faf3e505d29304b8ef5e8e68c138b1493"
+        }
+      }
+    },
+    "finished_utc": "2026-12-16T23:23:08Z",
+    "public": {
+      "commit": "0d56ca8696ab9cab096ba4ab25235e419f87ee09",
+      "sha256": "facaf31c29d02d860bdfd95b9ad815605e22c92110ff06137b72955b677a915f",
+      "verified_utc": "2026-12-16T21:58:08Z"
+    }
+  },
+  "locked_solver_sha256": "8d58d9d914f4eb61bacd1c4dc20e2e43a83a512fc37cb06dadbd37edd8c23447",
+  "published_solver_sha256": "5cd893384b63ff0efa42d3287d2e79f4979ba0dbb16b9a6b5fe2d1f43be178cd",
+  "replayed_identically": {
+    "dev-stress-a": "933bc808ad1eba335bac68c221c241350f378d07162d3630ef41f6c02b26f1a1",
+    "dev-stress-b": "c79dce179bb0b3e7c1c359ed5a016eaae55d73d75b84e081d46864d3a31d04d9",
+    "dev-confirm-a": "d3820c130392d8ddd22accc85269b68df01ccc36c46e4aff7bd7f572df965593",
+    "dev-confirm-b": "c9e57e3869e537a178689b8f36ea643f61beb9f0ef92a6c4652db0b68648bc52",
+    "stress-a": "a9564cacd3803834792aeed93d3fb61e218f741c18761ade18c37976c002c377",
+    "stress-b": "0a5462e711fa3b1e441c6a6b48d5854fcd011982c18dc1e3cfc281b84fb47ae4",
+    "confirm-a": "7506ee1b8c9b55ac23a018903482fda141a7202dc46f43c8c5d28a37ca50014f",
+    "confirm-b": "3db05332c45327aeda58f5d9f084596f8dbd5f60668eb084c2c4ed87b4b5d847"
+  }
+}

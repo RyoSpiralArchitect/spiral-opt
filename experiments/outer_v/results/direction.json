@@ -1,0 +1,496 @@
+{
+  "plan_sha256": "023e4891494e908d12f6ff7b0fc17cc06ec89da177fb0b66cff722cd9d53d48c",
+  "development": {
+    "stress-a": {
+      "targets": {
+        "total": 64,
+        "centers": 32,
+        "tie": 0,
+        "flip": 0,
+        "same": 64,
+        "above_90": true
+      },
+      "common": {
+        "total": 64,
+        "centers": 32,
+        "tie": 0,
+        "flip": 0,
+        "same": 64,
+        "above_90": true
+      },
+      "same_and_shallower": {
+        "changed": 112,
+        "linear_gained": 64,
+        "recovery_at_least_90": true,
+        "lost": {
+          "coarse": 32,
+          "strict": 30,
+          "ultra": 30
+        },
+        "post_hoc": {
+          "linear_gains": {
+            "cases": 64,
+            "centers": 32,
+            "families": [
+              64,
+              0,
+              0
+            ],
+            "slope_range": [
+              71.4285714285714,
+              71.42857142857144
+            ]
+          },
+          "strict_losses": {
+            "cases": 30,
+            "centers": 15,
+            "families": [
+              0,
+              30,
+              0
+            ],
+            "slope_range": [
+              75.44997898281608,
+              81.58269672999863
+            ]
+          }
+        }
+      },
+      "flat_misses": 64,
+      "nonzero_range": [
+        0.8404694153527044,
+        0.9959524027790281
+      ],
+      "first_unsafe": 4.49487709337321e-14,
+      "full_safe_cut_exists": false
+    },
+    "stress-b": {
+      "targets": {
+        "total": 40,
+        "centers": 20,
+        "tie": 0,
+        "flip": 0,
+        "same": 40,
+        "above_90": true
+      },
+      "common": {
+        "total": 40,
+        "centers": 20,
+        "tie": 0,
+        "flip": 0,
+        "same": 40,
+        "above_90": true
+      },
+      "same_and_shallower": {
+        "changed": 90,
+        "linear_gained": 40,
+        "recovery_at_least_90": true,
+        "lost": {
+          "coarse": 30,
+          "strict": 30,
+          "ultra": 30
+        },
+        "post_hoc": {
+          "linear_gains": {
+            "cases": 40,
+            "centers": 20,
+            "families": [
+              40,
+              0,
+              0
+            ],
+            "slope_range": [
+              71.4285714285714,
+              71.42857142857146
+            ]
+          },
+          "strict_losses": {
+            "cases": 30,
+            "centers": 15,
+            "families": [
+              0,
+              30,
+              0
+            ],
+            "slope_range": [
+              76.61498818619138,
+              80.6528729546719
+            ]
+          }
+        }
+      },
+      "flat_misses": 40,
+      "nonzero_range": [
+        0.8497517384971702,
+        0.975543946115929
+      ],
+      "first_unsafe": 4.199167274946104e-14,
+      "full_safe_cut_exists": false
+    },
+    "confirm-a": {
+      "targets": {
+        "total": 143,
+        "centers": 84,
+        "tie": 0,
+        "flip": 143,
+        "same": 0,
+        "above_90": true
+      },
+      "common": {
+        "total": 113,
+        "centers": 57,
+        "tie": 0,
+        "flip": 113,
+        "same": 0,
+        "above_90": true
+      },
+      "same_and_shallower": {
+        "changed": 1240,
+        "linear_gained": 0,
+        "recovery_at_least_90": false,
+        "lost": {
+          "coarse": 95,
+          "strict": 54,
+          "ultra": 48
+        },
+        "post_hoc": {
+          "linear_gains": {
+            "cases": 0,
+            "centers": 0,
+            "families": [
+              0,
+              0,
+              0
+            ],
+            "slope_range": null
+          },
+          "strict_losses": {
+            "cases": 54,
+            "centers": 40,
+            "families": [
+              0,
+              48,
+              6
+            ],
+            "slope_range": [
+              79.28203381338668,
+              93.61356257121483
+            ]
+          }
+        }
+      },
+      "flat_misses": 2,
+      "nonzero_range": [
+        3.062643342212828e-14,
+        3.8246407287921727e-14
+      ],
+      "first_unsafe": 4.283072323898203e-14,
+      "full_safe_cut_exists": true
+    },
+    "confirm-b": {
+      "targets": {
+        "total": 183,
+        "centers": 100,
+        "tie": 0,
+        "flip": 183,
+        "same": 0,
+        "above_90": true
+      },
+      "common": {
+        "total": 160,
+        "centers": 80,
+        "tie": 0,
+        "flip": 160,
+        "same": 0,
+        "above_90": true
+      },
+      "same_and_shallower": {
+        "changed": 1310,
+        "linear_gained": 0,
+        "recovery_at_least_90": false,
+        "lost": {
+          "coarse": 99,
+          "strict": 70,
+          "ultra": 57
+        },
+        "post_hoc": {
+          "linear_gains": {
+            "cases": 0,
+            "centers": 0,
+            "families": [
+              0,
+              0,
+              0
+            ],
+            "slope_range": null
+          },
+          "strict_losses": {
+            "cases": 70,
+            "centers": 47,
+            "families": [
+              0,
+              57,
+              13
+            ],
+            "slope_range": [
+              67.89763768437939,
+              94.96339301044236
+            ]
+          }
+        }
+      },
+      "flat_misses": 6,
+      "nonzero_range": [
+        3.1335121587105535e-14,
+        4.621317699430023e-14
+      ],
+      "first_unsafe": 4.2085106952815614e-14,
+      "full_safe_cut_exists": false
+    }
+  },
+  "fresh": {
+    "stress-a": {
+      "targets": {
+        "total": 120,
+        "centers": 60,
+        "tie": 0,
+        "flip": 2,
+        "same": 118,
+        "above_90": true
+      },
+      "common": {
+        "total": 120,
+        "centers": 60,
+        "tie": 0,
+        "flip": 2,
+        "same": 118,
+        "above_90": true
+      },
+      "same_and_shallower": {
+        "changed": 165,
+        "linear_gained": 118,
+        "recovery_at_least_90": true,
+        "lost": {
+          "coarse": 22,
+          "strict": 22,
+          "ultra": 22
+        },
+        "post_hoc": {
+          "linear_gains": {
+            "cases": 118,
+            "centers": 59,
+            "families": [
+              118,
+              0,
+              0
+            ],
+            "slope_range": [
+              71.4285714285714,
+              71.42857142857146
+            ]
+          },
+          "strict_losses": {
+            "cases": 22,
+            "centers": 11,
+            "families": [
+              0,
+              22,
+              0
+            ],
+            "slope_range": [
+              77.60960119941114,
+              81.4596530321468
+            ]
+          }
+        }
+      },
+      "flat_misses": 118,
+      "nonzero_range": [
+        0.8420754562198577,
+        0.9964295555443627
+      ],
+      "first_unsafe": 4.2662825251081464e-14,
+      "full_safe_cut_exists": false
+    },
+    "stress-b": {
+      "targets": {
+        "total": 98,
+        "centers": 49,
+        "tie": 0,
+        "flip": 2,
+        "same": 96,
+        "above_90": true
+      },
+      "common": {
+        "total": 98,
+        "centers": 49,
+        "tie": 0,
+        "flip": 2,
+        "same": 96,
+        "above_90": true
+      },
+      "same_and_shallower": {
+        "changed": 164,
+        "linear_gained": 96,
+        "recovery_at_least_90": true,
+        "lost": {
+          "coarse": 43,
+          "strict": 40,
+          "ultra": 38
+        },
+        "post_hoc": {
+          "linear_gains": {
+            "cases": 96,
+            "centers": 48,
+            "families": [
+              96,
+              0,
+              0
+            ],
+            "slope_range": [
+              71.4285714285714,
+              71.42857142857146
+            ]
+          },
+          "strict_losses": {
+            "cases": 40,
+            "centers": 19,
+            "families": [
+              0,
+              38,
+              2
+            ],
+            "slope_range": [
+              77.21888650043114,
+              82.7365605200439
+            ]
+          }
+        }
+      },
+      "flat_misses": 96,
+      "nonzero_range": [
+        0.846366112689307,
+        0.9902355656727359
+      ],
+      "first_unsafe": 0.8610969350594208,
+      "full_safe_cut_exists": false
+    },
+    "confirm-a": {
+      "targets": {
+        "total": 168,
+        "centers": 97,
+        "tie": 0,
+        "flip": 168,
+        "same": 0,
+        "above_90": true
+      },
+      "common": {
+        "total": 139,
+        "centers": 70,
+        "tie": 0,
+        "flip": 139,
+        "same": 0,
+        "above_90": true
+      },
+      "same_and_shallower": {
+        "changed": 1363,
+        "linear_gained": 0,
+        "recovery_at_least_90": false,
+        "lost": {
+          "coarse": 84,
+          "strict": 55,
+          "ultra": 49
+        },
+        "post_hoc": {
+          "linear_gains": {
+            "cases": 0,
+            "centers": 0,
+            "families": [
+              0,
+              0,
+              0
+            ],
+            "slope_range": null
+          },
+          "strict_losses": {
+            "cases": 55,
+            "centers": 38,
+            "families": [
+              0,
+              49,
+              6
+            ],
+            "slope_range": [
+              79.62105712669252,
+              92.12492103123357
+            ]
+          }
+        }
+      },
+      "flat_misses": 0,
+      "nonzero_range": null,
+      "first_unsafe": 4.268640117205835e-14,
+      "full_safe_cut_exists": true
+    },
+    "confirm-b": {
+      "targets": {
+        "total": 201,
+        "centers": 109,
+        "tie": 0,
+        "flip": 201,
+        "same": 0,
+        "above_90": true
+      },
+      "common": {
+        "total": 172,
+        "centers": 86,
+        "tie": 0,
+        "flip": 172,
+        "same": 0,
+        "above_90": true
+      },
+      "same_and_shallower": {
+        "changed": 1320,
+        "linear_gained": 0,
+        "recovery_at_least_90": false,
+        "lost": {
+          "coarse": 87,
+          "strict": 67,
+          "ultra": 59
+        },
+        "post_hoc": {
+          "linear_gains": {
+            "cases": 0,
+            "centers": 0,
+            "families": [
+              0,
+              0,
+              0
+            ],
+            "slope_range": null
+          },
+          "strict_losses": {
+            "cases": 67,
+            "centers": 46,
+            "families": [
+              0,
+              59,
+              8
+            ],
+            "slope_range": [
+              68.76942253707628,
+              93.34064995631175
+            ]
+          }
+        }
+      },
+      "flat_misses": 6,
+      "nonzero_range": [
+        3.081009857796494e-14,
+        4.137122948695617e-14
+      ],
+      "first_unsafe": 4.2098137190001617e-14,
+      "full_safe_cut_exists": true
+    }
+  }
+}

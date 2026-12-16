@@ -1,0 +1,7180 @@
+{
+  "panel": "stress-a",
+  "history": true,
+  "centers": 524288,
+  "slots": 18,
+  "cases": 9437184,
+  "controls": {
+    "parent": 0,
+    "open": 1,
+    "diagnostic": 2,
+    "geometry": 8821,
+    "calibration": 2,
+    "flip": 10291,
+    "same": 20581,
+    "without_turn": 2,
+    "without_cap": 2,
+    "without_bend": 2,
+    "without_cross": 2,
+    "without_asymmetry": 2,
+    "without_prior": 1,
+    "scaled_tight": 2,
+    "raw_tight": 3,
+    "scaled_loose": 4,
+    "raw_loose": 5,
+    "scaled_flip": 10292,
+    "flat_flip": 19111,
+    "flat_cross": 8941,
+    "flat_flip_cross": 19231,
+    "cap_2^-3": 1471,
+    "cap_2^-5": 2941,
+    "cap_2^-7": 4411,
+    "cap_2^-9": 5881,
+    "cap_2^-16": 7351
+  },
+  "selection_sha256": "facaf31c29d02d860bdfd95b9ad815605e22c92110ff06137b72955b677a915f",
+  "mask_sha256": {
+    "0": "eb548e0f3a79fbeb4cf9497863f31bb11a22d29dd17960c013df59fc01bbbd9c",
+    "1": "8613edd27e534c2eb80f50a7b73ab390937f465ecdc2371df0d042e6983bb8d1",
+    "2": "eb548e0f3a79fbeb4cf9497863f31bb11a22d29dd17960c013df59fc01bbbd9c",
+    "3": "eb548e0f3a79fbeb4cf9497863f31bb11a22d29dd17960c013df59fc01bbbd9c",
+    "4": "eb548e0f3a79fbeb4cf9497863f31bb11a22d29dd17960c013df59fc01bbbd9c",
+    "5": "eb548e0f3a79fbeb4cf9497863f31bb11a22d29dd17960c013df59fc01bbbd9c",
+    "1471": "49cab3d517393b5485d4662448b6cf3d52ad00aff662496ad70878a654c9f831",
+    "2941": "3236146dca27e41b06af54e9ed27023cd552f9996d946a7a5ad262046b133840",
+    "4411": "3236146dca27e41b06af54e9ed27023cd552f9996d946a7a5ad262046b133840",
+    "5881": "3236146dca27e41b06af54e9ed27023cd552f9996d946a7a5ad262046b133840",
+    "7351": "3236146dca27e41b06af54e9ed27023cd552f9996d946a7a5ad262046b133840",
+    "8821": "eb548e0f3a79fbeb4cf9497863f31bb11a22d29dd17960c013df59fc01bbbd9c",
+    "8941": "eb548e0f3a79fbeb4cf9497863f31bb11a22d29dd17960c013df59fc01bbbd9c",
+    "10291": "da5f97610adbf318dbbfbe3078ff2ed06aca306c8dd52937e3c46ad3af117696",
+    "10292": "eb548e0f3a79fbeb4cf9497863f31bb11a22d29dd17960c013df59fc01bbbd9c",
+    "19111": "eb548e0f3a79fbeb4cf9497863f31bb11a22d29dd17960c013df59fc01bbbd9c",
+    "19231": "eb548e0f3a79fbeb4cf9497863f31bb11a22d29dd17960c013df59fc01bbbd9c",
+    "20581": "e0f0924ac7c43917f47c05a0653f28d62b8579b93196b6391caecd0d91ae8a87"
+  },
+  "linear_target_overlap": {
+    "both": 0,
+    "selected_only": 0,
+    "geometry_only": 0,
+    "neither": 64
+  },
+  "turns": {
+    "targets": {
+      "tie": 0,
+      "flip": 0,
+      "same": 64
+    },
+    "strict_losses": {
+      "tie": 0,
+      "flip": 1,
+      "same": 30
+    },
+    "all": {
+      "tie": 0,
+      "flip": 461,
+      "same": 278
+    }
+  },
+  "gates": {
+    "coarse_preserved": true,
+    "strict_preserved": true,
+    "ultra_preserved": true
+  },
+  "by_rule": {
+    "0": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946654,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195853,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194315,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118968,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "1": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 739,
+        "better": 132,
+        "equal": 169,
+        "worse": 438,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953700,
+          "gained": 71,
+          "lost": 34,
+          "net": 37,
+          "squared_center_sum": 211,
+          "gain": 3.920661078559027e-06,
+          "ci99": [
+            -4.4068870641665654e-08,
+            7.88539102775972e-06
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946716,
+          "gained": 93,
+          "lost": 31,
+          "net": 62,
+          "squared_center_sum": 264,
+          "gain": 6.569756401909723e-06,
+          "ci99": [
+            2.1349873948939972e-06,
+            1.1004525408925448e-05
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663330,
+          "gained": 64,
+          "lost": 359,
+          "net": -295,
+          "squared_center_sum": 1017,
+          "gain": -3.1259324815538195e-05,
+          "ci99": [
+            -3.996294846314225e-05,
+            -2.2555701167934142e-05
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 64,
+        "better": 64,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638906,
+          "gained": 64,
+          "lost": 0,
+          "net": 64,
+          "squared_center_sum": 128,
+          "gain": 2.0345052083333332e-05,
+          "ci99": [
+            1.1081275840614952e-05,
+            2.9608828326051713e-05
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638428,
+          "gained": 64,
+          "lost": 0,
+          "net": 64,
+          "squared_center_sum": 128,
+          "gain": 2.0345052083333332e-05,
+          "ci99": [
+            1.1081275840614952e-05,
+            2.9608828326051713e-05
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638358,
+          "gained": 64,
+          "lost": 0,
+          "net": 64,
+          "squared_center_sum": 128,
+          "gain": 2.0345052083333332e-05,
+          "ci99": [
+            1.1081275840614952e-05,
+            2.9608828326051713e-05
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 59,
+        "better": 0,
+        "equal": 0,
+        "worse": 59,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195821,
+          "gained": 0,
+          "lost": 32,
+          "net": -32,
+          "squared_center_sum": 64,
+          "gain": -1.0172526041666666e-05,
+          "ci99": [
+            -1.6723105000003323e-05,
+            -3.6219470833300098e-06
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194284,
+          "gained": 0,
+          "lost": 31,
+          "net": -31,
+          "squared_center_sum": 61,
+          "gain": -9.854634602864584e-06,
+          "ci99": [
+            -1.6249843250944433e-05,
+            -3.4594259547847364e-06
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1188968,
+          "gained": 0,
+          "lost": 57,
+          "net": -57,
+          "squared_center_sum": 119,
+          "gain": -1.811981201171875e-05,
+          "ci99": [
+            -2.7052013232791163e-05,
+            -9.187610790646337e-06
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 616,
+        "better": 68,
+        "equal": 169,
+        "worse": 379,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118973,
+          "gained": 7,
+          "lost": 2,
+          "net": 5,
+          "squared_center_sum": 15,
+          "gain": 1.5894571940104167e-06,
+          "ci99": [
+            -1.5818715580756792e-06,
+            4.7607859460965125e-06
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1114004,
+          "gained": 29,
+          "lost": 0,
+          "net": 29,
+          "squared_center_sum": 71,
+          "gain": 9.218851725260416e-06,
+          "ci99": [
+            2.31930445998482e-06,
+            1.611839899053601e-05
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836004,
+          "gained": 0,
+          "lost": 302,
+          "net": -302,
+          "squared_center_sum": 770,
+          "gain": -9.600321451822917e-05,
+          "ci99": [
+            -0.00011872239308810333,
+            -7.328403594835501e-05
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 32,
+        "better": 32,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545655,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545504,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545478,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 32,
+        "better": 32,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545625,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545475,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545449,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        }
+      }
+    },
+    "2": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946654,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195853,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194315,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118968,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "3": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946654,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195853,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194315,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118968,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "4": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946654,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195853,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194315,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118968,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "5": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946654,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195853,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194315,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118968,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "1471": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 36,
+        "better": 10,
+        "equal": 23,
+        "worse": 3,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 2,
+          "lost": 2,
+          "net": 0,
+          "squared_center_sum": 8,
+          "gain": 0.0,
+          "ci99": [
+            -7.720049136396337e-07,
+            7.720049136396337e-07
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946659,
+          "gained": 6,
+          "lost": 1,
+          "net": 5,
+          "squared_center_sum": 15,
+          "gain": 5.298190646701389e-07,
+          "ci99": [
+            -5.272905193585597e-07,
+            1.5869286486988375e-06
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 1,
+        "better": 0,
+        "equal": 0,
+        "worse": 1,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195852,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194314,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 35,
+        "better": 10,
+        "equal": 23,
+        "worse": 2,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118969,
+          "gained": 2,
+          "lost": 1,
+          "net": 1,
+          "squared_center_sum": 5,
+          "gain": 3.178914388020833e-07,
+          "ci99": [
+            -1.5130786309251154e-06,
+            2.148861508529282e-06
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113981,
+          "gained": 6,
+          "lost": 0,
+          "net": 6,
+          "squared_center_sum": 14,
+          "gain": 1.9073486328125e-06,
+          "ci99": [
+            -1.15644337242178e-06,
+            4.97114063804678e-06
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "2941": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 2,
+        "better": 0,
+        "equal": 0,
+        "worse": 2,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953661,
+          "gained": 0,
+          "lost": 2,
+          "net": -2,
+          "squared_center_sum": 4,
+          "gain": -2.1192762586805554e-07,
+          "ci99": [
+            -7.578170148105409e-07,
+            3.3396176307442984e-07
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946653,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -1.0596381293402777e-07,
+          "ci99": [
+            -3.7890850740527046e-07,
+            1.6698088153721492e-07
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 1,
+        "better": 0,
+        "equal": 0,
+        "worse": 1,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195852,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194314,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 1,
+        "better": 0,
+        "equal": 0,
+        "worse": 1,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118967,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "4411": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 2,
+        "better": 0,
+        "equal": 0,
+        "worse": 2,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953661,
+          "gained": 0,
+          "lost": 2,
+          "net": -2,
+          "squared_center_sum": 4,
+          "gain": -2.1192762586805554e-07,
+          "ci99": [
+            -7.578170148105409e-07,
+            3.3396176307442984e-07
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946653,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -1.0596381293402777e-07,
+          "ci99": [
+            -3.7890850740527046e-07,
+            1.6698088153721492e-07
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 1,
+        "better": 0,
+        "equal": 0,
+        "worse": 1,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195852,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194314,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 1,
+        "better": 0,
+        "equal": 0,
+        "worse": 1,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118967,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "5881": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 2,
+        "better": 0,
+        "equal": 0,
+        "worse": 2,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953661,
+          "gained": 0,
+          "lost": 2,
+          "net": -2,
+          "squared_center_sum": 4,
+          "gain": -2.1192762586805554e-07,
+          "ci99": [
+            -7.578170148105409e-07,
+            3.3396176307442984e-07
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946653,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -1.0596381293402777e-07,
+          "ci99": [
+            -3.7890850740527046e-07,
+            1.6698088153721492e-07
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 1,
+        "better": 0,
+        "equal": 0,
+        "worse": 1,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195852,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194314,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 1,
+        "better": 0,
+        "equal": 0,
+        "worse": 1,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118967,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "7351": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 2,
+        "better": 0,
+        "equal": 0,
+        "worse": 2,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953661,
+          "gained": 0,
+          "lost": 2,
+          "net": -2,
+          "squared_center_sum": 4,
+          "gain": -2.1192762586805554e-07,
+          "ci99": [
+            -7.578170148105409e-07,
+            3.3396176307442984e-07
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946653,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -1.0596381293402777e-07,
+          "ci99": [
+            -3.7890850740527046e-07,
+            1.6698088153721492e-07
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 1,
+        "better": 0,
+        "equal": 0,
+        "worse": 1,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195852,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194314,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 1,
+        "better": 0,
+        "equal": 0,
+        "worse": 1,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118967,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "8821": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946654,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195853,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194315,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118968,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "8941": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946654,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195853,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194315,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118968,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "10291": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 461,
+        "better": 47,
+        "equal": 154,
+        "worse": 260,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953668,
+          "gained": 7,
+          "lost": 2,
+          "net": 5,
+          "squared_center_sum": 17,
+          "gain": 5.298190646701389e-07,
+          "ci99": [
+            -5.955602355288041e-07,
+            1.655198364869082e-06
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946671,
+          "gained": 18,
+          "lost": 1,
+          "net": 17,
+          "squared_center_sum": 41,
+          "gain": 1.8013848198784722e-06,
+          "ci99": [
+            5.369611299611571e-08,
+            3.5490735267608286e-06
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663405,
+          "gained": 0,
+          "lost": 220,
+          "net": -220,
+          "squared_center_sum": 558,
+          "gain": -2.331203884548611e-05,
+          "ci99": [
+            -2.9759017653468626e-05,
+            -1.6865060037503593e-05
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 28,
+        "better": 0,
+        "equal": 0,
+        "worse": 28,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195852,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194314,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1188998,
+          "gained": 0,
+          "lost": 27,
+          "net": -27,
+          "squared_center_sum": 59,
+          "gain": -8.58306884765625e-06,
+          "ci99": [
+            -1.4872584669861683e-05,
+            -2.293553025450817e-06
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 433,
+        "better": 47,
+        "equal": 154,
+        "worse": 232,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118974,
+          "gained": 7,
+          "lost": 1,
+          "net": 6,
+          "squared_center_sum": 14,
+          "gain": 1.9073486328125e-06,
+          "ci99": [
+            -1.15644337242178e-06,
+            4.97114063804678e-06
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113993,
+          "gained": 18,
+          "lost": 0,
+          "net": 18,
+          "squared_center_sum": 40,
+          "gain": 5.7220458984375e-06,
+          "ci99": [
+            5.433195057434708e-07,
+            1.0900772291131528e-05
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836113,
+          "gained": 0,
+          "lost": 193,
+          "net": -193,
+          "squared_center_sum": 499,
+          "gain": -6.135304768880208e-05,
+          "ci99": [
+            -7.964313081458492e-05,
+            -4.306296456301924e-05
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "10292": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946654,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195853,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194315,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118968,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "19111": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946654,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195853,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194315,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118968,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "19231": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953663,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946654,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663625,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638842,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638364,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638294,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195853,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194315,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1189025,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118968,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113975,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836306,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545623,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545472,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545446,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545593,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545443,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545417,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "20581": {
+      "all": {
+        "cases": 9437184,
+        "curvature_targets": 1156,
+        "eligible": 739,
+        "targets": 93,
+        "changed": 278,
+        "better": 85,
+        "equal": 15,
+        "worse": 178,
+        "coarse": {
+          "parent": 3953663,
+          "hits": 3953695,
+          "gained": 64,
+          "lost": 32,
+          "net": 32,
+          "squared_center_sum": 190,
+          "gain": 3.3908420138888887e-06,
+          "ci99": [
+            -3.7142521186479483e-07,
+            7.153109239642572e-06
+          ]
+        },
+        "strict": {
+          "parent": 3946654,
+          "hits": 3946699,
+          "gained": 75,
+          "lost": 30,
+          "net": 45,
+          "squared_center_sum": 219,
+          "gain": 4.76837158203125e-06,
+          "ci99": [
+            7.291907316426279e-07,
+            8.807552432419873e-06
+          ]
+        },
+        "ultra": {
+          "parent": 3663625,
+          "hits": 3663550,
+          "gained": 64,
+          "lost": 139,
+          "net": -75,
+          "squared_center_sum": 453,
+          "gain": -7.947285970052084e-06,
+          "ci99": [
+            -1.3756522091003217e-05,
+            -2.13804984910095e-06
+          ]
+        }
+      },
+      "linear": {
+        "cases": 3145728,
+        "curvature_targets": 884,
+        "eligible": 64,
+        "targets": 64,
+        "changed": 64,
+        "better": 64,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 1638842,
+          "hits": 1638906,
+          "gained": 64,
+          "lost": 0,
+          "net": 64,
+          "squared_center_sum": 128,
+          "gain": 2.0345052083333332e-05,
+          "ci99": [
+            1.1081275840614952e-05,
+            2.9608828326051713e-05
+          ]
+        },
+        "strict": {
+          "parent": 1638364,
+          "hits": 1638428,
+          "gained": 64,
+          "lost": 0,
+          "net": 64,
+          "squared_center_sum": 128,
+          "gain": 2.0345052083333332e-05,
+          "ci99": [
+            1.1081275840614952e-05,
+            2.9608828326051713e-05
+          ]
+        },
+        "ultra": {
+          "parent": 1638294,
+          "hits": 1638358,
+          "gained": 64,
+          "lost": 0,
+          "net": 64,
+          "squared_center_sum": 128,
+          "gain": 2.0345052083333332e-05,
+          "ci99": [
+            1.1081275840614952e-05,
+            2.9608828326051713e-05
+          ]
+        }
+      },
+      "quadratic": {
+        "cases": 3145728,
+        "curvature_targets": 0,
+        "eligible": 59,
+        "targets": 0,
+        "changed": 31,
+        "better": 0,
+        "equal": 0,
+        "worse": 31,
+        "coarse": {
+          "parent": 1195853,
+          "hits": 1195822,
+          "gained": 0,
+          "lost": 31,
+          "net": -31,
+          "squared_center_sum": 61,
+          "gain": -9.854634602864584e-06,
+          "ci99": [
+            -1.6249843250944433e-05,
+            -3.4594259547847364e-06
+          ]
+        },
+        "strict": {
+          "parent": 1194315,
+          "hits": 1194285,
+          "gained": 0,
+          "lost": 30,
+          "net": -30,
+          "squared_center_sum": 60,
+          "gain": -9.5367431640625e-06,
+          "ci99": [
+            -1.5879320016404738e-05,
+            -3.194166311720261e-06
+          ]
+        },
+        "ultra": {
+          "parent": 1189025,
+          "hits": 1188995,
+          "gained": 0,
+          "lost": 30,
+          "net": -30,
+          "squared_center_sum": 60,
+          "gain": -9.5367431640625e-06,
+          "ci99": [
+            -1.5879320016404738e-05,
+            -3.194166311720261e-06
+          ]
+        }
+      },
+      "ripple_decoy": {
+        "cases": 3145728,
+        "curvature_targets": 272,
+        "eligible": 616,
+        "targets": 29,
+        "changed": 183,
+        "better": 21,
+        "equal": 15,
+        "worse": 147,
+        "coarse": {
+          "parent": 1118968,
+          "hits": 1118967,
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "squared_center_sum": 1,
+          "gain": -3.178914388020833e-07,
+          "ci99": [
+            -1.1367255222158114e-06,
+            5.009426446116449e-07
+          ]
+        },
+        "strict": {
+          "parent": 1113975,
+          "hits": 1113986,
+          "gained": 11,
+          "lost": 0,
+          "net": 11,
+          "squared_center_sum": 31,
+          "gain": 3.4968058268229165e-06,
+          "ci99": [
+            -1.0622567789801155e-06,
+            8.055868432625948e-06
+          ]
+        },
+        "ultra": {
+          "parent": 836306,
+          "hits": 836197,
+          "gained": 0,
+          "lost": 109,
+          "net": -109,
+          "squared_center_sum": 265,
+          "gain": -3.4650166829427086e-05,
+          "ci99": [
+            -4.7979262734771584e-05,
+            -2.1321070924082584e-05
+          ]
+        }
+      },
+      "nominal": {
+        "cases": 1048576,
+        "curvature_targets": 0,
+        "eligible": 0,
+        "targets": 0,
+        "changed": 0,
+        "better": 0,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 547626,
+          "hits": 547626,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "strict": {
+          "parent": 547449,
+          "hits": 547449,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        },
+        "ultra": {
+          "parent": 547431,
+          "hits": 547431,
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "squared_center_sum": 0,
+          "gain": 0.0,
+          "ci99": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "depth": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 32,
+        "better": 32,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545623,
+          "hits": 545655,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        },
+        "strict": {
+          "parent": 545472,
+          "hits": 545504,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        },
+        "ultra": {
+          "parent": 545446,
+          "hits": 545478,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        }
+      },
+      "independent": {
+        "cases": 1048576,
+        "curvature_targets": 442,
+        "eligible": 32,
+        "targets": 32,
+        "changed": 32,
+        "better": 32,
+        "equal": 0,
+        "worse": 0,
+        "coarse": {
+          "parent": 545593,
+          "hits": 545625,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        },
+        "strict": {
+          "parent": 545443,
+          "hits": 545475,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        },
+        "ultra": {
+          "parent": 545417,
+          "hits": 545449,
+          "gained": 32,
+          "lost": 0,
+          "net": 32,
+          "squared_center_sum": 32,
+          "gain": 3.0517578125e-05,
+          "ci99": [
+            1.6621913760922426e-05,
+            4.4413242489077574e-05
+          ]
+        }
+      }
+    }
+  },
+  "by_slot": [
+    {
+      "cases": 524288,
+      "curvature_targets": 0,
+      "eligible": 0,
+      "targets": 0,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 221622,
+        "hits": 221622,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 221598,
+        "hits": 221598,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 221593,
+        "hits": 221593,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 0,
+      "eligible": 0,
+      "targets": 0,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 326004,
+        "hits": 326004,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 325851,
+        "hits": 325851,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 325838,
+        "hits": 325838,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 0,
+      "eligible": 16,
+      "targets": 0,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 159076,
+        "hits": 159076,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 158813,
+        "hits": 158813,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 158002,
+        "hits": 158002,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 0,
+      "eligible": 0,
+      "targets": 0,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 239948,
+        "hits": 239948,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 239677,
+        "hits": 239677,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 239087,
+        "hits": 239087,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 62,
+      "eligible": 89,
+      "targets": 9,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 153076,
+        "hits": 153076,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 152434,
+        "hits": 152434,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 107635,
+        "hits": 107635,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 40,
+      "eligible": 133,
+      "targets": 2,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 220334,
+        "hits": 220334,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 219333,
+        "hits": 219333,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 171362,
+        "hits": 171362,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 279,
+      "eligible": 32,
+      "targets": 32,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 221076,
+        "hits": 221076,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 221029,
+        "hits": 221029,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 221020,
+        "hits": 221020,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 163,
+      "eligible": 0,
+      "targets": 0,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 324547,
+        "hits": 324547,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 324443,
+        "hits": 324443,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 324426,
+        "hits": 324426,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 0,
+      "eligible": 21,
+      "targets": 0,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 158979,
+        "hits": 158979,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 158709,
+        "hits": 158709,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 157428,
+        "hits": 157428,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 0,
+      "eligible": 0,
+      "targets": 0,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 239436,
+        "hits": 239436,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 239204,
+        "hits": 239204,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 238537,
+        "hits": 238537,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 48,
+      "eligible": 90,
+      "targets": 7,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 152678,
+        "hits": 152678,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 152018,
+        "hits": 152018,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 107400,
+        "hits": 107400,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 37,
+      "eligible": 107,
+      "targets": 2,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 220086,
+        "hits": 220086,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 219071,
+        "hits": 219071,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 171200,
+        "hits": 171200,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 279,
+      "eligible": 32,
+      "targets": 32,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 221058,
+        "hits": 221058,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 221011,
+        "hits": 221011,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 221002,
+        "hits": 221002,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 163,
+      "eligible": 0,
+      "targets": 0,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 324535,
+        "hits": 324535,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 324432,
+        "hits": 324432,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 324415,
+        "hits": 324415,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 0,
+      "eligible": 22,
+      "targets": 0,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 158984,
+        "hits": 158984,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 158714,
+        "hits": 158714,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 157433,
+        "hits": 157433,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 0,
+      "eligible": 0,
+      "targets": 0,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 239430,
+        "hits": 239430,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 239198,
+        "hits": 239198,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 238538,
+        "hits": 238538,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 48,
+      "eligible": 90,
+      "targets": 7,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 152693,
+        "hits": 152693,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 152033,
+        "hits": 152033,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 107395,
+        "hits": 107395,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cases": 524288,
+      "curvature_targets": 37,
+      "eligible": 107,
+      "targets": 2,
+      "changed": 0,
+      "better": 0,
+      "equal": 0,
+      "worse": 0,
+      "coarse": {
+        "parent": 220101,
+        "hits": 220101,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "strict": {
+        "parent": 219086,
+        "hits": 219086,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      },
+      "ultra": {
+        "parent": 171314,
+        "hits": 171314,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}
