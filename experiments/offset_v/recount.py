@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from experiments.affine_finish.common import sha, write_json
-from experiments.offset_v import RESULTS, audit, calibrate, data, develop, recalibrate, score, transfer, transfer_score
+from experiments.offset_v import RESULTS, audit, calibrate, data, develop, recalibrate, score, sensitivity, transfer, transfer_score
 
 
 def recount(raw):
@@ -34,6 +34,8 @@ def recount(raw):
             print("verified",panel,record["checked_hit_records"],flush=True)
         write_json(dest/"adoption.json",score.adoption(dest))
         match("adoption.json")
+        write_json(dest/"sensitivity.json",sensitivity.study(raw))
+        match("sensitivity.json")
         print("adoption",sha(dest/"adoption.json"),flush=True)
 
 
