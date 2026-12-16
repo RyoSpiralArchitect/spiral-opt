@@ -70,13 +70,16 @@ def resolve(rule):
 
 def run(rule, fun, bounds, budget=256, phase=.125, capture=False):
     """Spend exactly the same 255 calls as rule 1478 before deciding how to spend the last one."""
+    return _solve(rule,fun,bounds,budget,phase,capture,None)
+
+
+def _solve(rule, fun, bounds, budget, phase, capture, modes):
     rule = resolve(rule)
     parent = incumbent.parent
     if type(budget) is not int or budget != 256 or phase*8 not in parent.design.previous.TICKS:
         raise ValueError("choose a registered scout phase and budget 256")
     policy = design.RULES[rule]
-    modes = None
-    if policy and policy.kind not in ("none","local"):
+    if modes is None and policy and policy.kind not in ("none","local"):
         modes = json.loads((RESULTS/"calibration.json").read_text())["modes"]
     bounds = tuple(map(float,bounds))
     paid = []

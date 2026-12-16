@@ -14,7 +14,7 @@ from experiments.background_crossing.reference import measured
 from experiments.measured_v import geometry
 from experiments.three_valleys.prepare import PARAM
 from experiments.turnback_v import reference as previous
-from experiments.offset_v import RESULTS, design, incumbent, layout, ledger, run
+from experiments.offset_v import RESULTS, design, incumbent, layout, ledger, run, transfer
 
 LOCK = json.loads((RESULTS/"selection.json").read_text())["diagnostic"]
 # The previous callback reconstruction includes the slot identifier in its trace.
@@ -24,7 +24,7 @@ original = FunctionType(previous.case.__code__,vars(previous)|{"design":EXTENDED
 
 
 def sample(job):
-    idx,raw,stress = job
+    idx,raw,stress,extended = job
     params = PARAM.unpack(raw)
     prior = sha256(b"spiral-opt/turnback-v/center/v1\0"+raw)
     current = sha256(b"spiral-opt/offset-v/center/v1\0")
@@ -34,7 +34,7 @@ def sample(job):
         blob,counts,_,_ = original(raw,idx,slot)
         prior.update(blob)
         fn = layout.objective(params,f,w,r)
-        result,trace = measured(run,LOCK,fn,tick/8)
+        result,trace = measured(transfer.run,"union",fn,tick/8) if extended else measured(run,LOCK,fn,tick/8)
         d = result["decision"]
         depth = shape(params[0],r)[1]
         nt = blob[11:11+4096]
@@ -73,7 +73,7 @@ def samples(folder,params,panel,workers):
         for index in (0,len(groups)//group.size-1):
             start = index*256
             fp.seek(start*PARAM.size)
-            jobs = [(i,fp.read(PARAM.size),stress) for i in range(start,start+256)]
+            jobs = [(i,fp.read(PARAM.size),stress,panel in transfer.PANELS) for i in range(start,start+256)]
             h = sha256(b"spiral-opt/offset-v/group/v1\0"+panel.encode()+b"\0"+struct.pack("<Q",start))
             totals = [0]*(slots*8)
             details = bytearray()
@@ -92,13 +92,13 @@ def samples(folder,params,panel,workers):
 
 
 def change(job):
-    raw,record,stress = job
+    raw,record,stress,extended = job
     i,s,pc,vc,*_ = ledger.RAW.unpack(record)
     p = PARAM.unpack(raw)
     t,f,w,r = (design.OFF_GRID if stress else layout.CELLS)[s]
     fn = layout.objective(p,f,w,r)
     parent,a = measured(incumbent.run,1478,fn,t/8)
-    actual,b = measured(run,LOCK,fn,t/8)
+    actual,b = measured(transfer.run,"union",fn,t/8) if extended else measured(run,LOCK,fn,t/8)
     d = actual["decision"]
     assert a[:-16]==b[:-16] and a[-16:]!=b[-16:]
     assert not parent["decision"]["changed"] and not d["inherited"] and d["changed"]
@@ -133,7 +133,7 @@ def changes(folder,params,panel,workers):
                 row = rows[pos:pos+ledger.RAW.size]
                 i = struct.unpack_from("<I",row)[0]
                 fp.seek(i*PARAM.size)
-                yield fp.read(PARAM.size),row,stress
+                yield fp.read(PARAM.size),row,stress,panel in transfer.PANELS
         for digest,ex in pool.map(change,jobs(),chunksize=32):
             h.update(digest)
             category = "improved" if ex["observed"]["improved"] else "unimproved"
