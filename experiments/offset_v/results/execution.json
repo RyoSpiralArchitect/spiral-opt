@@ -1,0 +1,154 @@
+{
+  "os": "Linux",
+  "machine": "x86_64",
+  "python": "3.14.4",
+  "numpy": "2.5.2",
+  "compiler": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+  "binary_sha256": "544c0bcfa4be7f4f70df3174a5adaf8625a6e96c9001dd523c5f232956bf2729",
+  "full": {
+    "first": {
+      "stress-a": {
+        "started_utc": "2026-12-16T11:51:34Z",
+        "wall_seconds": 9.31,
+        "workers": 19,
+        "streams": {
+          "rows": "32d53fe0c13d4b69b26d7558a751bdc904f7c35f51d9d866c9403ea0bd6094b8",
+          "groups": "87f35ebadd1d498e8541876535c7d8f707454c4626b64ebc5c0fbd03d46ee016"
+        }
+      },
+      "stress-b": {
+        "started_utc": "2026-12-16T11:51:43Z",
+        "wall_seconds": 9.31,
+        "workers": 19,
+        "streams": {
+          "rows": "ddff4c1865bcdc0606461cd059cbfba67bdd20437807a1366b050b6de94dad2f",
+          "groups": "8837e13c13d87bdfabe9a2a233d3d376664153e983f397ce06e1adec58d6aa80"
+        }
+      },
+      "confirm-a": {
+        "started_utc": "2026-12-16T11:51:53Z",
+        "wall_seconds": 930.56,
+        "workers": 19,
+        "streams": {
+          "rows": "7c1ecc69241f84bc3ab90fb15e68d2ab6651c772575ee38994a4f338e2d5d2ee",
+          "groups": "c07165096616bc7b68dcea061aa7848169a42d1ee44cc1e468e0d821be9ab457"
+        }
+      },
+      "confirm-b": {
+        "started_utc": "2026-12-16T12:07:24Z",
+        "wall_seconds": 939.75,
+        "workers": 19,
+        "streams": {
+          "rows": "3730de9e77aac218bf23c190f445e0fcb904751a23b9f88c52d6f7010b690d49",
+          "groups": "7a66bf6df9391ccb08053cbe1761a4aa073f2fb1940bd407a97a4963d1b476eb"
+        }
+      }
+    },
+    "repeat": {
+      "stress-a": {
+        "started_utc": "2026-12-16T12:23:04Z",
+        "wall_seconds": 10.53,
+        "workers": 16,
+        "streams": {
+          "rows": "32d53fe0c13d4b69b26d7558a751bdc904f7c35f51d9d866c9403ea0bd6094b8",
+          "groups": "87f35ebadd1d498e8541876535c7d8f707454c4626b64ebc5c0fbd03d46ee016"
+        }
+      },
+      "stress-b": {
+        "started_utc": "2026-12-16T12:23:14Z",
+        "wall_seconds": 10.64,
+        "workers": 16,
+        "streams": {
+          "rows": "ddff4c1865bcdc0606461cd059cbfba67bdd20437807a1366b050b6de94dad2f",
+          "groups": "8837e13c13d87bdfabe9a2a233d3d376664153e983f397ce06e1adec58d6aa80"
+        }
+      },
+      "confirm-a": {
+        "started_utc": "2026-12-16T12:23:25Z",
+        "wall_seconds": 1054.89,
+        "workers": 16,
+        "streams": {
+          "rows": "7c1ecc69241f84bc3ab90fb15e68d2ab6651c772575ee38994a4f338e2d5d2ee",
+          "groups": "c07165096616bc7b68dcea061aa7848169a42d1ee44cc1e468e0d821be9ab457"
+        }
+      },
+      "confirm-b": {
+        "started_utc": "2026-12-16T12:41:00Z",
+        "wall_seconds": 1053.61,
+        "workers": 16,
+        "streams": {
+          "rows": "3730de9e77aac218bf23c190f445e0fcb904751a23b9f88c52d6f7010b690d49",
+          "groups": "7a66bf6df9391ccb08053cbe1761a4aa073f2fb1940bd407a97a4963d1b476eb"
+        }
+      }
+    },
+    "finished_utc": "2026-12-16T12:58:34Z",
+    "public": {
+      "commit": "28cbb5785adb16e5d40974d6eba9c653874ad8e3",
+      "sha256": "46f5499190b5a7b888cc8a692d49859d1a732b66d7325ef49514c756a79aed79",
+      "verified_utc": "2026-12-16T11:48:40Z"
+    }
+  },
+  "transfer": {
+    "first": {
+      "stress-transfer-a": {
+        "started_utc": "2026-12-16T11:54:16Z",
+        "wall_seconds": 257.39,
+        "workers": 2,
+        "streams": {
+          "rows": "88b5c2a2c513e8325ac3410f09b29438ca8bf03d0465fb50e184e93f0a5efaae",
+          "groups": "4238e4195c7c368fea38eea17f842be288144ff6eac56ce199f7d6717376c11d"
+        }
+      },
+      "stress-transfer-b": {
+        "started_utc": "2026-12-16T11:58:33Z",
+        "wall_seconds": 258.56,
+        "workers": 2,
+        "streams": {
+          "rows": "5a35232e9270ed57d7bf58172b309794eac082657cf2710f8808bd393d475359",
+          "groups": "444a2665ae99f41762bab67370f22ddcf8a7a82a15125bd84391c50ba452523f"
+        }
+      }
+    },
+    "repeat": {
+      "stress-transfer-a": {
+        "started_utc": "2026-12-16T12:02:52Z",
+        "wall_seconds": 184.04,
+        "workers": 3,
+        "streams": {
+          "rows": "88b5c2a2c513e8325ac3410f09b29438ca8bf03d0465fb50e184e93f0a5efaae",
+          "groups": "4238e4195c7c368fea38eea17f842be288144ff6eac56ce199f7d6717376c11d"
+        }
+      },
+      "stress-transfer-b": {
+        "started_utc": "2026-12-16T12:05:56Z",
+        "wall_seconds": 176.74,
+        "workers": 3,
+        "streams": {
+          "rows": "5a35232e9270ed57d7bf58172b309794eac082657cf2710f8808bd393d475359",
+          "groups": "444a2665ae99f41762bab67370f22ddcf8a7a82a15125bd84391c50ba452523f"
+        }
+      }
+    },
+    "finished_utc": "2026-12-16T12:08:52Z",
+    "slices_sha256": {
+      "a": "9dbc9a6e68aaa935fa44ba221e59b7b4ffef92fbb2d94b20be248489f771890a",
+      "b": "758e5bf12d830bf47da64ec9bd8d59246c6c3af53923ae3431398cc40bb357c0"
+    },
+    "public": {
+      "commit": "0cd3bd84eb21f348e6478b55f15c20450b713dbb",
+      "sha256": "d43de4986435a1667f016fd2f8af7284555f4131b711b7f76dd5182810a97324",
+      "verified_utc": "2026-12-16T11:54:15Z"
+    }
+  },
+  "historical_sources": {
+    "confirm-a.params": "54dcfb32fb0b6b36ab5710bf4a94434ce4f34b93dfc9add94bb69002c81d7ad2",
+    "confirm-a.queries": "8554cc8de186b10ddb19bcd4513db23d2cc6ca080447c99fdde1f0eacaa881db",
+    "confirm-a.groups": "f8d1952c4287b3988721e6d21ea8dbba74cb678f56dbc9009744c8df1dcfd00d",
+    "confirm-a.rows": "0655c1f539a8359bd9a2464417d67a1633bdf765a6038039de0484f5ab446a75",
+    "confirm-b.params": "2f0ac8987a2623b80ce25fb3320c3788b4bd5734b1ed626103f4cdaa87ebf507",
+    "confirm-b.queries": "e29658c404de69b9d8c457a78015e9b49dd8e66b5fa5e7c9097d3e2ff299972c",
+    "confirm-b.groups": "58b927789d452411b7863c0a623abde6b2d7b664a1be9b17202d200d83e4f935",
+    "confirm-b.rows": "5a6230312beadb4e637d195f76ac768c6fa5eb719235d6703f1df6ad59e265e7"
+  }
+}

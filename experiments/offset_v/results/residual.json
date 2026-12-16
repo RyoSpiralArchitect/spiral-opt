@@ -1,0 +1,487 @@
+{
+  "plan_sha256": "58685f273e7caf6738e4decb32f5fc705b95b94a3f4d4b7283dafe0c3f7488c6",
+  "base": 2007,
+  "added": 84,
+  "panels": {
+    "confirm-a": {
+      "panel": "confirm-a",
+      "role": "hypothesis",
+      "location": {
+        "linear": {
+          "targets": 53472,
+          "recovered": 53279,
+          "ineligible": 46,
+          "eligible_residuals": 147,
+          "improved": 143,
+          "near": 143
+        },
+        "depth": {
+          "targets": 13322,
+          "recovered": 13243,
+          "ineligible": 20,
+          "eligible_residuals": 59,
+          "improved": 57,
+          "near": 57
+        },
+        "independent": {
+          "targets": 13303,
+          "recovered": 13225,
+          "ineligible": 20,
+          "eligible_residuals": 58,
+          "improved": 56,
+          "near": 56
+        },
+        "ratio_preserved": {
+          "targets": 36,
+          "recovered": 0,
+          "ineligible": 6,
+          "eligible_residuals": 30,
+          "improved": 30,
+          "near": 30
+        }
+      },
+      "additional": {
+        "all": {
+          "additional_switches": 63179,
+          "coarse": {
+            "gained": 1763,
+            "lost": 569,
+            "net": 1194
+          },
+          "strict": {
+            "gained": 5022,
+            "lost": 660,
+            "net": 4362
+          },
+          "ultra": {
+            "gained": 24,
+            "lost": 30788,
+            "net": -30764
+          }
+        },
+        "linear": {
+          "additional_switches": 262,
+          "coarse": {
+            "gained": 245,
+            "lost": 0,
+            "net": 245
+          },
+          "strict": {
+            "gained": 143,
+            "lost": 0,
+            "net": 143
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "quadratic": {
+          "additional_switches": 695,
+          "coarse": {
+            "gained": 0,
+            "lost": 515,
+            "net": -515
+          },
+          "strict": {
+            "gained": 0,
+            "lost": 496,
+            "net": -496
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 569,
+            "net": -569
+          }
+        },
+        "ripple_decoy": {
+          "additional_switches": 62222,
+          "coarse": {
+            "gained": 1518,
+            "lost": 54,
+            "net": 1464
+          },
+          "strict": {
+            "gained": 4879,
+            "lost": 164,
+            "net": 4715
+          },
+          "ultra": {
+            "gained": 24,
+            "lost": 30219,
+            "net": -30195
+          }
+        },
+        "nominal_primary": {
+          "additional_switches": 3,
+          "coarse": {
+            "gained": 1,
+            "lost": 0,
+            "net": 1
+          },
+          "strict": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "nominal": {
+          "additional_switches": 0,
+          "coarse": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "strict": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "amplitude": {
+          "additional_switches": 0,
+          "coarse": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "strict": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "depth": {
+          "additional_switches": 114,
+          "coarse": {
+            "gained": 107,
+            "lost": 0,
+            "net": 107
+          },
+          "strict": {
+            "gained": 57,
+            "lost": 0,
+            "net": 57
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "independent": {
+          "additional_switches": 111,
+          "coarse": {
+            "gained": 106,
+            "lost": 0,
+            "net": 106
+          },
+          "strict": {
+            "gained": 56,
+            "lost": 0,
+            "net": 56
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "ratio_preserved": {
+          "additional_switches": 34,
+          "coarse": {
+            "gained": 31,
+            "lost": 0,
+            "net": 31
+          },
+          "strict": {
+            "gained": 30,
+            "lost": 0,
+            "net": 30
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "quartic": {
+          "additional_switches": 0,
+          "coarse": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "strict": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        }
+      },
+      "location_prediction": true,
+      "losses_at_both": true
+    },
+    "confirm-b": {
+      "panel": "confirm-b",
+      "role": "check",
+      "location": {
+        "linear": {
+          "targets": 52855,
+          "recovered": 52613,
+          "ineligible": 55,
+          "eligible_residuals": 187,
+          "improved": 183,
+          "near": 183
+        },
+        "depth": {
+          "targets": 13177,
+          "recovered": 13070,
+          "ineligible": 25,
+          "eligible_residuals": 82,
+          "improved": 80,
+          "near": 80
+        },
+        "independent": {
+          "targets": 13156,
+          "recovered": 13049,
+          "ineligible": 25,
+          "eligible_residuals": 82,
+          "improved": 80,
+          "near": 80
+        },
+        "ratio_preserved": {
+          "targets": 29,
+          "recovered": 1,
+          "ineligible": 5,
+          "eligible_residuals": 23,
+          "improved": 23,
+          "near": 23
+        }
+      },
+      "additional": {
+        "all": {
+          "additional_switches": 62853,
+          "coarse": {
+            "gained": 1787,
+            "lost": 491,
+            "net": 1296
+          },
+          "strict": {
+            "gained": 4836,
+            "lost": 608,
+            "net": 4228
+          },
+          "ultra": {
+            "gained": 15,
+            "lost": 30976,
+            "net": -30961
+          }
+        },
+        "linear": {
+          "additional_switches": 309,
+          "coarse": {
+            "gained": 294,
+            "lost": 0,
+            "net": 294
+          },
+          "strict": {
+            "gained": 183,
+            "lost": 0,
+            "net": 183
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "quadratic": {
+          "additional_switches": 598,
+          "coarse": {
+            "gained": 0,
+            "lost": 413,
+            "net": -413
+          },
+          "strict": {
+            "gained": 0,
+            "lost": 403,
+            "net": -403
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 487,
+            "net": -487
+          }
+        },
+        "ripple_decoy": {
+          "additional_switches": 61946,
+          "coarse": {
+            "gained": 1493,
+            "lost": 78,
+            "net": 1415
+          },
+          "strict": {
+            "gained": 4653,
+            "lost": 205,
+            "net": 4448
+          },
+          "ultra": {
+            "gained": 15,
+            "lost": 30489,
+            "net": -30474
+          }
+        },
+        "nominal_primary": {
+          "additional_switches": 5,
+          "coarse": {
+            "gained": 2,
+            "lost": 0,
+            "net": 2
+          },
+          "strict": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "nominal": {
+          "additional_switches": 0,
+          "coarse": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "strict": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "amplitude": {
+          "additional_switches": 4,
+          "coarse": {
+            "gained": 4,
+            "lost": 0,
+            "net": 4
+          },
+          "strict": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "depth": {
+          "additional_switches": 136,
+          "coarse": {
+            "gained": 130,
+            "lost": 0,
+            "net": 130
+          },
+          "strict": {
+            "gained": 80,
+            "lost": 0,
+            "net": 80
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "independent": {
+          "additional_switches": 134,
+          "coarse": {
+            "gained": 131,
+            "lost": 0,
+            "net": 131
+          },
+          "strict": {
+            "gained": 80,
+            "lost": 0,
+            "net": 80
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "ratio_preserved": {
+          "additional_switches": 30,
+          "coarse": {
+            "gained": 27,
+            "lost": 0,
+            "net": 27
+          },
+          "strict": {
+            "gained": 23,
+            "lost": 0,
+            "net": 23
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        },
+        "quartic": {
+          "additional_switches": 0,
+          "coarse": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "strict": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "ultra": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0
+          }
+        }
+      },
+      "location_prediction": true,
+      "losses_at_both": true
+    }
+  }
+}

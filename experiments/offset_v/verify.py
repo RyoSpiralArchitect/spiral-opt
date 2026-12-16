@@ -14,7 +14,8 @@ HISTORY = {
     "selection":"28cbb5785adb16e5d40974d6eba9c653874ad8e3",
     "transfer_protocol":"edd732051202cb02d12d02f1ea889a2e196d436a",
     "recalibration":"0cd3bd84eb21f348e6478b55f15c20450b713dbb",
-    "sensitivity_plan":"9e6b59a0f9c28f4799eb7cab8abf10bff3eb0567"
+    "sensitivity_plan":"9e6b59a0f9c28f4799eb7cab8abf10bff3eb0567",
+    "residual_plan":"0a4958ea50ec05bde2f4ab2bd50ead02e646626d"
 }
 
 
@@ -131,6 +132,7 @@ def verify(assets=None):
     assert lock["development_sha256"]==sha(RESULTS/"development.json")
     assert lock["protocol_sha256"]==sha(HERE/"PROTOCOL.md")
     assert read("sensitivity")["plan_sha256"]==sha(HERE/"SENSITIVITY.md")
+    assert read("residual")["plan_sha256"]==sha(HERE/"RESIDUAL.md")
     assert read("recalibration")["protocol_sha256"]==sha(HERE/"TRANSFER.md")
     for stage,name in (("full","selection"),("transfer","recalibration")):
         public = execs[stage]["public"]
@@ -144,6 +146,12 @@ def verify(assets=None):
     calibration = files["uncompressed"]["transfer.tar.zst"]["transfer/calibration.bin"]
     assert read("recalibration")["inputs_sha256"]==calibration["sha256"]
     for p,(n,seed) in layout.PANELS.items():
+        residuals = read("residual")["panels"][p]
+        for key,row in residuals["location"].items():
+            ref = read(p)["by_rule"]["2007"][key]
+            assert row["targets"]==ref["targets"]==row["recovered"]+row["ineligible"]+row["eligible_residuals"]
+            assert row["recovered"]==ref["strict"]["gained"]
+            assert row["near"]==residuals["additional"][key]["strict"]["gained"]
         assert n==draws["panels"][p]["centers"] and seed==draws["panels"][p]["seed"]
         assert transfer.START+transfer.CENTERS<=n
         t = read(p+"-targets")

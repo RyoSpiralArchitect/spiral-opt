@@ -41,7 +41,7 @@ for file in "$assets"/*.tar.zst; do tar --zstd -xf "$file" -C "$work"; done
 python3 -S -B -m unittest experiments.offset_v.test_offset_v
 ```
 
-The recount verifies the two fitted tables, all development counts and the chosen ID, each of the six confirmation and diagnostic panels, the independent audits, the sensitivity table and the joint adoption decision. It does not derive original coordinates from a digest. The public figure can be regenerated with Matplotlib using `python3 -m experiments.offset_v.illustrate figure.png`.
+The recount verifies the two fitted tables, all development counts and the chosen ID, each of the six confirmation and diagnostic panels, the independent audits, the sensitivity and residual tables and the joint adoption decision. It does not derive original coordinates from a digest. The public figure can be regenerated with Matplotlib using `python3 -m experiments.offset_v.illustrate figure.png`.
 
 ## Regenerate observations
 
