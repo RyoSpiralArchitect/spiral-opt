@@ -1,0 +1,139 @@
+{
+  "rule": 1478,
+  "parent_flank_rule": 119,
+  "budget": 256,
+  "diagnostic": 1478,
+  "selection_sha256": "edf08a7609a071a85b0f2b405a287f5469b1b02783961a972bc68fbd3d369e95",
+  "development_passed": true,
+  "adopted": true,
+  "panels": {
+    "confirm-a": {
+      "score_sha256": "927265d60aef72a14cc7d9328d058ae928e849ae75f84e7b5a6e38a7a7f17774",
+      "gates": {
+        "nonzero_targets": true,
+        "recovery": true,
+        "positive_bound": true,
+        "coarse_preserved": true,
+        "strict_preserved": true
+      },
+      "targets": 49,
+      "recovered": 49,
+      "primary_strict": {
+        "parent": 51653560,
+        "hits": 51653609,
+        "gained": 49,
+        "lost": 0,
+        "net": 49,
+        "squared_center_sum": 49,
+        "gain": 4.867712656656901e-07,
+        "ci99": [
+          3.076515661522876e-07,
+          6.658909651790925e-07
+        ]
+      },
+      "all_coarse": {
+        "parent": 378074092,
+        "hits": 378074203,
+        "gained": 111,
+        "lost": 0,
+        "net": 111,
+        "squared_center_sum": 243,
+        "gain": 1.225206587049696e-07,
+        "ci99": [
+          7.820002949908599e-08,
+          1.6684128791085321e-07
+        ]
+      },
+      "all_strict": {
+        "parent": 377362096,
+        "hits": 377362197,
+        "gained": 101,
+        "lost": 0,
+        "net": 101,
+        "squared_center_sum": 215,
+        "gain": 1.1148276152434173e-07,
+        "ci99": [
+          6.979370634265462e-08,
+          1.5317181670602884e-07
+        ]
+      },
+      "all_ultra": {
+        "parent": 350435626,
+        "hits": 350435626,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "confirm-b": {
+      "score_sha256": "1d259e93fc9efb3f0655ab7e49ae73e8b0b1f244cd59c35cac215f82b7bff179",
+      "gates": {
+        "nonzero_targets": true,
+        "recovery": true,
+        "positive_bound": true,
+        "coarse_preserved": true,
+        "strict_preserved": true
+      },
+      "targets": 49,
+      "recovered": 49,
+      "primary_strict": {
+        "parent": 51648267,
+        "hits": 51648316,
+        "gained": 49,
+        "lost": 0,
+        "net": 49,
+        "squared_center_sum": 49,
+        "gain": 4.867712656656901e-07,
+        "ci99": [
+          3.076515661522876e-07,
+          6.658909651790925e-07
+        ]
+      },
+      "all_coarse": {
+        "parent": 378096718,
+        "hits": 378096833,
+        "gained": 115,
+        "lost": 0,
+        "net": 115,
+        "squared_center_sum": 235,
+        "gain": 1.2693581757722078e-07,
+        "ci99": [
+          8.335085880536332e-08,
+          1.7052077634907824e-07
+        ]
+      },
+      "all_strict": {
+        "parent": 377382874,
+        "hits": 377382979,
+        "gained": 105,
+        "lost": 0,
+        "net": 105,
+        "squared_center_sum": 225,
+        "gain": 1.1589792039659288e-07,
+        "ci99": [
+          7.325037289340182e-08,
+          1.5854546789978396e-07
+        ]
+      },
+      "all_ultra": {
+        "parent": 350468409,
+        "hits": 350468409,
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "squared_center_sum": 0,
+        "gain": 0.0,
+        "ci99": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

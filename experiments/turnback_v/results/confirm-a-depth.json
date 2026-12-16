@@ -1,0 +1,91 @@
+{
+  "panel": "confirm-a",
+  "score_sha256": "927265d60aef72a14cc7d9328d058ae928e849ae75f84e7b5a6e38a7a7f17774",
+  "queries_sha256": "8554cc8de186b10ddb19bcd4513db23d2cc6ca080447c99fdde1f0eacaa881db",
+  "ordered_sha256": "aced3edfac09da7d5b52a8ad8899f295df786d17153ab4e3e2b9705f52ee218e",
+  "repeated_cases": 33554432,
+  "extra_endpoints": 33545396,
+  "repeated_calls": 8623479988,
+  "targets": 11820,
+  "public_replay_calls": 3037740,
+  "verified_negative_rows": 4,
+  "first_failed_condition": {
+    "no_offer": 0,
+    "different_255": 11798,
+    "no_improvement": 17,
+    "not_below_prediction": 1,
+    "outside_response": 4,
+    "outside_contrast": 0,
+    "recovered": 0
+  },
+  "by_slot": {
+    "30": {
+      "no_offer": 0,
+      "different_255": 7877,
+      "no_improvement": 17,
+      "not_below_prediction": 1,
+      "outside_response": 4,
+      "outside_contrast": 0,
+      "recovered": 0
+    },
+    "31": {
+      "no_offer": 0,
+      "different_255": 3921,
+      "no_improvement": 0,
+      "not_below_prediction": 0,
+      "outside_response": 0,
+      "outside_contrast": 0,
+      "recovered": 0
+    }
+  },
+  "examples": {
+    "different_255": {
+      "center": 540,
+      "slot": 30,
+      "paid_255": 5.46805287576373,
+      "proposed_255": 5.4677921237007014,
+      "observed": -0.24394613870275572,
+      "previous_min": -1.0399353421860007,
+      "predicted": -2.1563402488714893,
+      "parent_gap": 0.17063793412226858,
+      "vertex_gap": 0.0,
+      "trace_sha256": "b49724f892ee59d870190b24ce0f05816a49d8adb21558391665c78ea2bb1591"
+    },
+    "outside_response": {
+      "center": 1370947,
+      "slot": 30,
+      "paid_255": 5.42713240514492,
+      "proposed_255": 5.42713240514492,
+      "observed": -1.0549613125531279,
+      "previous_min": -0.8294184584462796,
+      "predicted": -1.0453520161894456,
+      "parent_gap": 0.040070953848214685,
+      "vertex_gap": 0.0006346787642996787,
+      "trace_sha256": "cfa2a656bd5b925129ff547b4044f0d77cfc98aa30574b662cc1fa2e42bcca4c"
+    },
+    "not_below_prediction": {
+      "center": 1551603,
+      "slot": 30,
+      "paid_255": -13.11795366118357,
+      "proposed_255": -13.11795366118357,
+      "observed": -1.1210796272291894,
+      "previous_min": -0.8985696746401821,
+      "predicted": -1.1226654262575675,
+      "parent_gap": 0.0015164507588849574,
+      "vertex_gap": 0.000802146618639199,
+      "trace_sha256": "c77501ffd56f586a78e2c53af9647174482cc42477d1adc1cbb6fe5c1ebcacdf"
+    },
+    "no_improvement": {
+      "center": 1561746,
+      "slot": 30,
+      "paid_255": -13.11795366118357,
+      "proposed_255": -13.11795366118357,
+      "observed": -0.6264020149413583,
+      "previous_min": -0.8519448690481355,
+      "predicted": -1.0705373088868027,
+      "parent_gap": 0.029026078860283633,
+      "vertex_gap": 0.0004163484511821025,
+      "trace_sha256": "6977f62e2d153e1b52d90ecac0b87c00434a24f2de7b629d1c3c07934955ee84"
+    }
+  }
+}

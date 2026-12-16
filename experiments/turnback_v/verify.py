@@ -82,6 +82,22 @@ def verify(assets=None):
         assert actions["cases"] == report["policies"]["response"]["all"]["changed"] == port["response_changes"]["cases"]
         assert actions["selected_changes"] == report["policies"]["guarded"]["all"]["changed"]
         assert actions["callback_calls"] == actions["cases"]*5*256
+        depth = read(p+"-depth")
+        assert depth["score_sha256"] == audit["report_sha256"]
+        assert depth["targets"] == report["policies"]["guarded"]["depth"]["targets"]
+        assert depth["targets"] == sum(depth["first_failed_condition"].values())
+        assert depth["verified_negative_rows"] == report["policies"]["negative"]["depth"]["strict"]["gained"]
+        assert depth["repeated_calls"] == n*2*256+sum(report["per_slot"][s]["distinct"] for s in (30,31))
+        assert depth["public_replay_calls"] == depth["targets"]*257
+        offsets = read(p+"-offsets")
+        assert offsets["depth_sha256"] == sha(results/(p+"-depth.json"))
+        assert offsets["overall"]["cases"] == depth["first_failed_condition"]["different_255"]
+        assert offsets["rechecked_calls"] == depth["public_replay_calls"]
+        footprint = read(p+"-footprint")
+        assert footprint["report_sha256"] == audit["report_sha256"]
+        assert footprint["targets"] == location["primary_targets"]
+        assert footprint["actionable_targets"] == location["actionable_primary_targets"]["cases"]
+        assert footprint["matches_to_four_decimals"] <= footprint["actionable_targets"]
         assert location["comparison_calls"] == report["negative_actions"]*257
         assert location["replayed"] == report["negative_actions"]
         assert port["first_group"]["cases"] == (design.GROUP*ledger.SLOTS if p=="confirm-a" else 0)

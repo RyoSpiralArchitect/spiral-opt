@@ -10,7 +10,7 @@ from experiments.measured_v.verify import verify
 from experiments.turnback_v import HERE
 
 
-def build(target):
+def build(target,depth_only=False):
     verify()
     target = target.resolve()
     target.parent.mkdir(exist_ok=True,parents=True)
@@ -21,11 +21,15 @@ def build(target):
     base = base.split("    std::vector<Point> extras;",1)[0] + "    return out;\n}\n"
     probes = (measured/"measure.cpp").read_text()
     probes = probes[probes.index("Point at("):probes.index("struct Adjust")]
+    kernel = (HERE/"measure.cpp").read_text()
+    if depth_only:
+        assert kernel.count("int main(") == 1
+        kernel = kernel.split("int main(",1)[0] + (HERE/"depth.cpp").read_text()
     with TemporaryDirectory(dir=target.parent) as temp:
         src = Path(temp)
         for name in ("crossing.hpp","guard.hpp"):
             (src/name).symlink_to(crossing.HERE/name)
-        (src/"measure.cpp").write_text(base + "namespace turnback {\n" + probes + (HERE/"measure.cpp").read_text())
+        (src/"measure.cpp").write_text(base + "namespace turnback {\n" + probes + kernel)
         compiler = FunctionType(crossing.build.__code__,vars(crossing) | {"HERE":src})
         compiler(target)
 
@@ -33,4 +37,6 @@ def build(target):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("target",type=Path)
-    build(p.parse_args().target)
+    p.add_argument("--depth-only",action="store_true")
+    args = p.parse_args()
+    build(args.target,args.depth_only)

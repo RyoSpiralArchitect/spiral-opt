@@ -54,6 +54,8 @@ for p in confirm-a confirm-b; do
     cmp "$work/$p.json" "$study/results/$p.json"
     cmp "$work/$p-audit.json" "$study/results/$p-audit.json"
 done
+"$stats" -B -m "$mod.gaps" "$work/first" "$work/gaps.json"
+cmp "$work/gaps.json" "$study/results/gaps.json"
 "$stats" -B -m "$mod.adoption" "$work" "$work/adoption.json"
 cmp "$work/adoption.json" "$study/results/adoption.json"
 ```
@@ -102,8 +104,23 @@ for p in confirm-a confirm-b; do
     "$py" -S -B -m "$mod.reference" "$out/first" "$out/$p.params" "$p" "$out/$p-callbacks.json" --groups 0 65535
     "$py" -S -B -m "$mod.reference" "$out/first" "$out/$p.params" "$p" "$out/$p-changes.json"
     "$py" -S -B -m "$mod.location" "$out/first" "$out/$p.params" "$work/$p.json" "$out/$p-location.json"
-    for f in callbacks changes location; do cmp "$out/$p-$f.json" "$study/results/$p-$f.json"; done
+    "$py" -S -B -m "$mod.footprint" "$out/$p.params" "$out/first" "$work/$p.json" "$out/$p-footprint.json"
+    for f in callbacks changes location footprint; do cmp "$out/$p-$f.json" "$study/results/$p-$f.json"; done
     "$py" -S -B -m "$mod.portability" "$out/first" "$p" "$work/$p.linux" --params "$out/$p.params"
+done
+```
+
+The [post-confirmation depth diagnostic](DEPTH.md) rebuilds slots 30 and 31 for the same centers. It checks all group counts, extracts every strict curvature-V target in these slots and verifies them against the public callback. It is separate from adoption.
+
+```sh
+"$py" -S -B -m "$mod.build" "$out/depth-measure" --depth-only
+for p in confirm-a confirm-b; do
+    "$out/depth-measure" "$out/$p.params" "$out/first/$p.groups" "$out/$p.depth-queries" 4
+    "$py" -S -B -m "$mod.depth" "$out/first" "$out/$p.params" "$out/$p.depth-queries" "$work/$p.json" "$out/$p-depth.json"
+    cmp "$out/$p-depth.json" "$study/results/$p-depth.json"
+    "$py" -S -B -m "$mod.depth" "$out/first" "$out/$p.params" "$out/$p.depth-queries" "$work/$p.json" "$out/$p-verified.json" --offsets "$out/$p-offsets.json"
+    cmp "$out/$p-verified.json" "$study/results/$p-depth.json"
+    cmp "$out/$p-offsets.json" "$study/results/$p-offsets.json"
 done
 ```
 
@@ -115,6 +132,12 @@ for p in confirm-a confirm-b; do
     python3 -S -B -m "$mod.portability" "$work/first" "$p" "$work/$p-portability.json" \
         --compare "$work/$p.linux" "$work/$p.macos"
 done
+```
+
+The [additional location check](FOOTPRINT.md) uses the known benchmark centers offline. To regenerate the figure after the recount, use Matplotlib and one of the Japanese fonts listed in `plot.py`. Font and rendering versions may change PNG bytes.
+
+```sh
+"$stats" -B -m "$mod.plot" "$work/first" "$study/results" "$work/turnback.png"
 ```
 
 ## Ledger conventions
