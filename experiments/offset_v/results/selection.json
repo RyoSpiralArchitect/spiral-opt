@@ -1,0 +1,462 @@
+{
+  "candidate": 2007,
+  "diagnostic": 2007,
+  "sweep": {
+    "rule": 2007,
+    "eligible": 84,
+    "coverage": 99,
+    "tested": 8856
+  },
+  "uncalibrated": {
+    "rule": 54,
+    "eligible": 0,
+    "coverage": 3,
+    "tested": 1944
+  },
+  "families": {
+    "none": {
+      "rule": 54,
+      "eligible": 0,
+      "coverage": 3,
+      "tested": 216
+    },
+    "local": {
+      "rule": 1801,
+      "eligible": 0,
+      "coverage": 0,
+      "tested": 1728
+    },
+    "scaled": {
+      "rule": 2007,
+      "eligible": 21,
+      "coverage": 24,
+      "tested": 1728
+    },
+    "raw": {
+      "rule": 3735,
+      "eligible": 21,
+      "coverage": 24,
+      "tested": 1728
+    },
+    "both": {
+      "rule": 5463,
+      "eligible": 21,
+      "coverage": 24,
+      "tested": 1728
+    },
+    "either": {
+      "rule": 7191,
+      "eligible": 21,
+      "coverage": 24,
+      "tested": 1728
+    }
+  },
+  "controls": {
+    "parent": 0,
+    "diagnostic": 2007,
+    "open": 72,
+    "uncalibrated": 54,
+    "scaled": 2007,
+    "improved": 2079,
+    "unimproved": 2151,
+    "no_slope": 63,
+    "no_limits": 2016
+  },
+  "denominators": [
+    957,
+    464,
+    957,
+    464,
+    7899,
+    3921,
+    978,
+    490,
+    976,
+    488,
+    7946,
+    3856
+  ],
+  "details": {
+    "0": {
+      "policy": null,
+      "qualified": false,
+      "minimum": "0",
+      "changed": 0,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "linear_strict_gained": 0,
+      "recovered": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "54": {
+      "policy": {
+        "kind": "none",
+        "tolerance": 0,
+        "split": "all",
+        "distance": 5,
+        "error": 8
+      },
+      "qualified": false,
+      "minimum": "259/274",
+      "changed": 154331,
+      "losses": [
+        2406,
+        10350,
+        47314
+      ],
+      "linear_strict_gained": 11162,
+      "recovered": [
+        913,
+        464,
+        914,
+        464,
+        7472,
+        3921,
+        927,
+        490,
+        925,
+        488,
+        7511,
+        3856
+      ]
+    },
+    "63": {
+      "policy": {
+        "kind": "none",
+        "tolerance": 0,
+        "split": "all",
+        "distance": 6,
+        "error": 8
+      },
+      "qualified": false,
+      "minimum": "953/957",
+      "changed": 2934906,
+      "losses": [
+        3113,
+        12920,
+        2391509
+      ],
+      "linear_strict_gained": 11490,
+      "recovered": [
+        953,
+        464,
+        954,
+        464,
+        7877,
+        3921,
+        977,
+        490,
+        975,
+        488,
+        7920,
+        3856
+      ]
+    },
+    "72": {
+      "policy": {
+        "kind": "none",
+        "tolerance": 0,
+        "split": "all",
+        "distance": 7,
+        "error": 8
+      },
+      "qualified": false,
+      "minimum": "953/957",
+      "changed": 2934906,
+      "losses": [
+        3113,
+        12920,
+        2391509
+      ],
+      "linear_strict_gained": 11490,
+      "recovered": [
+        953,
+        464,
+        954,
+        464,
+        7877,
+        3921,
+        977,
+        490,
+        975,
+        488,
+        7920,
+        3856
+      ]
+    },
+    "1801": {
+      "policy": {
+        "kind": "local",
+        "tolerance": 7,
+        "split": "improved",
+        "distance": 0,
+        "error": 0
+      },
+      "qualified": false,
+      "minimum": "0",
+      "changed": 47,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "linear_strict_gained": 5,
+      "recovered": [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        2,
+        0,
+        2,
+        0,
+        14,
+        0
+      ]
+    },
+    "2007": {
+      "policy": {
+        "kind": "scaled",
+        "tolerance": 0,
+        "split": "all",
+        "distance": 6,
+        "error": 8
+      },
+      "qualified": true,
+      "minimum": "943/957",
+      "changed": 11561,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "linear_strict_gained": 11439,
+      "recovered": [
+        943,
+        464,
+        944,
+        464,
+        7809,
+        3921,
+        967,
+        490,
+        965,
+        488,
+        7852,
+        3856
+      ]
+    },
+    "2016": {
+      "policy": {
+        "kind": "scaled",
+        "tolerance": 0,
+        "split": "all",
+        "distance": 7,
+        "error": 8
+      },
+      "qualified": true,
+      "minimum": "943/957",
+      "changed": 11561,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "linear_strict_gained": 11439,
+      "recovered": [
+        943,
+        464,
+        944,
+        464,
+        7809,
+        3921,
+        967,
+        490,
+        965,
+        488,
+        7852,
+        3856
+      ]
+    },
+    "2079": {
+      "policy": {
+        "kind": "scaled",
+        "tolerance": 0,
+        "split": "improved",
+        "distance": 6,
+        "error": 8
+      },
+      "qualified": false,
+      "minimum": "101/3856",
+      "changed": 2300,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "linear_strict_gained": 2277,
+      "recovered": [
+        276,
+        22,
+        277,
+        22,
+        2241,
+        138,
+        297,
+        17,
+        297,
+        17,
+        2279,
+        101
+      ]
+    },
+    "2151": {
+      "policy": {
+        "kind": "scaled",
+        "tolerance": 0,
+        "split": "unimproved",
+        "distance": 6,
+        "error": 8
+      },
+      "qualified": false,
+      "minimum": "167/244",
+      "changed": 9261,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "linear_strict_gained": 9162,
+      "recovered": [
+        667,
+        442,
+        667,
+        442,
+        5568,
+        3783,
+        670,
+        473,
+        668,
+        471,
+        5573,
+        3755
+      ]
+    },
+    "3735": {
+      "policy": {
+        "kind": "raw",
+        "tolerance": 0,
+        "split": "all",
+        "distance": 6,
+        "error": 8
+      },
+      "qualified": true,
+      "minimum": "943/957",
+      "changed": 11561,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "linear_strict_gained": 11439,
+      "recovered": [
+        943,
+        464,
+        944,
+        464,
+        7809,
+        3921,
+        967,
+        490,
+        965,
+        488,
+        7852,
+        3856
+      ]
+    },
+    "5463": {
+      "policy": {
+        "kind": "both",
+        "tolerance": 0,
+        "split": "all",
+        "distance": 6,
+        "error": 8
+      },
+      "qualified": true,
+      "minimum": "943/957",
+      "changed": 11561,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "linear_strict_gained": 11439,
+      "recovered": [
+        943,
+        464,
+        944,
+        464,
+        7809,
+        3921,
+        967,
+        490,
+        965,
+        488,
+        7852,
+        3856
+      ]
+    },
+    "7191": {
+      "policy": {
+        "kind": "either",
+        "tolerance": 0,
+        "split": "all",
+        "distance": 6,
+        "error": 8
+      },
+      "qualified": true,
+      "minimum": "943/957",
+      "changed": 11561,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "linear_strict_gained": 11439,
+      "recovered": [
+        943,
+        464,
+        944,
+        464,
+        7809,
+        3921,
+        967,
+        490,
+        965,
+        488,
+        7852,
+        3856
+      ]
+    }
+  },
+  "development_sha256": "490f05fa379acdcb17f267cf1339da55250646a9cbd94681d6a6aef384fb1018",
+  "calibration_sha256": "d6a1bd3eb4a517a72f1d73333ecf70d9136c721c52d81997a219438629c6f82f",
+  "protocol_sha256": "deb65b71f1206941c408db6ce1cdc47268d8bdf059c202aee5d35728e10c9fe8"
+}
