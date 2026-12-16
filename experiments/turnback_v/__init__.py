@@ -7,7 +7,7 @@ from pathlib import Path
 from experiments import flank_reopen as parent
 from experiments.affine_finish import solver as finish
 from experiments.measured_v import geometry
-from experiments.turnback_v import design
+from experiments.turnback_v import contrast, design
 
 HERE = Path(__file__).resolve().parent
 
@@ -44,10 +44,12 @@ def evidence(paid, bounds, old, planned):
 def run(rule, fun, bounds, budget=256, phase=.125, capture=False):
     if rule in ("parent", "negative"):
         rule = int(rule == "negative")
+    if rule == "response":
+        rule = contrast.BASE
     if rule in ("selected", "diagnostic"):
-        selection = json.loads((HERE/"results/selection.json").read_text())
+        selection = json.loads((HERE/"results/guard-selection.json").read_text())
         rule = selection["diagnostic" if rule == "diagnostic" else "candidate"]
-    if type(rule) is not int or not 0 <= rule < len(design.WINDOWS):
+    if type(rule) is not int or not 0 <= rule < contrast.FIRST + len(contrast.GUARDS):
         raise ValueError("unknown turnback rule")
     bounds = tuple(map(float, bounds))
     paid = []
@@ -76,7 +78,9 @@ def run(rule, fun, bounds, budget=256, phase=.125, capture=False):
         v = old["offer"]["vertex"]
         planned = v if old["parent_v"] or extra else last.args[0]
         g = evidence(paid, bounds, old, planned)
-        use = g is not None and design.use(rule, g["response"], g["flags"])
+        if g is not None:
+            g["contrast"] = contrast.value(paid)
+        use = g is not None and contrast.accepts(rule, g["response"], g["flags"], g["contrast"])
         decision.update(previous=old, extra=extra, planned=planned, evidence=g,
                         changed=use, final_point=v if use else planned)
         pay(decision["final_point"])
