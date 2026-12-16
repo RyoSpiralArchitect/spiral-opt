@@ -1,0 +1,5 @@
+# Follow-up on concentration in the search interval
+
+On confirmation A, the 49 primary targets all occurred at width 0.0125. Their known centers, rounded to four decimal places, fell at −13.2026 (−⅜ grid), −13.1163 (+⅛), and −13.0776 (+⅜). This description was derived after viewing A. B is already measuring the frozen optimizer. Before reading B outcomes, record a check of how many B targets fall at those three locations in their respective slots. Report the full minimum and maximum per slot and any exceptions. The complete strict target count is the denominator, including any targets that cannot trigger a negative response.
+
+No coordinates or reference widths from this description are inputs to the solver. No adoption gate changes. New random centers are independent of prior draws after exclusions, while the placement of the sampling grids and the family of functions are shared. Replicating concentration would help distinguish success on a repeatable, narrow part of the test distribution from improvement across the full domain.
