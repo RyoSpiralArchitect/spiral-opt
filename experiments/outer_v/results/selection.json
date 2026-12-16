@@ -1,0 +1,452 @@
+{
+  "candidate": 2,
+  "diagnostic": 2,
+  "controls": {
+    "parent": 0,
+    "open": 1,
+    "diagnostic": 2,
+    "geometry": 8821,
+    "calibration": 2,
+    "flip": 10291,
+    "same": 20581,
+    "without_turn": 2,
+    "without_cap": 2,
+    "without_bend": 2,
+    "without_cross": 2,
+    "without_asymmetry": 2,
+    "without_prior": 1
+  },
+  "sweep": {
+    "rule": 2,
+    "tested": 30870,
+    "positive": 20580,
+    "qualified": 18004,
+    "qualified_at_90": 6960
+  },
+  "geometry": {
+    "rule": 8821,
+    "tested": 6174,
+    "positive": 4116,
+    "qualified": 1540,
+    "qualified_at_90": 240
+  },
+  "calibration": {
+    "rule": 2,
+    "tested": 4,
+    "positive": 4,
+    "qualified": 4,
+    "qualified_at_90": 4
+  },
+  "main_denominators": [
+    143,
+    183
+  ],
+  "columns": [
+    "changed",
+    "coarse_lost",
+    "strict_lost",
+    "ultra_lost",
+    "linear_gained",
+    "coarse_gained",
+    "strict_gained",
+    "ultra_gained"
+  ],
+  "details": {
+    "0": {
+      "policy": null,
+      "minimum": "0",
+      "recovered": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "by_panel": {
+        "stress-a": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "stress-b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "confirm-a": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "confirm-b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "1": {
+      "policy": {
+        "turn": "any",
+        "cap": null,
+        "bend": null,
+        "cross": null,
+        "asymmetry": 0.0,
+        "prior": [
+          "none",
+          0.0
+        ]
+      },
+      "minimum": "1",
+      "recovered": [
+        143,
+        183
+      ],
+      "changed": 127522,
+      "losses": [
+        1127,
+        1330,
+        62509
+      ],
+      "by_panel": {
+        "stress-a": [
+          739,
+          34,
+          31,
+          359,
+          64,
+          71,
+          93,
+          64
+        ],
+        "stress-b": [
+          751,
+          33,
+          31,
+          386,
+          40,
+          52,
+          83,
+          40
+        ],
+        "confirm-a": [
+          63179,
+          569,
+          660,
+          30788,
+          143,
+          1763,
+          5022,
+          24
+        ],
+        "confirm-b": [
+          62853,
+          491,
+          608,
+          30976,
+          183,
+          1787,
+          4836,
+          15
+        ]
+      }
+    },
+    "2": {
+      "policy": {
+        "turn": "any",
+        "cap": null,
+        "bend": null,
+        "cross": null,
+        "asymmetry": 0.0,
+        "prior": [
+          "scaled",
+          1.4210854715202004e-14
+        ]
+      },
+      "minimum": "1",
+      "recovered": [
+        143,
+        183
+      ],
+      "changed": 547,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "by_panel": {
+        "stress-a": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "stress-b": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "confirm-a": [
+          254,
+          0,
+          0,
+          0,
+          143,
+          244,
+          143,
+          0
+        ],
+        "confirm-b": [
+          293,
+          0,
+          0,
+          0,
+          183,
+          287,
+          183,
+          0
+        ]
+      }
+    },
+    "8821": {
+      "policy": {
+        "turn": "any",
+        "cap": 0.0,
+        "bend": null,
+        "cross": null,
+        "asymmetry": 0.0,
+        "prior": [
+          "none",
+          0.0
+        ]
+      },
+      "minimum": "59/61",
+      "recovered": [
+        141,
+        177
+      ],
+      "changed": 571,
+      "losses": [
+        0,
+        0,
+        0
+      ],
+      "by_panel": {
+        "stress-a": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "stress-b": [
+          6,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        "confirm-a": [
+          265,
+          0,
+          0,
+          0,
+          141,
+          240,
+          145,
+          0
+        ],
+        "confirm-b": [
+          300,
+          0,
+          0,
+          0,
+          177,
+          281,
+          183,
+          0
+        ]
+      }
+    },
+    "10291": {
+      "policy": {
+        "turn": "flip",
+        "cap": null,
+        "bend": null,
+        "cross": null,
+        "asymmetry": 0.0,
+        "prior": [
+          "none",
+          0.0
+        ]
+      },
+      "minimum": "1",
+      "recovered": [
+        143,
+        183
+      ],
+      "changed": 88396,
+      "losses": [
+        526,
+        687,
+        39645
+      ],
+      "by_panel": {
+        "stress-a": [
+          461,
+          2,
+          1,
+          220,
+          0,
+          7,
+          18,
+          0
+        ],
+        "stress-b": [
+          479,
+          3,
+          1,
+          238,
+          0,
+          10,
+          20,
+          0
+        ],
+        "confirm-a": [
+          43739,
+          280,
+          357,
+          19480,
+          143,
+          1214,
+          3339,
+          17
+        ],
+        "confirm-b": [
+          43717,
+          241,
+          328,
+          19707,
+          183,
+          1224,
+          3216,
+          11
+        ]
+      }
+    },
+    "20581": {
+      "policy": {
+        "turn": "same",
+        "cap": null,
+        "bend": null,
+        "cross": null,
+        "asymmetry": 0.0,
+        "prior": [
+          "none",
+          0.0
+        ]
+      },
+      "minimum": "0",
+      "recovered": [
+        0,
+        0
+      ],
+      "changed": 39126,
+      "losses": [
+        601,
+        643,
+        22864
+      ],
+      "by_panel": {
+        "stress-a": [
+          278,
+          32,
+          30,
+          139,
+          64,
+          64,
+          75,
+          64
+        ],
+        "stress-b": [
+          272,
+          30,
+          30,
+          148,
+          40,
+          42,
+          63,
+          40
+        ],
+        "confirm-a": [
+          19440,
+          289,
+          303,
+          11308,
+          0,
+          549,
+          1683,
+          7
+        ],
+        "confirm-b": [
+          19136,
+          250,
+          280,
+          11269,
+          0,
+          563,
+          1620,
+          4
+        ]
+      }
+    }
+  },
+  "development_sha256": "897677979997f12d6dc7d52e70ec4261887207780729443921d30fd520c50a08",
+  "protocol_sha256": "82ffce9d4b60b14fccbe1182fcda15b35d56258dfe6e01a3218e0d22bd4255a4",
+  "design_sha256": "07ea21dd875328d9f161a9cfa2e5c6bb8075d055e5d66c49fe75da4e54eae06a",
+  "parent_sha256": "4c3cfa9482285a3b5dd7660ab533d76c1f191b0ec5e9935c9f4259c467a6d0fd",
+  "inputs": {
+    "stress-a": "ce32cfe0cd1634d7d8ba0e31719cd2fa85f32a4b4c94dd8cde4c228c40dc5ca8",
+    "stress-b": "d3a887dbb9d916611395cccbf42a8878860270aa0404d640a4330ebc025bf8a0",
+    "confirm-a": "3c881ef707de99327e253f711a4716470d436cf52f53f693e75a9379b72fc6f3",
+    "confirm-b": "a06b0839139e89e69680061ee7a3748117d766cf3209e8c4340daf0829d4068b"
+  }
+}
